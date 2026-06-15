@@ -1,0 +1,377 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-06-15T02-24-28-145Z-dec7529e6365b150",
+  "storedAt": "2026-06-15T02:24:28.145Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=EA&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-06-15T02:24:28.145Z",
+    "data": {
+      "explains": [],
+      "count": 15,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "549860b1-4915-39e6-827d-cf844aea8d7d",
+          "title": "Is Electronic Arts Stock Outperforming the Dow?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/549860b1-4915-39e6-827d-cf844aea8d7d/is-electronic-arts-stock.html",
+          "providerPublishTime": 1781105630,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/galXwJrZ4Mx4D1uVRZmLCg--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/83e80e5e52a52b8a6e584bb2edd6a950",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/TYvY1hR6aw_LeG6h0AB1eg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/83e80e5e52a52b8a6e584bb2edd6a950",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA",
+            "RBLX",
+            "$DOWI"
+          ]
+        },
+        {
+          "uuid": "3654aa75-eec4-3dfe-a218-ba7826cafdf4",
+          "title": "1 Cash-Producing Stock with Impressive Fundamentals and 2 That Underwhelm",
+          "publisher": "StockStory",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/1-cash-producing-stock-impressive-100614979.html",
+          "providerPublishTime": 1780999574,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/BEIxDUyRldyVlirPtcaqnA--~B/aD03MDA7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/87ceba7316af6db0bb78770d4feb1fd4",
+                "width": 1400,
+                "height": 700,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/WKolKLlDJ9_gUsUqF6rYUA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/87ceba7316af6db0bb78770d4feb1fd4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA",
+            "WT",
+            "MCHP",
+            "MCHPP"
+          ]
+        },
+        {
+          "uuid": "a5d3ab4c-008c-3225-b659-b129c4f2da20",
+          "title": "Why GENZ’s High Yield Can’t Survive Its Shift From Casinos to Apps",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/a5d3ab4c-008c-3225-b659-b129c4f2da20/why-genz%E2%80%99s-high-yield-can%E2%80%99t.html",
+          "providerPublishTime": 1780968109,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/CAxChnrNop2alNlwAE1cvQ--~B/aD03Njg7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/8ac228d3232bfb327a72861cfc81a2d5",
+                "width": 1366,
+                "height": 768,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YF251daIJ1VGRQCc4xShrA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/8ac228d3232bfb327a72861cfc81a2d5",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "UBER",
+            "SCHW",
+            "BJK",
+            "EA",
+            "GENZ",
+            "NTES"
+          ]
+        },
+        {
+          "uuid": "e63b890f-d9e4-3a63-8af9-ea2ed68ddc71",
+          "title": "How The Investment Story For Electronic Arts (EA) Is Evolving Without New Analyst Moves",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/investment-story-electronic-arts-ea-190927707.html",
+          "providerPublishTime": 1780859367,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Amk7mg_G6jdvcc9Hdcrpkw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/2ffe8b4e83f75106b1698b8e5f2129fc",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.4ZGVhVXe9iw_8mekLmJyw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/2ffe8b4e83f75106b1698b8e5f2129fc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA"
+          ]
+        },
+        {
+          "uuid": "8b5fe86e-6bc5-3d9a-a697-a57dfaa4e4fb",
+          "title": "Command the Clone Wars’™ Most Cunning Operatives in Star Wars Zero Company™, Launching August 27",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/command-clone-wars-most-cunning-010000714.html",
+          "providerPublishTime": 1780707600,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Mm7c0Wrr6Yn69rQ3iG5viw--~B/aD0yNzA7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/aa47e7030a40deadadd5483070ae83ba",
+                "width": 480,
+                "height": 270,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/6eDI8fpF9DE1utnT3eqprg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/aa47e7030a40deadadd5483070ae83ba",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA"
+          ]
+        },
+        {
+          "uuid": "4bc3304e-c513-37fc-bf0b-ab7faaf2fd0d",
+          "title": "Experience the Excitement of The World’s Game in EA SPORTS FC™, Where History Is Playable",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/experience-excitement-world-game-ea-160000802.html",
+          "providerPublishTime": 1780588800,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Qd3zp7s.0FquvRopTFPhNw--~B/aD0yNzA7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/487bd37dbcd7fdda1f83c17b307c2c72",
+                "width": 480,
+                "height": 270,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eoxshhh1BA.8d29ROQTPHA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/487bd37dbcd7fdda1f83c17b307c2c72",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA"
+          ]
+        },
+        {
+          "uuid": "39e43f6c-d92a-335f-8dd4-288e47cc02b6",
+          "title": "Electronic Arts (EA) Up 0.9% Since Last Earnings Report: Can It Continue?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/electronic-arts-ea-0-9-153013749.html",
+          "providerPublishTime": 1780587013,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Fs_R4sd8jCoOMib958Znmg--~B/aD02MDM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/432476d296d64c50172213c0415587c9",
+                "width": 1000,
+                "height": 603,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/D0XVH5pcxSB7uwJxgR.zVw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/432476d296d64c50172213c0415587c9",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA",
+            "RRR",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "dad9b744-6d68-3971-b47a-376d907d63fd",
+          "title": "Experience the Definitive New Era of Formula 1: EA Sports™ F1® 25 2026 Season Pack Available Now",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/experience-definitive-era-formula-1-150500144.html",
+          "providerPublishTime": 1780499100,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/yMknPeAbTzI0isTVj3Jx0w--~B/aD00NTk7dz0xNDY1O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/93fab60d9dd141a58d1074f3230750cb",
+                "width": 1465,
+                "height": 459,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/udUqE.IwjWhombgljc21vQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/93fab60d9dd141a58d1074f3230750cb",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA"
+          ]
+        },
+        {
+          "uuid": "4e643742-e6fc-33e0-b85f-e81824db8b11",
+          "title": "Caleb Williams Named EA SPORTS™ Madden NFL 27 Cover Athlete",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/caleb-williams-named-ea-sports-120000853.html",
+          "providerPublishTime": 1780488000,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/tXjEJ.IF6QNV.d8tLMmimQ--~B/aD00ODA7dz00MzI7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/b9f7302c3e2b75a8bcd4f65031bfcd5c",
+                "width": 432,
+                "height": 480,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ThG58iOWRYBgwZYOM03kgg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/b9f7302c3e2b75a8bcd4f65031bfcd5c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA"
+          ]
+        },
+        {
+          "uuid": "eb50acf1-e23c-3c0d-8ded-2a9abc441294",
+          "title": "Yocale.ai Appoints Marija Radulovic-Nastic to Advisory Board as Data and Intelligence Advisor",
+          "publisher": "NewMediaWire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/yocale-ai-appoints-marija-radulovic-235715205.html",
+          "providerPublishTime": 1780444635,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/00IrxzW6JGpgKKLYG0lpwQ--~B/aD0yNDY7dz00NDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/newsmediawire_165/7834ea0e1a58a1651d809c2c341ed617",
+                "width": 440,
+                "height": 246,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/jXAKgLgRFMmuBicoHlAURA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/newsmediawire_165/7834ea0e1a58a1651d809c2c341ed617",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EA",
+            "YAI.CN"
+          ]
+        }
+      ],
+      "nav": [
+        {
+          "navName": "Earnings",
+          "navUrl": "https://finance.yahoo.com/topic/earnings/"
+        }
+      ],
+      "lists": [
+        {
+          "slug": "earnings-beat",
+          "name": "Biggest Earnings Beats",
+          "index": "earnings-beat",
+          "score": 5.988881,
+          "type": "ALGO_WATCHLIST",
+          "brandSlug": "yahoo-finance",
+          "pfId": "earnings_beat",
+          "symbolCount": 8,
+          "dailyPercentGain": -2.616884156592747,
+          "followerCount": 12337,
+          "iconUrl": "https://edgecast-img.yahoo.net/mysterio/api/d184ef680320f08276c8765739249c93807ad2244ac5013f64803eb8c9f22b42/finance/resizefill_w96_h96/https://s.yimg.com/uc/finance/social/portfolio/earnings-beats.jpg",
+          "userId": "5SSSFLJVWAMDKUGZM5HLSSBNAY"
+        },
+        {
+          "slug": "earnings-miss",
+          "name": "Biggest Earnings Misses",
+          "index": "earnings-miss",
+          "score": 0.6296165,
+          "type": "ALGO_WATCHLIST",
+          "brandSlug": "yahoo-finance",
+          "pfId": "earnings_miss",
+          "symbolCount": 1,
+          "dailyPercentGain": -2.222089836768736,
+          "followerCount": 1297,
+          "iconUrl": "https://edgecast-img.yahoo.net/mysterio/api/c9a8f0db3499848bd1b4ae1fcba7052c40ec87c4cc4df35e1faf1ed94b75cbc0/finance/resizefill_w96_h96/https://s.yimg.com/uc/finance/social/portfolio/earnings-misses.jpg",
+          "userId": "5SSSFLJVWAMDKUGZM5HLSSBNAY"
+        },
+        {
+          "index": "c8d80203-8f8c-4d53-908a-850986e976fa",
+          "id": "c8d80203-8f8c-4d53-908a-850986e976fa",
+          "title": "Earnings Surprises - Above Expectations",
+          "canonicalName": "EARNINGS_SURPRISES_BEAT",
+          "score": 1,
+          "type": "PREDEFINED_SCREENER",
+          "total": 7,
+          "isPremium": false,
+          "iconUrl": "https://edgecast-img.yahoo.net/mysterio/api/ae099c3ee363ae3c33e0b4b0c097ce8d577a15030e139700eb04c5e7d42f85b9/finance/resizefill_w96_h96/https://s.yimg.com/cv/apiv2/fin/img/assets/predefined_screeners/earningsExpAbove.png"
+        },
+        {
+          "index": "497d2761-e44c-49e8-9042-2c9210bcff98",
+          "id": "497d2761-e44c-49e8-9042-2c9210bcff98",
+          "title": "Earnings Surprises - Below Expectations",
+          "canonicalName": "EARNINGS_SURPRISES_MISSED",
+          "score": 1,
+          "type": "PREDEFINED_SCREENER",
+          "total": 3,
+          "isPremium": false,
+          "iconUrl": "https://edgecast-img.yahoo.net/mysterio/api/8870bd4db93fe4fbb3ce5954d63e90515529767fe67524db1a10c4b4d5d48ee8/finance/resizefill_w96_h96/https://s.yimg.com/cv/apiv2/fin/img/assets/predefined_screeners/earningsExpBelow.png"
+        }
+      ],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 90,
+      "timeTakenForQuotes": 438,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

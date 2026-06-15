@@ -1,0 +1,289 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-12T00-03-58-950Z-5171082225610fd8",
+  "storedAt": "2026-05-12T00:03:58.950Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=ON&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-12T00:03:58.950Z",
+    "data": {
+      "explains": [],
+      "count": 11,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "22c27335-1f22-39ef-8b52-5210e58810ea",
+          "title": "Roth Capital Raises its Price Target on ON Semiconductor (ON) to $125",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/roth-capital-raises-price-target-143835758.html",
+          "providerPublishTime": 1778510315,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/e7a64amZgU6zo5vKEMKUDA--~B/aD00Mjc7dz02NDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/dcf08a9dbb7c3de961dd78d32a01adf8",
+                "width": 640,
+                "height": 427,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XjqgXpTl4gtqjhVmqpjqlQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/dcf08a9dbb7c3de961dd78d32a01adf8",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ON"
+          ]
+        },
+        {
+          "uuid": "9fdbdc8b-2e81-3af2-862d-3348a0e413c1",
+          "title": "Can ON's AI Data Center Momentum Drive a Multi-Year Growth Cycle?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/ons-ai-data-center-momentum-142900908.html",
+          "providerPublishTime": 1778509740,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XbuIpQrVk99nJInENBcC7Q--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/76b77267780db8a8e104d16effc1eb76",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XJ0C3ZTyyDoheitL4zYs2w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/76b77267780db8a8e104d16effc1eb76",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ON",
+            "IFNNF",
+            "IFNNY"
+          ]
+        },
+        {
+          "uuid": "939c4aa1-0666-3c97-9fbf-2be1373b5c13",
+          "title": "ON Semiconductor's (NASDAQ:ON) Conservative Accounting Might Explain Soft Earnings",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/semiconductors-nasdaq-conservative-accounting-might-112237028.html",
+          "providerPublishTime": 1778498557,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5Tyy8Oun7d69.ebTzNgpXA--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/ce85212c51bd88fd1fdcd0febb642a4a",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XJLCas_1X74q1amQQU0ajw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/ce85212c51bd88fd1fdcd0febb642a4a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ON"
+          ]
+        },
+        {
+          "uuid": "445750db-4bd9-349b-b7f5-a2a9b142b4a1",
+          "title": "Why ON Semiconductor Corporation (ON) is One of the Top Semiconductor Stocks in Our Ranking of the Top 10 Chip Stocks by YTD Performance",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/why-semiconductor-corporation-one-top-180427964.html",
+          "providerPublishTime": 1778177067,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IbNwiR.h2fdEMSNAUl2QqQ--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/2790756d344af9ae9ae45259359c6d9e",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IamkUCq.HxOM01c3zhTSZw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/2790756d344af9ae9ae45259359c6d9e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ON",
+            "0175.HK"
+          ]
+        },
+        {
+          "uuid": "216b1f18-db4c-3d79-a903-6d8642cf37a9",
+          "title": "Can ON Sustain Its AI-Driven Revenue Rebound Through 2026?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/sustain-ai-driven-revenue-rebound-141400464.html",
+          "providerPublishTime": 1778163240,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zJj_XlEeJlc8mNWcXMo3jA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/e1b1ba2aabc29bcae321c041d8df54e2",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1YO1LhKSknzsQMqj4YRoyQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/e1b1ba2aabc29bcae321c041d8df54e2",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ON",
+            "IFNNF",
+            "IFNNY",
+            "WOLF"
+          ]
+        },
+        {
+          "uuid": "04ceccfc-6aaf-3e6c-a040-b9b84f56b398",
+          "title": "ON Semi (ON) Expands Partnership With Geely, B. Riley Upgrades to Buy",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/semi-expands-partnership-geely-b-100136100.html",
+          "providerPublishTime": 1778148096,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IbNwiR.h2fdEMSNAUl2QqQ--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/2790756d344af9ae9ae45259359c6d9e",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IamkUCq.HxOM01c3zhTSZw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/2790756d344af9ae9ae45259359c6d9e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ON",
+            "0175.HK"
+          ]
+        },
+        {
+          "uuid": "8cf2edee-be13-3bd6-a25b-88289137db31",
+          "title": "ON Semiconductor Prices $1.3 Billion Convertible Notes Offering",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/semiconductor-prices-1-3-billion-074746098.html",
+          "providerPublishTime": 1778140066,
+          "type": "STORY",
+          "relatedTickers": [
+            "ON"
+          ]
+        },
+        {
+          "uuid": "06816f19-1e6f-3a10-ac93-95b2e31c5fdd",
+          "title": "onsemi Announces Pricing of Private Offering of $1.3 Billion of 0% Convertible Senior Notes",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/onsemi-announces-pricing-private-offering-044100056.html",
+          "providerPublishTime": 1778128860,
+          "type": "STORY",
+          "relatedTickers": [
+            "ON"
+          ]
+        },
+        {
+          "uuid": "e0dbf143-b221-3be7-b58b-c753ef3eed5b",
+          "title": "Power Integrations (POWI) Names Michael Balow SVP of Worldwide Sales",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/power-integrations-powi-names-michael-220158707.html",
+          "providerPublishTime": 1778104918,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KHyJMdxsaeT05JDkSEPT4Q--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/e9da01cb2a8b53fce57b714a1c26db49",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/rSsO8vqSaEQFjVzYPQI7Xw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/e9da01cb2a8b53fce57b714a1c26db49",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "POWI",
+            "ON"
+          ]
+        },
+        {
+          "uuid": "3c1980a2-66ed-3a7a-b83d-9e44785fa69a",
+          "title": "Are You Looking for a Top Momentum Pick? Why ON Semiconductor Corp. (ON) is a Great Choice",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/looking-top-momentum-pick-why-160005271.html",
+          "providerPublishTime": 1778083205,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UACuRym2G7Sc_7yqOtSLVQ--~B/aD0yMzUxO3c9MzAwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/zacks.com/c65fb4556b91b6c9dc83e4eff25fede0",
+                "width": 3000,
+                "height": 2351,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4xltbIIZEXRptTswpC4cYw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/c65fb4556b91b6c9dc83e4eff25fede0",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ON"
+          ]
+        }
+      ],
+      "nav": [
+        {
+          "navName": "Online checking accounts",
+          "navUrl": "https://finance.yahoo.com/personal-finance/best-online-checking-account-180614848.html"
+        }
+      ],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 98,
+      "timeTakenForQuotes": 453,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

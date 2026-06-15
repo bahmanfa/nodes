@@ -1,0 +1,57 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-05-12T01-40-08-560Z-214af4aff81aedd2",
+  "storedAt": "2026-05-12T01:40:08.561Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/BB?symbol=BB&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1778550008",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-12T01:40:08.560Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "BB"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            },
+            "timestamp": [
+              1759363200,
+              1778198400
+            ],
+            "trailingPeRatio": [
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-10-02",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 118.75,
+                  "fmt": "118.75"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2026-05-08",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 70.777778,
+                  "fmt": "70.78"
+                }
+              }
+            ]
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-12T01-29-22-517Z-a1845b3acf7e7fb3",
+  "storedAt": "2026-05-12T01:29:22.517Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=MPWR",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-12T01:29:22.517Z",
+    "data": null,
+    "error": null
+  }
+}

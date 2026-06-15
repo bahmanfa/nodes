@@ -1,0 +1,137 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-06-15T02-24-32-021Z-302c1e18ea1f2886",
+  "storedAt": "2026-06-15T02:24:32.021Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/GOOGL?symbol=GOOGL&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1781490271",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-06-15T02:24:32.021Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "GOOGL"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            },
+            "timestamp": [
+              1662508800,
+              1678320000,
+              1717977600,
+              1720742400,
+              1726704000,
+              1749168000,
+              1755648000,
+              1757635200,
+              1759363200,
+              1781222400
+            ],
+            "trailingPeRatio": [
+              {
+                "dataId": 14008,
+                "asOfDate": "2022-09-07",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 20.381743,
+                  "fmt": "20.38"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2023-03-09",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 20.245614,
+                  "fmt": "20.25"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-06-10",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 26.84816,
+                  "fmt": "26.85"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-07-12",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 28.384969,
+                  "fmt": "28.38"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-09-19",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 23.262554,
+                  "fmt": "23.26"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-06-06",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 19.383929,
+                  "fmt": "19.38"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-08-20",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 21.249467,
+                  "fmt": "21.25"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-09-12",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 25.671642,
+                  "fmt": "25.67"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-10-02",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 26.192964,
+                  "fmt": "26.19"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2026-06-12",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 27.435545,
+                  "fmt": "27.44"
+                }
+              }
+            ]
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

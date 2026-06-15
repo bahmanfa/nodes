@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-12T01-36-32-408Z-ce72629f2405da17",
+  "storedAt": "2026-05-12T01:36:32.408Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=CBOE",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-12T01:36:32.408Z",
+    "data": null,
+    "error": null
+  }
+}

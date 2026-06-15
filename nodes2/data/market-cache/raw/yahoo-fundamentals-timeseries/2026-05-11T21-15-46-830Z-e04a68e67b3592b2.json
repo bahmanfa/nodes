@@ -1,0 +1,87 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-05-11T21-15-46-830Z-e04a68e67b3592b2",
+  "storedAt": "2026-05-11T21:15:46.830Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/ADI?symbol=ADI&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1778534146",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:15:46.830Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "ADI"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            },
+            "timestamp": [
+              1717977600,
+              1720742400,
+              1726704000,
+              1759363200,
+              1778198400
+            ],
+            "trailingPeRatio": [
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-06-10",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 55.014019,
+                  "fmt": "55.01"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-07-12",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 55.738318,
+                  "fmt": "55.74"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-09-19",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 70.334337,
+                  "fmt": "70.33"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-10-02",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 61.493639,
+                  "fmt": "61.49"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2026-05-08",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 76.146252,
+                  "fmt": "76.15"
+                }
+              }
+            ]
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

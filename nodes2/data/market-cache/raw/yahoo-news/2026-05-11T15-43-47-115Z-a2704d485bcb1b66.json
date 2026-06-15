@@ -1,0 +1,320 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-43-47-115Z-a2704d485bcb1b66",
+  "storedAt": "2026-05-11T15:43:47.115Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=INTC&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:43:47.115Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "0e8b2d21-4740-383e-be66-eefb8daae3ad",
+          "title": "Why Did Bloom Energy Stock Pop Today?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/0e8b2d21-4740-383e-be66-eefb8daae3ad/why-did-bloom-energy-stock.html",
+          "providerPublishTime": 1778512399,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/G1O6Ym.5FdAoYW7nUbjGyQ--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/441a013a41b5d352e5f5cff1d80382d1",
+                "width": 1400,
+                "height": 933,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/MRXTWZcc7mR6VKa_BQ04rg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/441a013a41b5d352e5f5cff1d80382d1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BE",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "3fa8ee9a-cb1c-3bfe-91cf-6c19cd10da61",
+          "title": "4 Dividend Energy Stocks to Buy in May",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/3fa8ee9a-cb1c-3bfe-91cf-6c19cd10da61/4-dividend-energy-stocks-to.html",
+          "providerPublishTime": 1778511900,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/B3maPEo02s.K_O_NMp5xZQ--~B/aD05NTI7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/007409f7406d64b66967f50245074017",
+                "width": 1400,
+                "height": 952,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zKYXncNW9aJHPQNthUtNMA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/007409f7406d64b66967f50245074017",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "XLE",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "264f0653-66c1-4269-91f9-9988f980b3fe",
+          "title": "Memory chip stocks hit record highs, pharma reacts to hantavirus concerns",
+          "publisher": "Yahoo Finance Video",
+          "link": "https://finance.yahoo.com/video/memory-chip-stocks-hit-record-highs-pharma-reacts-to-hantavirus-concerns-145455399.html",
+          "providerPublishTime": 1778511295,
+          "type": "VIDEO",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SNLstQWPGM2ueq2lHPv_NQ--~B/aD0zNDY4O3c9NjE2NjthcHBpZD15dGFjaHlvbg--/https://d29szjachogqwa.cloudfront.net/images/user-uploaded/c02d5de4-d1e3-44f7-bb5a-d2e15a362bba_89400c4d8fd2c178d45c943d73b19400e0c0da5c6e7c6660d19798e076b4d3b3.net/images/2026-05/c02d5de4-d1e3-44f7-bb5a-d2e15a362bba",
+                "width": 6166,
+                "height": 3468,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/l3bd2jPXgUMSUC0.L1LnfA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://d29szjachogqwa.cloudfront.net/images/user-uploaded/c02d5de4-d1e3-44f7-bb5a-d2e15a362bba_89400c4d8fd2c178d45c943d73b19400e0c0da5c6e7c6660d19798e076b4d3b3.net/images/2026-05/c02d5de4-d1e3-44f7-bb5a-d2e15a362bba",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "QCOM",
+            "MRNA",
+            "MU",
+            "CEG",
+            "INTC",
+            "AAPL",
+            "NVDA",
+            "NVAX"
+          ]
+        },
+        {
+          "uuid": "ae7a884c-1162-3cc1-b59b-421b85c84c26",
+          "title": "Stock Market Today: Dow Wavers, Micron Jumps; Oil Funds Shine As Trump Rejects Iran Truce Deal (Live Coverage)",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/ae7a884c-1162-3cc1-b59b-421b85c84c26/stock-market-today%3A-dow.html",
+          "providerPublishTime": 1778510786,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/MhGTjYxq5JLka3Jzt90_FQ--~B/aD01NjM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/6aae5363d8e1548fafaeab6cec289c1c",
+                "width": 1000,
+                "height": 563,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Hq6vzjliuR003HgRWvJcSQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/6aae5363d8e1548fafaeab6cec289c1c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CRCL",
+            "INTC",
+            "MRNA",
+            "LITE"
+          ]
+        },
+        {
+          "uuid": "66c29b22-60c5-319a-8c9d-ee94cfe12081",
+          "title": "Why Micron Stock Keeps Going Up",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/66c29b22-60c5-319a-8c9d-ee94cfe12081/why-micron-stock-keeps-going.html",
+          "providerPublishTime": 1778510698,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/n1LiTP3lX6A5RKSeiW4GWw--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/cfa91bcf7eabc3a357b2ae4da1d78f8e",
+                "width": 1400,
+                "height": 933,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/dwtweasztUFHI67dk9RISg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/cfa91bcf7eabc3a357b2ae4da1d78f8e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MU",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "133c5aae-4c3f-3af4-971c-bbf43607bef5",
+          "title": "Elon Musk's Terafab plan could boost Intel and chip equipment firms",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/elon-musks-terafab-plan-could-143935400.html",
+          "providerPublishTime": 1778510375,
+          "type": "STORY",
+          "relatedTickers": [
+            "INTC",
+            "SPAX.PVT"
+          ]
+        },
+        {
+          "uuid": "00833997-8dfe-36c6-8365-c9154312f33a",
+          "title": "BC-Most Active Stocks",
+          "publisher": "Associated Press",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-143017491.html",
+          "providerPublishTime": 1778509817,
+          "type": "STORY",
+          "relatedTickers": [
+            "^IXIC",
+            "EZGO",
+            "MEHA",
+            "NVDA",
+            "INTC",
+            "HAO",
+            "ENSC",
+            "JZXN",
+            "PLUG",
+            "GDC",
+            "IREN",
+            "POET",
+            "RXT",
+            "KIDZ",
+            "HUBC",
+            "NVTS"
+          ]
+        },
+        {
+          "uuid": "aa139e86-f91d-3e90-b018-7c3dacd2c43b",
+          "title": "Today Is All About Chip Stocks—Again",
+          "publisher": "The Wall Street Journal",
+          "link": "https://finance.yahoo.com/m/aa139e86-f91d-3e90-b018-7c3dacd2c43b/today-is-all-about-chip.html",
+          "providerPublishTime": 1778509381,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Fwf5HL4GsEGPbDfR3MJBPg--~B/aD02MzA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8",
+                "width": 1200,
+                "height": 630,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zIJaagDuCJitt1Cvcwyc7A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^GSPC",
+            "INTC",
+            "NVDA",
+            "MU",
+            "AMD",
+            "QCOM"
+          ]
+        },
+        {
+          "uuid": "c8cc1323-87c8-39f3-b8e0-a6110bdb4207",
+          "title": "Why Kratos Stock Dropped Again Today",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/c8cc1323-87c8-39f3-b8e0-a6110bdb4207/why-kratos-stock-dropped.html",
+          "providerPublishTime": 1778509328,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/nti1_.GyEBKsC13b_4PUBQ--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/b23c26d4c0d850dcdcdaccecda39edca",
+                "width": 1400,
+                "height": 933,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eHr4XMKwv5Ix0fYjzjr8qQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/b23c26d4c0d850dcdcdaccecda39edca",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "KTOS",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "96d7dad1-9247-355c-b483-d03f725f928f",
+          "title": "Intel Stock Rises on Report of Second Huge Chip Customer",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/96d7dad1-9247-355c-b483-d03f725f928f/intel-stock-rises-on-report.html",
+          "providerPublishTime": 1778508180,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/h5yWUprvbvFnoOeKbhBvJg--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/efb9eb9abbaeb51a7e28c011b62ac4d1",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/22p6a4NRyHVETK4HlTQU7w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/efb9eb9abbaeb51a7e28c011b62ac4d1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AAPL",
+            "TSLA",
+            "INTC",
+            "TSM",
+            "000660.KS"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 105,
+      "timeTakenForQuotes": 448,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

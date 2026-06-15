@@ -1,0 +1,310 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T20-27-10-327Z-d9fde7225ba8b6e4",
+  "storedAt": "2026-05-11T20:27:10.327Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=MSFT&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T20:27:10.327Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "a671a19f-ffa7-46c6-a3ae-1d6e9b6aea12",
+          "title": "Microsoft's Satya Nadella testifies in Elon Musk, OpenAI trial",
+          "publisher": "Yahoo Finance Video",
+          "link": "https://finance.yahoo.com/video/microsofts-satya-nadella-testifies-in-elon-musk-openai-trial-200758159.html",
+          "providerPublishTime": 1778530078,
+          "type": "VIDEO",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Hah6WVZfWitpxObrCivHPg--~B/aD00NDgwO3c9NjU5ODthcHBpZD15dGFjaHlvbg--/https://d29szjachogqwa.cloudfront.net/images/2026-05/dbfc010c-e8ab-4f71-8580-eb71559dd092",
+                "width": 6598,
+                "height": 4480,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/q7WW4vNoz87XBPg6eqpqeA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://d29szjachogqwa.cloudfront.net/images/2026-05/dbfc010c-e8ab-4f71-8580-eb71559dd092",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "OPAI.PVT",
+            "MSFT",
+            "ANTH.PVT"
+          ]
+        },
+        {
+          "uuid": "f6cfdcfb-eef5-45a6-81b1-de9f3f2e8516",
+          "title": "Microsoft CEO says he was never given 'clarity' on why Altman was fired from OpenAI during Musk trial",
+          "publisher": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/news/microsoft-ceo-says-he-was-never-given-clarity-on-why-altman-was-fired-from-openai-during-musk-trial-195321721.html",
+          "providerPublishTime": 1778529201,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/c9W7NVU_bZIPpd3ObmBjuQ--~B/aD0yNTEzO3c9MzgzNTthcHBpZD15dGFjaHlvbg--/https://d29szjachogqwa.cloudfront.net/images/2026-05/a6020a3a-593c-46cc-a436-629d66f392b4",
+                "width": 3835,
+                "height": 2513,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/qvKHQcXoxRDRp7o.FSQf0g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://d29szjachogqwa.cloudfront.net/images/2026-05/a6020a3a-593c-46cc-a436-629d66f392b4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MSFT"
+          ]
+        },
+        {
+          "uuid": "5e6a39ba-04d9-3795-9de9-90328bbeba37",
+          "title": "Big tech earnings reinforce strength of AI demand across chips, cloud and software: Wedbush",
+          "publisher": "Proactive",
+          "link": "https://finance.yahoo.com/m/5e6a39ba-04d9-3795-9de9-90328bbeba37/big-tech-earnings-reinforce.html",
+          "providerPublishTime": 1778529060,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/B35jWB5gEDXslKDo7XlfDQ--~B/aD01OTE7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/proactive_us_504/f3943ba93b77235ddd3ec8f6864a6496",
+                "width": 1280,
+                "height": 591,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fIyX0hviv_PS_YazDcvO_Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/proactive_us_504/f3943ba93b77235ddd3ec8f6864a6496",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "OPAI",
+            "MSFT",
+            "GOOG",
+            "AMZN",
+            "AMD"
+          ]
+        },
+        {
+          "uuid": "1c216e81-97c8-359b-851b-8a0d4c0d5ad9",
+          "title": "Former OpenAI executive Sutskever discloses nearly $7 billion stake in AI firm",
+          "publisher": "Reuters",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/former-openai-executive-sutskever-discloses-194933353.html",
+          "providerPublishTime": 1778528973,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9DVuyJPuppsuPRkzjQ4w7g--~B/aD01MzQ7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/reuters-finance.com/99537c2debe31885c7e8b9ac9416c5de",
+                "width": 800,
+                "height": 534,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/57IpoEVyaojzECSLClq.IQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/reuters-finance.com/99537c2debe31885c7e8b9ac9416c5de",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MSFT"
+          ]
+        },
+        {
+          "uuid": "52d8b3e2-7fbd-32f4-9ecf-7e4e46d6d3a4",
+          "title": "Microsoft, Google, xAI security test details deleted from US government website ",
+          "publisher": "Reuters",
+          "link": "https://finance.yahoo.com/news/microsoft-google-xai-security-test-193753118.html",
+          "providerPublishTime": 1778528273,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/qZucnoCgUxIzW4niecLW0w--~B/aD01MTk7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/reuters.com/14251eca3c7792715b6faed211fb125c",
+                "width": 800,
+                "height": 519,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/yr_y1E12S5yfA4un3a.8zw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/reuters.com/14251eca3c7792715b6faed211fb125c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GOOG",
+            "MSFT"
+          ]
+        },
+        {
+          "uuid": "f0900001-aacb-3f66-9e9a-09dc775b7c3f",
+          "title": "Microsoft CEO Testifies About Sam Altman’s Firing in Elon Musk Megatrial",
+          "publisher": "The Wall Street Journal",
+          "link": "https://finance.yahoo.com/m/f0900001-aacb-3f66-9e9a-09dc775b7c3f/microsoft-ceo-testifies-about.html",
+          "providerPublishTime": 1778528040,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/GHBICAIfsdZws5J8Ky7Tlw--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/b577ef33bc6b0d38c4da21af56856a80",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/rOdvqbOiHNx68NyChzFdzA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/b577ef33bc6b0d38c4da21af56856a80",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MSFT"
+          ]
+        },
+        {
+          "uuid": "7e0c1a29-4cb1-300e-a459-f50a242dea7e",
+          "title": "Big Tech Keeps Piling On AI Debt. Spending Is Set to Soar.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/7e0c1a29-4cb1-300e-a459-f50a242dea7e/big-tech-keeps-piling-on-ai.html",
+          "providerPublishTime": 1778526420,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/8ayNcKiqS32gZeX53tRJvw--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/7cbf37a41f463c63fb27886a0c5a6536",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KRjkoJZIMYxppsrAHupJGA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/7cbf37a41f463c63fb27886a0c5a6536",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "META",
+            "MSFT",
+            "GOOG",
+            "ORCL-PD",
+            "ORCL"
+          ]
+        },
+        {
+          "uuid": "4f339272-a889-3b63-b51c-3c933863f073",
+          "title": "Constellation Energy Beats Earnings Estimates. Its Outlook Pulls the Stock Lower.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/4f339272-a889-3b63-b51c-3c933863f073/constellation-energy-beats.html",
+          "providerPublishTime": 1778525760,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/qqHdu0aH8kFkWBRbmWxBvQ--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/35dadb2a351e703bf8359bc8f1973500",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RPs4VbnqCPf7PHZTlopOpw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/35dadb2a351e703bf8359bc8f1973500",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CEG",
+            "MSFT",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "8cc16678-a534-316e-b887-6d476208fbcd",
+          "title": "Dooap Inc. Launches Dooap Studio: Putting Agentic AP Automation Directly in the Hands of Finance Teams",
+          "publisher": "PR Newswire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/dooap-inc-launches-dooap-studio-181700517.html",
+          "providerPublishTime": 1778523420,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YbZBZZwQJ0rnjqX5wqK6WA--~B/aD0xMjE7dz0zODY7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/prnewswire.com/246cb451cca74b9a63a458688e5bada5",
+                "width": 386,
+                "height": 121,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zJ5nFLRUbLqjdgWxJ_PsZQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/prnewswire.com/246cb451cca74b9a63a458688e5bada5",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MSFT"
+          ]
+        },
+        {
+          "uuid": "8c36b619-175a-35af-820c-1abfbb909f85",
+          "title": "Sector Update: Tech Stocks Gain Monday Afternoon",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-gain-monday-174453594.html",
+          "providerPublishTime": 1778521493,
+          "type": "STORY",
+          "relatedTickers": [
+            "SOFI",
+            "MNDY",
+            "MSFT",
+            "CESY.PVT",
+            "XLK"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 90,
+      "timeTakenForQuotes": 468,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

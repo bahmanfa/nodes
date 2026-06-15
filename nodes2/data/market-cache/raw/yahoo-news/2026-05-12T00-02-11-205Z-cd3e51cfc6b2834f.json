@@ -1,0 +1,304 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-12T00-02-11-205Z-cd3e51cfc6b2834f",
+  "storedAt": "2026-05-12T00:02:11.205Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=EG&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-12T00:02:11.205Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "d4c01813-9f76-36a4-8278-ee9362432ba0",
+          "title": "RGA Q1 Earnings & Revenues Top Estimates on Higher Investment Income",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/rga-q1-earnings-revenues-top-153700388.html",
+          "providerPublishTime": 1778254620,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ShfhwtDyA2WzDBKdAL7M8Q--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/6f2cab89bf2cbad1966358e04258e202",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DyEx64MoS118Y.uzvN7YgQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/6f2cab89bf2cbad1966358e04258e202",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "RGA",
+            "RZB",
+            "EG",
+            "VOYA",
+            "VOYA-PB",
+            "AJG"
+          ]
+        },
+        {
+          "uuid": "81548f0f-19d9-397d-b78c-a575b2d3fa07",
+          "title": "What Everest Group (EG)'s Profit Surge and Aggressive Buybacks Mean For Shareholders",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-profit-surge-061720468.html",
+          "providerPublishTime": 1778221040,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/NSOCHQuLkDhRK5XMGYtYJg--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/a74a8505404280d40aadac9e1fbee3a2",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w1KptN80QmeTEinayNlDHw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/a74a8505404280d40aadac9e1fbee3a2",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EG"
+          ]
+        },
+        {
+          "uuid": "a06e03a3-296b-3280-a6fa-ca8f459c6913",
+          "title": "Sun Life Q1 Earnings Top Estimates, Revenues Fall Y/Y, Dividend Raised",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sun-life-q1-earnings-top-150600539.html",
+          "providerPublishTime": 1778166360,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.WVTROoKzQZhCG0sMKN3Ew--~B/aD0yNjQ7dz01Njg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/738e71021bef99258c8e3980a0422053",
+                "width": 568,
+                "height": 264,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/hCa7uTCBWwM92KD0.A3gEQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/738e71021bef99258c8e3980a0422053",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SLF",
+            "VOYA",
+            "VOYA-PB",
+            "EG"
+          ]
+        },
+        {
+          "uuid": "c5e5ca40-7f42-34da-b568-ee66c964427e",
+          "title": "Everest Appoints Lisa Davis to Lead North America Wholesale & Specialty Business",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/everest-appoints-lisa-davis-lead-120000343.html",
+          "providerPublishTime": 1778155200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/84dZOI3mADPEZjHxzqZ2lA--~B/aD0yNzA7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/0874d8e8cd952e186d12de8bb74f9143",
+                "width": 480,
+                "height": 270,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Xn791Dsk70AX8kGaR.UEpg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/0874d8e8cd952e186d12de8bb74f9143",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EG"
+          ]
+        },
+        {
+          "uuid": "9f48e3ba-783d-395c-8079-e1d9262e7a91",
+          "title": "AIZ Q1 Earnings & Revenues Top Estimates on Solid Investment Income",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aiz-q1-earnings-revenues-top-160300013.html",
+          "providerPublishTime": 1778083380,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/28rv7JPVtGXPfQ3W9.uE2g--~B/aD0yNjQ7dz01Nzk7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/bcb3c84b8fdef6955baac93eba4deee4",
+                "width": 579,
+                "height": 264,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/wkon1sFElG35KEww_eeHVQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/bcb3c84b8fdef6955baac93eba4deee4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AIZ",
+            "MKL",
+            "EG"
+          ]
+        },
+        {
+          "uuid": "cc4df4d6-ccc0-3184-8a0c-fd71817c4264",
+          "title": "PRU Q1 Earnings & Revenues Top Estimates on Solid Investment Spread",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/pru-q1-earnings-revenues-top-145000853.html",
+          "providerPublishTime": 1778079000,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w4JiE89_jDupKTSL71L6UQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/4af0d71f8e4d3b62584128f111e4f3d8",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/qQI8p08xUk0gOGjIXte3dA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/4af0d71f8e4d3b62584128f111e4f3d8",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PRU",
+            "EG",
+            "MKL"
+          ]
+        },
+        {
+          "uuid": "3c48eda0-2c7b-37c9-a34c-bdae1fcbae20",
+          "title": "Visier Designated Highest Leader in Everest Group's PEAK Matrix® for People Analytics Platforms for Third Year in a Row",
+          "publisher": "PR Newswire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/visier-designated-highest-leader-everest-140000351.html",
+          "providerPublishTime": 1777989600,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/lffCwgB4Tor3fY57AdkmIg--~B/aD05NDt3PTQwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/prnewswire.com/408cadeb1dc1aec3aff5764469b34174",
+                "width": 400,
+                "height": 94,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0Ui0k4jpsSDNIwYYOuBPCA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/prnewswire.com/408cadeb1dc1aec3aff5764469b34174",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EG"
+          ]
+        },
+        {
+          "uuid": "6b15a518-96fa-37e9-899b-9a11faebf815",
+          "title": "UBS Adjusts Price Target on Everest Group to $374 From $370, Maintains Neutral Rating",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-everest-121817553.html",
+          "providerPublishTime": 1777897097,
+          "type": "STORY",
+          "relatedTickers": [
+            "EG"
+          ]
+        },
+        {
+          "uuid": "dc5313cb-f236-3d68-93c3-ce4573fc09a3",
+          "title": "Everest Group (EG) Valuation Check After Earnings Beat And Expanded Share Repurchase Program",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/everest-group-eg-valuation-check-001755081.html",
+          "providerPublishTime": 1777767475,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/NSOCHQuLkDhRK5XMGYtYJg--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/a74a8505404280d40aadac9e1fbee3a2",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w1KptN80QmeTEinayNlDHw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/a74a8505404280d40aadac9e1fbee3a2",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EG"
+          ]
+        },
+        {
+          "uuid": "168a48db-abe1-3b1d-853d-b25d4ea8e3d1",
+          "title": "EG Q1 Deep Dive: Profitability Focus Drives Earnings Beat Amid Revenue Decline",
+          "publisher": "StockStory",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/eg-q1-deep-dive-profitability-083655950.html",
+          "providerPublishTime": 1777711015,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/11lgsLvD2p6m3fVOKZ5XBw--~B/aD03MDA7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/09e9f7bc43a6da43c53eb1c7f3864081",
+                "width": 1400,
+                "height": 700,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ByOIT.PiM9n99yUqe9cXVg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/09e9f7bc43a6da43c53eb1c7f3864081",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EG"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 155,
+      "timeTakenForQuotes": 468,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

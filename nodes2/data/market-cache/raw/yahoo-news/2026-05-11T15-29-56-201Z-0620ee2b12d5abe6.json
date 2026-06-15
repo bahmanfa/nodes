@@ -1,0 +1,316 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-29-56-201Z-0620ee2b12d5abe6",
+  "storedAt": "2026-05-11T15:29:56.201Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=PANW&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:29:56.201Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "d6225830-215e-333a-a710-cc9ddccbe776",
+          "title": "Zscaler Stock Soars 24% in a Month: Hold Tight or Book Profits?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zscaler-stock-soars-24-month-131700878.html",
+          "providerPublishTime": 1778505420,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/mvhw1wpQHk5aes1cbDKHzg--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/66f47457aa052e50b0bba1c49570ef2b",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/sEPUOrAHhlXV6c9ZIswFUQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/66f47457aa052e50b0bba1c49570ef2b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ZS",
+            "FTNT",
+            "CRWD",
+            "PANW"
+          ]
+        },
+        {
+          "uuid": "54e36f3c-9d57-3928-87cf-b71f689ae86d",
+          "title": "Barclays Adjusts Price Target on Palo Alto Networks to $220 From $200",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-adjusts-price-target-palo-093336108.html",
+          "providerPublishTime": 1778492016,
+          "type": "STORY",
+          "relatedTickers": [
+            "PANW"
+          ]
+        },
+        {
+          "uuid": "c8c89a9a-61ea-31ba-891e-13f7ba60f6f1",
+          "title": "Palo Alto Networks (PANW) Valuation Check After Analyst Upgrades CEO Buying And AI Security Partnership News",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-panw-valuation-221029392.html",
+          "providerPublishTime": 1778451029,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/TLw8RvoIkNBxMj3XwPWCYQ--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/eb08c204c1bbb277ed65ae5ccb57d725",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/H5raStdfIx8AYyf4m4nZHA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/eb08c204c1bbb277ed65ae5ccb57d725",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PANW",
+            "FTNT"
+          ]
+        },
+        {
+          "uuid": "46166b75-5c1c-31ca-abff-a44885023778",
+          "title": "Cyber Joins 4 Resilience Themes for 2026. The 3 ETFs Catching the Trade",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/46166b75-5c1c-31ca-abff-a44885023778/cyber-joins-4-resilience.html",
+          "providerPublishTime": 1778252442,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SaHjgnq3_.Sbh9pQh1h6Iw--~B/aD0xMDAwO3c9MTUwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/24_7_wall_st__718/cbecd1beefd2c063c7701d81e6e026ca",
+                "width": 1500,
+                "height": 1000,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/rj_x_Zy73AGYJD9M4p4Cww--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/cbecd1beefd2c063c7701d81e6e026ca",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "STT",
+            "NVDA",
+            "PANW",
+            "AKAM",
+            "CRWD"
+          ]
+        },
+        {
+          "uuid": "924fa36c-cd3b-3659-aa28-37e677e2e9ef",
+          "title": "DDOG Stock To $400?",
+          "publisher": "Trefis",
+          "link": "https://finance.yahoo.com/m/924fa36c-cd3b-3659-aa28-37e677e2e9ef/ddog-stock-to-%24400%3F.html",
+          "providerPublishTime": 1778245429,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/wGkiG5.zfIYw6aQs3z76CQ--~B/aD01NzY7dz0xMDI0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/trefis_142/03d212432cf3261cba8430b9e44955bd",
+                "width": 1024,
+                "height": 576,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/29a83BxgBxAy1SGPA6sbxA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/trefis_142/03d212432cf3261cba8430b9e44955bd",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DDOG",
+            "AMZN",
+            "FTNT",
+            "CRWD",
+            "PANW",
+            "GOOG"
+          ]
+        },
+        {
+          "uuid": "833e00e2-922a-3498-ba73-3a8acd3b285a",
+          "title": "Is Wall Street Bullish or Bearish on Palo Alto Networks Stock?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/833e00e2-922a-3498-ba73-3a8acd3b285a/is-wall-street-bullish-or.html",
+          "providerPublishTime": 1778235683,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/L8vrnsrv0gC62wlzgQlOyw--~B/aD01NjM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/455d7764b4724163b072e4a2aa27686d",
+                "width": 1000,
+                "height": 563,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/aumSkhaCkZjpQOA3F9_ebg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/455d7764b4724163b072e4a2aa27686d",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PANW",
+            "^GSPC",
+            "XLK"
+          ]
+        },
+        {
+          "uuid": "f88f350a-cfd8-3cbc-b988-7b9e84e50b0a",
+          "title": "This Small-Cap Growth Stock Is Down 65%, but Should You Buy the Dip? Here's What Wall Street Thinks.",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/f88f350a-cfd8-3cbc-b988-7b9e84e50b0a/this-small-cap-growth-stock.html",
+          "providerPublishTime": 1778165400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/G6NXvBMiYUSIDaMZzgHbxw--~B/aD03Mzg7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/26e6e334d3f7d0b940b050114a037dd0",
+                "width": 1400,
+                "height": 738,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9W6UjVw4TM6o6ZRw5lnmaw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/26e6e334d3f7d0b940b050114a037dd0",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TENB",
+            "CRWD",
+            "PANW"
+          ]
+        },
+        {
+          "uuid": "6019d583-da9d-3b80-8912-610c94d56f75",
+          "title": "Is It Time To Reassess Palo Alto Networks (PANW) After Recent Share Price Recovery?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/time-reassess-palo-alto-networks-021748836.html",
+          "providerPublishTime": 1778120268,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/TLw8RvoIkNBxMj3XwPWCYQ--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/eb08c204c1bbb277ed65ae5ccb57d725",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/H5raStdfIx8AYyf4m4nZHA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/eb08c204c1bbb277ed65ae5ccb57d725",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PANW"
+          ]
+        },
+        {
+          "uuid": "34ee387c-f3d1-338d-a61b-85deef1e6b7f",
+          "title": "Palo Alto Networks Trades at Premium Valuation: How to Play the Stock",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/palo-alto-networks-trades-premium-155700706.html",
+          "providerPublishTime": 1778083020,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/bgBwh.cYaqXiub8HIMPfDg--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/ea5c4a7c6b8d9ab8a6bd75ec7048391c",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/t6Cq17SKyHElfYwfSHSuIg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/ea5c4a7c6b8d9ab8a6bd75ec7048391c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PANW",
+            "OKTA",
+            "S",
+            "FTNT"
+          ]
+        },
+        {
+          "uuid": "7534f06e-c354-3a30-8526-91c92fa35529",
+          "title": "BTIG Just Got Bullish on Palo Alto Networks: Price Target Climbs to $216 on Improving Channel Checks",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/7534f06e-c354-3a30-8526-91c92fa35529/btig-just-got-bullish-on-palo.html",
+          "providerPublishTime": 1778082516,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/6it_Jqhxt8PSaz.B_l8HOA--~B/aD03Njg7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/a845967fa359511a4eac2b4b30b20dc4",
+                "width": 1366,
+                "height": 768,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/brV.YowAqM0WcUgUT4Dsig--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/a845967fa359511a4eac2b4b30b20dc4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PANW",
+            "CRWD",
+            "FTNT",
+            "ZS",
+            "NVDA"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 119,
+      "timeTakenForQuotes": 467,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

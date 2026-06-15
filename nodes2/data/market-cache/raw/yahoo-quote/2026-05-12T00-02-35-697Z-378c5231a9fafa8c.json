@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-12T00-02-35-697Z-378c5231a9fafa8c",
+  "storedAt": "2026-05-12T00:02:35.697Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=AIG",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-12T00:02:35.697Z",
+    "data": null,
+    "error": null
+  }
+}

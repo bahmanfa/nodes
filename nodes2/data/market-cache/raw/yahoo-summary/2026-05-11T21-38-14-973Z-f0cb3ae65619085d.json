@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-summary/2026-05-11T21-38-14-973Z-f0cb3ae65619085d",
+  "storedAt": "2026-05-11T21:38:14.973Z",
+  "meta": {
+    "provider": "yahoo-summary"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/GLD?modules=price,summaryDetail,financialData,defaultKeyStatistics,assetProfile,calendarEvents,earningsTrend,recommendationTrend",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-11T21:38:14.973Z",
+    "data": null,
+    "error": null
+  }
+}

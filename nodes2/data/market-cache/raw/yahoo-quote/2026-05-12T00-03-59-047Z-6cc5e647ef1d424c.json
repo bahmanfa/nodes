@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-12T00-03-59-047Z-6cc5e647ef1d424c",
+  "storedAt": "2026-05-12T00:03:59.047Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=ADI",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-12T00:03:59.047Z",
+    "data": null,
+    "error": null
+  }
+}

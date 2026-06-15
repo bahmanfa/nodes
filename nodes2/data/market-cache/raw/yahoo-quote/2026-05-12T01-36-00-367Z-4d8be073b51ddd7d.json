@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-12T01-36-00-367Z-4d8be073b51ddd7d",
+  "storedAt": "2026-05-12T01:36:00.367Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=DELL",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-12T01:36:00.367Z",
+    "data": null,
+    "error": null
+  }
+}

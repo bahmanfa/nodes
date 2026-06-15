@@ -1,0 +1,107 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-05-11T21-35-05-141Z-03a39be3009d5c78",
+  "storedAt": "2026-05-11T21:35:05.141Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/EVRG?symbol=EVRG&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1778535305",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:35:05.141Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "EVRG"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            },
+            "timestamp": [
+              1717977600,
+              1720742400,
+              1726704000,
+              1749168000,
+              1755648000,
+              1759363200,
+              1778198400
+            ],
+            "trailingPeRatio": [
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-06-10",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 17.224026,
+                  "fmt": "17.22"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-07-12",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 17.87013,
+                  "fmt": "17.87"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-09-19",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 19.08125,
+                  "fmt": "19.08"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-06-06",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 17.168421,
+                  "fmt": "17.17"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-08-20",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 19.945055,
+                  "fmt": "19.95"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-10-02",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 20.903846,
+                  "fmt": "20.90"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2026-05-08",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 21.75,
+                  "fmt": "21.75"
+                }
+              }
+            ]
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

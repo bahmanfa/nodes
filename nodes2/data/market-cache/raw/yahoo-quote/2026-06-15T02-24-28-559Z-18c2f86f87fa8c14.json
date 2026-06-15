@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-06-15T02-24-28-559Z-18c2f86f87fa8c14",
+  "storedAt": "2026-06-15T02:24:28.560Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=FOXA",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-06-15T02:24:28.559Z",
+    "data": null,
+    "error": null
+  }
+}

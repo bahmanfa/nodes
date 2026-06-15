@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-summary/2026-05-12T00-03-59-102Z-7dfc585445f7c2c9",
+  "storedAt": "2026-05-12T00:03:59.102Z",
+  "meta": {
+    "provider": "yahoo-summary"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/AKAM?modules=price,summaryDetail,financialData,defaultKeyStatistics,assetProfile,calendarEvents,earningsTrend,recommendationTrend",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-12T00:03:59.102Z",
+    "data": null,
+    "error": null
+  }
+}

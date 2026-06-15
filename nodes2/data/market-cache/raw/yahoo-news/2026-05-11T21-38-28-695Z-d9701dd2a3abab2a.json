@@ -1,0 +1,304 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-38-28-695Z-d9701dd2a3abab2a",
+  "storedAt": "2026-05-11T21:38:28.695Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=VWO&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:38:28.695Z",
+    "data": {
+      "explains": [],
+      "count": 8,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "cc25b203-08a8-317a-8520-dea76fc180c9",
+          "title": "Global Equity ETFs in Focus as AI Optimism Drives Fresh Inflows",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/global-equity-etfs-focus-ai-164100214.html",
+          "providerPublishTime": 1777048860,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Zs3ClkI_RW4eOR2WcXwYUQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/e9c25b0f48bbe5a76e677122fd61f60d",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/tkC9SRTG40s2jkeP6qnl7w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/e9c25b0f48bbe5a76e677122fd61f60d",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^VIX",
+            "DFAI",
+            "VEIEX",
+            "VEMAX",
+            "VEMIX",
+            "VEMRX",
+            "VWO",
+            "EEM",
+            "VGTSX",
+            "VTIAX",
+            "VTISX",
+            "VTPSX",
+            "VTSNX",
+            "VXUS",
+            "AVDE",
+            "SCHF",
+            "IEMG"
+          ]
+        },
+        {
+          "uuid": "c709078d-06a4-3de0-b2a1-f21e401e7938",
+          "title": "2026 Is the Year to Pick Your Emerging-Market ETF Carefully",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/c709078d-06a4-3de0-b2a1-f21e401e7938/2026-is-the-year-to-pick-your.html",
+          "providerPublishTime": 1776948182,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.MOmQjzoESwc7VPBX.UHiw--~B/aD03Njc7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/6a74d7cc7102752487b910baadb0da94",
+                "width": 1366,
+                "height": 767,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/3apjMu31q0ZIbLs0mHjQsw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/6a74d7cc7102752487b910baadb0da94",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DX-Y.NYB",
+            "TSM",
+            "EEM",
+            "VEIEX",
+            "VEMAX",
+            "VEMIX",
+            "VEMRX",
+            "VWO",
+            "AVEM",
+            "005930.KS",
+            "000660.KS"
+          ]
+        },
+        {
+          "uuid": "35827c57-422d-3809-b17e-2b8f4649b15d",
+          "title": "EZA’s 112% Decade Return Comes With Rand Risk Most Investors Overlook",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/35827c57-422d-3809-b17e-2b8f4649b15d/eza%E2%80%99s-112%25-decade-return.html",
+          "providerPublishTime": 1775222520,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/l6E2lq_pJ5p4xIrJc1KVcQ--~B/aD0xMDAwO3c9MTUwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/24_7_wall_st__718/1a2e2fd0eba3e32eceaab49f14c17765",
+                "width": 1500,
+                "height": 1000,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XWNxdXIVBeg59cjB7O06ZQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/1a2e2fd0eba3e32eceaab49f14c17765",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EZA",
+            "VEIEX",
+            "VEMAX",
+            "VEMIX",
+            "VEMRX",
+            "VERSX",
+            "VWO",
+            "EEM"
+          ]
+        },
+        {
+          "uuid": "75518c9d-8bfb-3bb7-a5df-ffd790d4089c",
+          "title": "Is Vanguard Emerging Markets Stock Index Investor (VEIEX) a Strong Mutual Fund Pick Right Now?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/news/vanguard-emerging-markets-stock-index-120002071.html",
+          "providerPublishTime": 1772625602,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5w_iAw5naBqMPrzpIECi9Q--~B/aD02NzU7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/670d1917693293f70179651625deb88f",
+                "width": 900,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/82vTT3Qpw8CPaF_PJ7Ek7w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/670d1917693293f70179651625deb88f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VEIEX",
+            "VEMAX",
+            "VEMIX",
+            "VEMRX",
+            "VWO"
+          ]
+        },
+        {
+          "uuid": "07ad727c-a07a-3ad3-aff6-ef5fff897bd9",
+          "title": "Should Emerging Market ETFs Play a Bigger Role in Your Portfolio?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/news/emerging-market-etfs-play-bigger-160700129.html",
+          "providerPublishTime": 1772208420,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UX2F0jVzo1q5W.Xu.VooRA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/ec93e4a47652cf9206c52a690222a4bc",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YEhTo7rFZTCpmK0dAg_N1A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/ec93e4a47652cf9206c52a690222a4bc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EEM",
+            "AVEM",
+            "SPEM",
+            "VEIEX",
+            "VEMAX",
+            "VEMIX",
+            "VEMRX",
+            "VWO",
+            "IEMG",
+            "^VIX"
+          ]
+        },
+        {
+          "uuid": "7f5967c7-9e8c-3e2b-932b-6853c9abeecd",
+          "title": "How VWO Compares With Other Emerging Markets ETFs",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/7f5967c7-9e8c-3e2b-932b-6853c9abeecd/how-vwo-compares-with-other.html",
+          "providerPublishTime": 1771331700,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/t71fXFhGddb34qPFd8vFdA--~B/aD04Mzk7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/3d02b46003564f1c03d6290650259bee",
+                "width": 1400,
+                "height": 839,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cnCyxyRl8R3zvRfEJE7XBA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/3d02b46003564f1c03d6290650259bee",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VWO",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "a55e44c3-b045-3d23-87d5-5a84f6cf14df",
+          "title": "Buy 2 Vanguard Index Funds to Beat the S&P 500 in the Next Decade, According to Wall Street Analysts",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/a55e44c3-b045-3d23-87d5-5a84f6cf14df/buy-2-vanguard-index-funds-to.html",
+          "providerPublishTime": 1771234320,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/8U6VMFaxpNnZnc30EGO7cw--~B/aD05MzQ7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/7c8569fee62fde474f32964274808955",
+                "width": 1400,
+                "height": 934,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zkhl3QOrO6Xnk8i1zYCR_Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/7c8569fee62fde474f32964274808955",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^GSPC",
+            "VWO"
+          ]
+        },
+        {
+          "uuid": "7d1c424e-4fc5-3c4a-8894-aa589d38887c",
+          "title": "An Asset That Made People Rich In The Late 2000s Is Soaring Again",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/7d1c424e-4fc5-3c4a-8894-aa589d38887c/an-asset-that-made-people.html",
+          "providerPublishTime": 1770901205,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/G0swvTUEdliAExRjWrwzCQ--~B/aD01NjM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/c19221cf591b009ded2e9496a6ba2ae3",
+                "width": 1000,
+                "height": 563,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Rvyw0V7imCS5aVje1XKxAA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/c19221cf591b009ded2e9496a6ba2ae3",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "IEMG",
+            "^GSPC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 111,
+      "timeTakenForQuotes": 458,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

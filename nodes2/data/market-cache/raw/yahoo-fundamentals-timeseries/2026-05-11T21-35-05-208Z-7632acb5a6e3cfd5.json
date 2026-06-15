@@ -1,0 +1,77 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-05-11T21-35-05-208Z-7632acb5a6e3cfd5",
+  "storedAt": "2026-05-11T21:35:05.208Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/VTR?symbol=VTR&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1778535305",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:35:05.208Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "VTR"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            },
+            "timestamp": [
+              1749168000,
+              1755648000,
+              1759363200,
+              1778198400
+            ],
+            "trailingPeRatio": [
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-06-06",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 192.848485,
+                  "fmt": "192.85"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-08-20",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 160.883721,
+                  "fmt": "160.88"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-10-02",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 161.837209,
+                  "fmt": "161.84"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2026-05-08",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 158.654545,
+                  "fmt": "158.65"
+                }
+              }
+            ]
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

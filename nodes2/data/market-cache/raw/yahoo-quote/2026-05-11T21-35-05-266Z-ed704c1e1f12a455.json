@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-11T21-35-05-266Z-ed704c1e1f12a455",
+  "storedAt": "2026-05-11T21:35:05.266Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=SNDL",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-11T21:35:05.266Z",
+    "data": null,
+    "error": null
+  }
+}

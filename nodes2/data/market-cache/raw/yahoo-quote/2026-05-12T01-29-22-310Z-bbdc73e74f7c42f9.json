@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-12T01-29-22-310Z-bbdc73e74f7c42f9",
+  "storedAt": "2026-05-12T01:29:22.310Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=AKAM",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-12T01:29:22.310Z",
+    "data": null,
+    "error": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-12T00-02-35-541Z-a5c09e17733f987e",
+  "storedAt": "2026-05-12T00:02:35.541Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=VICI",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-12T00:02:35.541Z",
+    "data": null,
+    "error": null
+  }
+}

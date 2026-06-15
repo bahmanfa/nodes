@@ -1,0 +1,351 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-12T01-36-00-043Z-a2704d485bcb1b66",
+  "storedAt": "2026-05-12T01:36:00.043Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=INTC&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-12T01:36:00.043Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "3680b7b3-6abb-325f-98be-9dcaca282f8d",
+          "title": "Micron vs. Sandisk: Which Memory Stock Is the Better Buy Right Now?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/3680b7b3-6abb-325f-98be-9dcaca282f8d/micron-vs.-sandisk%3A-which.html",
+          "providerPublishTime": 1778548800,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4TGT6FomB0G5VGEs_6_NDw--~B/aD01NDk7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e7257f145492dcb82e6d7487455aed3f",
+                "width": 1200,
+                "height": 549,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/xGse2VTXjdWfDcPNqiIHKg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e7257f145492dcb82e6d7487455aed3f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MU",
+            "SNDK",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "8da06083-00a2-3310-8660-6fb8cbe0a17a",
+          "title": "Figma's Next Earnings Report on May 14 Could Send the Stock Soaring. Here's Why.",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/8da06083-00a2-3310-8660-6fb8cbe0a17a/figma%27s-next-earnings-report.html",
+          "providerPublishTime": 1778545200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/jaojMvGTnMXgrZ7MHETCPQ--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/3a32a99efb7f13913d331638d62c3978",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YpOlG3WPJqsz_lzFor5GQw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/3a32a99efb7f13913d331638d62c3978",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FIG",
+            "ANTH.PVT",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "5df4bc56-357c-3b98-be56-4f5552017831",
+          "title": "Brookfield Corp's Next Earnings Report on May 14 Could Send the Stock Soaring. Here's Why.",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/5df4bc56-357c-3b98-be56-4f5552017831/brookfield-corp%27s-next.html",
+          "providerPublishTime": 1778545200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/kfAxke_J2dw4KEQR5jr72Q--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e8b26158df5e652e4eb8253f853f125c",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cq54p_wWxunH9zKfD3nCaA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e8b26158df5e652e4eb8253f853f125c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BN",
+            "NVDA",
+            "^GSPC",
+            "INTC",
+            "BAM"
+          ]
+        },
+        {
+          "uuid": "22f0d2c8-8129-3d8d-9a33-12fc7caff131",
+          "title": "How Do You Know When to Sell a Winning Stock?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/know-sell-winning-stock-225600779.html",
+          "providerPublishTime": 1778540160,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/hb34T5JpqfOKFdxuauyatA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/560ce7090345bb7408c706b8e0a8c3fc",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/WGxO6Lux22KyfhfK1ELLQA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/560ce7090345bb7408c706b8e0a8c3fc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "INTC",
+            "MU",
+            "CAT"
+          ]
+        },
+        {
+          "uuid": "63ede633-74a7-3656-9e9e-3ba2bb64dad6",
+          "title": "What Happens to Taiwan Semiconductor Stock if the AI Build-Out Slows Down? Here's My Answer.",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/63ede633-74a7-3656-9e9e-3ba2bb64dad6/what-happens-to-taiwan.html",
+          "providerPublishTime": 1778539860,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/MoPSPMDBM0BM8bc7hKA.tQ--~B/aD03ODc7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/4e042fb71b0d0da53facd7a615779ac7",
+                "width": 1400,
+                "height": 787,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/6Sj8u5erq1PUrz0Ju4Bh5A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/4e042fb71b0d0da53facd7a615779ac7",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TSM",
+            "NVDA",
+            "INTC",
+            "MSFT",
+            "GOOG"
+          ]
+        },
+        {
+          "uuid": "e9e22c7b-b47e-3d3f-afe2-dd76ce6ee730",
+          "title": "SoundHound AI Stock Falls After Earnings: Should You Buy the Dip?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/e9e22c7b-b47e-3d3f-afe2-dd76ce6ee730/soundhound-ai-stock-falls.html",
+          "providerPublishTime": 1778538019,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1hUH18lY5vqTQYZN4e1fBA--~B/aD04MDE7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6628c82b2ecd829ad9e24066b3300ca7",
+                "width": 1200,
+                "height": 801,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9D6eDRxyUaOJcZa_xlHYpw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6628c82b2ecd829ad9e24066b3300ca7",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SOUN",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "5f4a1471-3158-3f7c-b765-2992fa396b66",
+          "title": "Apple Intel Chip Pact Adds New Angle To Supply Chain Story",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-intel-chip-pact-adds-221847247.html",
+          "providerPublishTime": 1778537927,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fBnY8upz5XxbZDDWlufZ9w--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/69084628647944e382f8e555f97913e8",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/foN3eFZWC9tLTJfgfqJIuQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/69084628647944e382f8e555f97913e8",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AAPL",
+            "INTC",
+            "TSM"
+          ]
+        },
+        {
+          "uuid": "fb5057a9-4dfc-3cdf-863d-321a4d1f0920",
+          "title": "Stocks to Watch: Moderna, Lumentum, Intel, Fox",
+          "publisher": "The Wall Street Journal",
+          "link": "https://finance.yahoo.com/m/fb5057a9-4dfc-3cdf-863d-321a4d1f0920/stocks-to-watch%3A-moderna%2C.html",
+          "providerPublishTime": 1778536128,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Lj_HzqGoLqJzAE7yQ6QlwQ--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/e7c0bb36d5e67181b2782be7c2dadb8c",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cTPdF__ZSDYD4GRiXC8juA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/e7c0bb36d5e67181b2782be7c2dadb8c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "LITE",
+            "MFIC",
+            "MRNA",
+            "INTC",
+            "APO",
+            "FOX",
+            "FOXA",
+            "MU",
+            "COHR",
+            "^NDX",
+            "^GSPC",
+            "GLW"
+          ]
+        },
+        {
+          "uuid": "e4f57db7-10f4-3c8c-a3ab-527dc1dec715",
+          "title": "A Tiny Biotech Just Beat AbbVie's $17 Billion Drug. Should Investors Be Worried?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/e4f57db7-10f4-3c8c-a3ab-527dc1dec715/a-tiny-biotech-just-beat.html",
+          "providerPublishTime": 1778535300,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/U3MsMaWs6.CVR7W.YXgUng--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c373877772c61369e5b7f27cfb738870",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/FUMWC5LWNh0vWPMffA0YwA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c373877772c61369e5b7f27cfb738870",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ABBV",
+            "ORKA",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "e28c27d7-185a-313d-9ee9-259a3a633737",
+          "title": "Stock Market Today, May 11: Markets Inch Upwards Even As Oil Prices Rise",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/e28c27d7-185a-313d-9ee9-259a3a633737/stock-market-today%2C-may-11%3A.html",
+          "providerPublishTime": 1778535138,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Ioww6HwEdI4T5kyfUchNfg--~B/aD0xODA7dz0zMDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/6470a161c4402c855b3eb26dbc820806",
+                "width": 300,
+                "height": 180,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9JE4N0c3LnwNebwUcBbq7g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6470a161c4402c855b3eb26dbc820806",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MU",
+            "CL=F",
+            "^GSPC",
+            "^DJI",
+            "INTC",
+            "SPAX.PVT",
+            "^IXIC",
+            "DELL",
+            "MRNA",
+            "RKLB"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 92,
+      "timeTakenForQuotes": 458,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

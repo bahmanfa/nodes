@@ -1,0 +1,263 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T16-34-14-303Z-02484eafd0f2e4a4",
+  "storedAt": "2026-05-11T16:34:14.303Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=ALGN&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T16:34:14.303Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "407e9b9c-3b26-34dc-9d54-6197b2ba9896",
+          "title": "Clear Aligner Market Report: 2026 Edition Now Available",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/clear-aligner-market-report-2026-100300372.html",
+          "providerPublishTime": 1778493780,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/HP.E8HUfnyGeLtMAKwLgAQ--~B/aD01ODt3PTQ4MDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/globenewswire.com/93d5b27580f67db722dd7c112e43e8bc",
+                "width": 480,
+                "height": 58,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KPtVInxraKsLNBMRw1U5aw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/93d5b27580f67db722dd7c112e43e8bc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ALGN",
+            "STMN.SW"
+          ]
+        },
+        {
+          "uuid": "bf1b55f0-b322-34c4-86f1-ce9aa4884bb0",
+          "title": "What Makes Align Technology (ALGN) a New Buy Stock",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/makes-align-technology-algn-buy-160004597.html",
+          "providerPublishTime": 1778083204,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ZVGBNd2_.kAicju5mLde7g--~B/aD02MDA7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/71afbbc0512eb3c471136d93f39079c9",
+                "width": 900,
+                "height": 600,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/lCdXNO5h4hmjtS7ps0voGA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/71afbbc0512eb3c471136d93f39079c9",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ALGN"
+          ]
+        },
+        {
+          "uuid": "52811e82-1ea3-36bf-98fb-f54348837206",
+          "title": "Is Agenus (AGEN) Stock Outpacing Its Medical Peers This Year?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/agenus-agen-stock-outpacing-medical-134003987.html",
+          "providerPublishTime": 1778074803,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eeFsK50..hTdRBoBNDEyoA--~B/aD03MTE7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d2f7ed3d1940141716bfd200f5c94c6b",
+                "width": 900,
+                "height": 711,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/U.GeD2pq81ETtKFpwtAvMA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d2f7ed3d1940141716bfd200f5c94c6b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AGEN",
+            "ALGN"
+          ]
+        },
+        {
+          "uuid": "2e9a44ab-d775-3a36-9368-5ae455cabac6",
+          "title": "Earnings Beat: Align Technology, Inc. Just Beat Analyst Forecasts, And Analysts Have Been Updating Their Models",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/earnings-beat-align-technology-inc-124732591.html",
+          "providerPublishTime": 1777726052,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/NFD.T3NfMyrXeSf7VxuGFw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/088f081dea82b965b975cedaf339e620",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/NQZ.4UTQusbG7fpOs.iBeQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/088f081dea82b965b975cedaf339e620",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ALGN"
+          ]
+        },
+        {
+          "uuid": "94837fc8-f5f7-34a8-9fb4-839e35709554",
+          "title": "Align Technology Announces $200 Million Share Repurchase Plan",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/align-technology-announces-200-million-104005293.html",
+          "providerPublishTime": 1777632005,
+          "type": "STORY",
+          "relatedTickers": [
+            "ALGN"
+          ]
+        },
+        {
+          "uuid": "599d1db6-491d-3d52-bd18-dd8d3d27af0b",
+          "title": "Align Technology Announces $200 Million Open Market Repurchase",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/align-technology-announces-200-million-095500843.html",
+          "providerPublishTime": 1777629300,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/oYZzEFKep47lePeHGzcwGw--~B/aD05ODg7dz0yNTM0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/90ee9dc6eea8906ce62a38bc09dec27a",
+                "width": 2534,
+                "height": 988,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/07wr8r.8l3vhe5yrwIgzYg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/90ee9dc6eea8906ce62a38bc09dec27a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ALGN"
+          ]
+        },
+        {
+          "uuid": "37f927c1-3a7e-3100-82ac-d05cd7d37605",
+          "title": "Align Technology Showcases Latest Advances in Integrated Digital Orthodontics and Previews 2026 Innovation at AAO Annual Session",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/align-technology-showcases-latest-advances-185500053.html",
+          "providerPublishTime": 1777575300,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/i__MbePbyjqg2_5TedRBTg--~B/aD0zMjA7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/f129973f11067ac72ed6ad2b5be17596",
+                "width": 480,
+                "height": 320,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/sKM0GeH6zAKKOGmCFc.GPA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/f129973f11067ac72ed6ad2b5be17596",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ALGN"
+          ]
+        },
+        {
+          "uuid": "4d1c1e89-c72a-3793-9711-83f3d20392d7",
+          "title": "ALGN Stock Up Post Q1 Earnings and Revenue Beat, Margins Rise",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/algn-stock-post-q1-earnings-171000905.html",
+          "providerPublishTime": 1777569000,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/X_G78K7TS0Wks9k_NbYhwg--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/181d5ab1675d8aae9c53428215552644",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/vABZeSgWA8dsasAI3N0xLg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/181d5ab1675d8aae9c53428215552644",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ALGN",
+            "GMED"
+          ]
+        },
+        {
+          "uuid": "f4b50b25-bc95-34d8-99f9-01c40324dd72",
+          "title": "Leerink Partners Adjusts Align Technology Price Target to $230 From $225",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/leerink-partners-adjusts-align-technology-153637704.html",
+          "providerPublishTime": 1777563397,
+          "type": "STORY",
+          "relatedTickers": [
+            "ALGN"
+          ]
+        },
+        {
+          "uuid": "1ab362a9-e505-380f-81e9-0364d46e8fdb",
+          "title": "Evercore ISI Adjusts Align Technology Price Target to $220 From $200",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-align-technology-153630196.html",
+          "providerPublishTime": 1777563390,
+          "type": "STORY",
+          "relatedTickers": [
+            "ALGN"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 197,
+      "timeTakenForQuotes": 452,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-05-12T00-00-05-122Z-6f2f87085d84b348",
+  "storedAt": "2026-05-12T00:00:05.122Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/INTC?symbol=INTC&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1778544004",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-12T00:00:05.122Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "INTC"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            },
+            "timestamp": [
+              1717977600,
+              1720742400,
+              1726704000,
+              1768953600
+            ],
+            "trailingPeRatio": [
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-06-10",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 31.886598,
+                  "fmt": "31.89"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-07-12",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 35.556701,
+                  "fmt": "35.56"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-09-19",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 88.083333,
+                  "fmt": "88.08"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2026-01-21",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 904.166667,
+                  "fmt": "904.17"
+                }
+              }
+            ]
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

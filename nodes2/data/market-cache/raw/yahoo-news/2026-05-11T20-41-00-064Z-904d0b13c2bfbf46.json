@@ -1,0 +1,321 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T20-41-00-064Z-904d0b13c2bfbf46",
+  "storedAt": "2026-05-11T20:41:00.064Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=FDX&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T20:41:00.064Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "c5cc6c65-ebac-3e75-890f-240a90e3c64e",
+          "title": "Hiring Our Heroes 2026 Small Business Grant Program Awards",
+          "publisher": "ACCESS Newswire",
+          "link": "https://finance.yahoo.com/economy/policy/articles/hiring-heroes-2026-small-business-153000241.html",
+          "providerPublishTime": 1778513400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ArFNhcMzgjXi_xsU9BGiyg--~B/aD00MDA7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/accesswire.ca/633db898584be2d47b01b9090f5904c1",
+                "width": 400,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_mT9zvnGZSETjFDWc6qjiQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/accesswire.ca/633db898584be2d47b01b9090f5904c1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FDX"
+          ]
+        },
+        {
+          "uuid": "bed04ffb-759e-32af-9c4c-990efa19fece",
+          "title": "BofA Just Picked FedEx Stock as One of Its Best Ideas: Logistics Giant Joins the US 1 List",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/bed04ffb-759e-32af-9c4c-990efa19fece/bofa-just-picked-fedex-stock.html",
+          "providerPublishTime": 1778511689,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/6yeMpIZX8Zg6n_bXZhx9Tg--~B/aD03Njg7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/a035f6b75bf9350a4cd84ff98c25593e",
+                "width": 1366,
+                "height": 768,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DxTMbrObtmwagCWVyQzkFg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/a035f6b75bf9350a4cd84ff98c25593e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMZN",
+            "CHRW",
+            "GLW",
+            "FDX",
+            "UPS"
+          ]
+        },
+        {
+          "uuid": "10bfc1d2-c356-32bf-8ce4-02e0544fe0a6",
+          "title": "Postal Service hires former UPS logistics exec as chief strategy officer",
+          "publisher": "FreightWaves",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/postal-hires-former-ups-logistics-142054412.html",
+          "providerPublishTime": 1778509254,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0PUS6SJHqP3RtpfqmDDEww--~B/aD0xMDgwO3c9MTkyMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/freightwaves_373/468c0c2a4994353637211e777940ef4c",
+                "width": 1920,
+                "height": 1080,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IFN6kd55WNz1bPau82ZkjA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/freightwaves_373/468c0c2a4994353637211e777940ef4c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "UPS",
+            "FDX"
+          ]
+        },
+        {
+          "uuid": "3cf01533-c9fb-32f4-b035-9aaa29a2bd5d",
+          "title": "FedEx Announces Effectiveness of Form 10 Registration Statement for FedEx Freight",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fedex-announces-effectiveness-form-10-132900073.html",
+          "providerPublishTime": 1778506140,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/7N7qtMAMzCH_a8_2dKGe2Q--~B/aD01MTI7dz0xMDI0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/e3e989244cc90d3d9f6f525b217d5282",
+                "width": 1024,
+                "height": 512,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/W.VIUzYZIHLgLk22f6AHUg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/e3e989244cc90d3d9f6f525b217d5282",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FDX"
+          ]
+        },
+        {
+          "uuid": "2aef1157-578d-3561-b0bb-657db579bdd4",
+          "title": "UPS and FedEx up international fuel surcharge rates, add surge fees",
+          "publisher": "Supply Chain Dive",
+          "link": "https://finance.yahoo.com/m/2aef1157-578d-3561-b0bb-657db579bdd4/ups-and-fedex-up.html",
+          "providerPublishTime": 1778492580,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/uEUqatI8.fqqyqdqIVr6vw--~B/aD05MDA7dz0xNjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/supply_chain_dive_429/b4b1e6e7dd82560994e1de57c346428f",
+                "width": 1600,
+                "height": 900,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_K9s16enQkuuRhyCOaYXxA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/supply_chain_dive_429/b4b1e6e7dd82560994e1de57c346428f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "UPS",
+            "FDX"
+          ]
+        },
+        {
+          "uuid": "c139caea-2062-3fbe-ac8d-6c6dc3c0fe22",
+          "title": "Court rules against Section 122 tariffs: new legal risks for future tariffs?",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/economy/policy/articles/court-rules-against-section-122-102151481.html",
+          "providerPublishTime": 1778408511,
+          "type": "STORY",
+          "relatedTickers": [
+            "F",
+            "GM",
+            "FDX"
+          ]
+        },
+        {
+          "uuid": "65662845-686e-3d42-8b28-79ad319193f6",
+          "title": "ServiceNow Aims To Be Enterprise AI Control Plane After Knowledge 2026",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/servicenow-aims-enterprise-ai-control-212902004.html",
+          "providerPublishTime": 1778275742,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/gzsre93CkAVm1vppXuD8zw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/18025f19ad65d7f61b1ca86255ab2076",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ugq0WRK0VMLEYXjH9u.iKg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/18025f19ad65d7f61b1ca86255ab2076",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NOW",
+            "0992.HK",
+            "MSFT",
+            "FDX",
+            "NVDA"
+          ]
+        },
+        {
+          "uuid": "3bbb9cd6-3b98-437e-a741-5b62b37ccb58",
+          "title": "Mother's Day flowers to come with a bigger price tag this year",
+          "publisher": "Yahoo Finance Video",
+          "link": "https://finance.yahoo.com/video/mothers-day-flowers-to-come-with-a-bigger-price-tag-this-year-211836017.html",
+          "providerPublishTime": 1778275116,
+          "type": "VIDEO",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/feNmR3oO4odAHOz1.HDokw--~B/aD0yNTEyO3c9NDQ2NzthcHBpZD15dGFjaHlvbg--/https://d29szjachogqwa.cloudfront.net/images/user-uploaded/efdd1770-debe-11ed-abf7-dc705a49b515_e2f8f7489372a087c0e9efbc42bd18527c18d1ce10c78eae3d20b2e83c62d024.com/creatr-uploaded-images/2023-04/efdd1770-debe-11ed-abf7-dc705a49b515",
+                "width": 4467,
+                "height": 2512,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.d2_UMxPU2JFL3MmD03d.A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://d29szjachogqwa.cloudfront.net/images/user-uploaded/efdd1770-debe-11ed-abf7-dc705a49b515_e2f8f7489372a087c0e9efbc42bd18527c18d1ce10c78eae3d20b2e83c62d024.com/creatr-uploaded-images/2023-04/efdd1770-debe-11ed-abf7-dc705a49b515",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMZN",
+            "FDX"
+          ]
+        },
+        {
+          "uuid": "4a529b5b-1345-3028-bb98-15696dca51c2",
+          "title": "Stock Market Soars On Tumbling Oil Prices, Strong Earnings: Weekly Review",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/4a529b5b-1345-3028-bb98-15696dca51c2/stock-market-soars-on.html",
+          "providerPublishTime": 1778257192,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/CnSGVW3f3m4rKvnt.FBiSA--~B/aD01NzI7dz0xMDEyO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/ab4fc1215edd43c3de789c54de1750ea",
+                "width": 1012,
+                "height": 572,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/kHLC3MOc7FE8QNw1hIL4Xg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/ab4fc1215edd43c3de789c54de1750ea",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "^GSPC",
+            "NVDA",
+            "AMD",
+            "GLW",
+            "IREN",
+            "FDX",
+            "UPS",
+            "NET",
+            "STRL",
+            "AKAM",
+            "DDOG",
+            "FSLY",
+            "ANET",
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "f090f0bf-4fdc-3910-a9a5-1f12d66a1d5d",
+          "title": "Amazon Is Coming for Trucking. What It Means for FedEx and UPS.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/f090f0bf-4fdc-3910-a9a5-1f12d66a1d5d/amazon-is-coming-for.html",
+          "providerPublishTime": 1778247900,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/N7SNTtCtDXmMt.gJCZDT8Q--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/0799e154704c70228836e29b041f725d",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/mVvwDhzknTnVcBjixFd6zg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/0799e154704c70228836e29b041f725d",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMZN",
+            "FDX",
+            "UPS"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 153,
+      "timeTakenForQuotes": 452,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

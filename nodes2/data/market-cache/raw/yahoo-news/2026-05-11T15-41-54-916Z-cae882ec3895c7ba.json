@@ -1,0 +1,323 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-41-54-916Z-cae882ec3895c7ba",
+  "storedAt": "2026-05-11T15:41:54.916Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=AVGO&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:41:54.916Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "ba74dc63-acc3-3547-b73c-4a2b44581401",
+          "title": "AI chip stocks surge as investors refocus on growth",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/ai-chip-stocks-surge-investors-122602017.html",
+          "providerPublishTime": 1778502362,
+          "type": "STORY",
+          "relatedTickers": [
+            "MU",
+            "AMD",
+            "NVDA",
+            "QCOM",
+            "AVGO",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "219c9e5f-bb5e-3e5c-9052-2d5ebdc91ef8",
+          "title": "This AI Stock Is Now Worth More Than Tesla, Meta And Walmart",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/219c9e5f-bb5e-3e5c-9052-2d5ebdc91ef8/this-ai-stock-is-now-worth.html",
+          "providerPublishTime": 1778498203,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/32GBmzWGDdIs7XL6LgsRFg--~B/aD01NjM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/4456afb1462014925439159cd5d395b7",
+                "width": 1000,
+                "height": 563,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_UfpeYNthvAdfCRIJ7Z8Nw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/4456afb1462014925439159cd5d395b7",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TSLA",
+            "VOO",
+            "SPY",
+            "AVGO",
+            "^GSPC",
+            "META",
+            "WMT"
+          ]
+        },
+        {
+          "uuid": "f7144707-0c18-37c8-b36d-761b84100a47",
+          "title": "Broadcom's Future $100 Billion Custom Chip Business Is Your Sign to Buy Now",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/f7144707-0c18-37c8-b36d-761b84100a47/broadcom%27s-future-%24100.html",
+          "providerPublishTime": 1778493900,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/JXlkvlJjcgSwWgSSQmX25w--~B/aD05MzQ7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/f40da8c7189ee565abe6e308826f387a",
+                "width": 1400,
+                "height": 934,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/usjOSERn87p.JJk8Gptu2g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/f40da8c7189ee565abe6e308826f387a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "7d6f4f6b-b281-38b3-a6e6-280da05b4d43",
+          "title": "Arcfra and RackWare Partner to Strengthen Enterprise-Grade Disaster Recovery",
+          "publisher": "PR Newswire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/arcfra-rackware-partner-strengthen-enterprise-061100971.html",
+          "providerPublishTime": 1778479860,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/xI279CgqseRARTQICfz4eg--~B/aD0xNjt3PTE2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/prnewswire.com/de84a694fdd961373eb1be6f4a25ef50",
+                "width": 16,
+                "height": 16,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/sPZc_YhalkUnEsoKBS.KMg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/prnewswire.com/de84a694fdd961373eb1be6f4a25ef50",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO"
+          ]
+        },
+        {
+          "uuid": "a91be7d6-5ba4-3acc-a83a-967499f4b870",
+          "title": "Broadcom Weighs Record Private Credit To Extend AI Chip Lead",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-weighs-record-private-credit-041950050.html",
+          "providerPublishTime": 1778473190,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/q7CEgJDIR38z7SHlrATgRA--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/dfc5c49a1ab838a9c236bef742ffecf1",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Li2FbprcZyz2DyuRz5g7iQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/dfc5c49a1ab838a9c236bef742ffecf1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO",
+            "APO",
+            "GOOG",
+            "ANTH.PVT",
+            "META"
+          ]
+        },
+        {
+          "uuid": "112a62e1-39a9-37ed-bd33-e436abac2b4e",
+          "title": "Goldman Sachs resets Broadcom stock forecast",
+          "publisher": "TheStreet",
+          "link": "https://finance.yahoo.com/m/112a62e1-39a9-37ed-bd33-e436abac2b4e/goldman-sachs-resets-broadcom.html",
+          "providerPublishTime": 1778437980,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/qh42i8z..ar96EnMfdjPEQ--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/thestreet_881/84e404aa189d657bf368a009568617fe",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/yhxJ72xD1g1cIo.rOnL1Hw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/thestreet_881/84e404aa189d657bf368a009568617fe",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO",
+            "^GSPC",
+            "META",
+            "INTC",
+            "GOOG",
+            "ANTH.PVT"
+          ]
+        },
+        {
+          "uuid": "9b09c7de-4ec2-3b23-8bd1-0c31434a51b6",
+          "title": "Broadcom Hits a Bottleneck as OpenAI Revenue Concerns Claim Their First Casualty",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/9b09c7de-4ec2-3b23-8bd1-0c31434a51b6/broadcom-hits-a-bottleneck-as.html",
+          "providerPublishTime": 1778428802,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/FZRAWdIAFC4kuzK0syEIgw--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/ddd2e59ca997446a54038ad9bea7716b",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/o0wYqC3ZSqSRybvw59z9ew--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/ddd2e59ca997446a54038ad9bea7716b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO",
+            "$SPX",
+            "GOOG",
+            "MSFT",
+            "GOOGL"
+          ]
+        },
+        {
+          "uuid": "ce38ab2d-2c2f-395c-bf56-499797917404",
+          "title": "BlackRock’s Larry Fink Says AI Is Creating a New Trillion Dollar Asset Class — And Trump’s Policies May Accelerate It",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/ce38ab2d-2c2f-395c-bf56-499797917404/blackrock%E2%80%99s-larry-fink-says.html",
+          "providerPublishTime": 1778353470,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/sSQyo2zahI.huJilx5Eeww--~B/aD03Njc7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/df201b7a110389575bb8b2e4b825cd2f",
+                "width": 1366,
+                "height": 767,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SvBCBOjtcEstAYs7WJFYTw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/df201b7a110389575bb8b2e4b825cd2f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "CEG",
+            "AVGO"
+          ]
+        },
+        {
+          "uuid": "160c0fef-a4a8-32b7-bf54-47b843286668",
+          "title": "Broadcom’s VMware Cloud Foundation 9.1 Targets Enterprise AI And Revenue Mix",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-vmware-cloud-foundation-9-101221775.html",
+          "providerPublishTime": 1778321541,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/q7CEgJDIR38z7SHlrATgRA--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/dfc5c49a1ab838a9c236bef742ffecf1",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Li2FbprcZyz2DyuRz5g7iQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/dfc5c49a1ab838a9c236bef742ffecf1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO"
+          ]
+        },
+        {
+          "uuid": "edc3318a-0154-3865-b23e-4bece2b19f97",
+          "title": "Why the Gap Between Chip and Software Stocks Keeps Getting Wider",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/edc3318a-0154-3865-b23e-4bece2b19f97/why-the-gap-between-chip-and.html",
+          "providerPublishTime": 1778273340,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YoMGJhlQjID.nDMpCD7fTw--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/b3207b8eaf2ce797adc3e7966b73ded9",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/QhUzZoV1jgwgFpGKPj5EKg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/b3207b8eaf2ce797adc3e7966b73ded9",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO",
+            "NVDA",
+            "^GSPC",
+            "IGV"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 102,
+      "timeTakenForQuotes": 476,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

@@ -1,0 +1,386 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-39-02-087Z-137f1e75254ae888",
+  "storedAt": "2026-05-11T21:39:02.087Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=DBC&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:39:02.087Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "629620bd-dce7-31cf-94d7-f6121946de7b",
+          "title": "\"Sell in May\" Is Losing Its Edge: 5 ETFs to Buy",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sell-may-losing-edge-5-130000393.html",
+          "providerPublishTime": 1778245200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UBwwqdTFKXBYwzKRmMJZHA--~B/aD02MDE7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/6efe6782f819956a0aed96c8d3117dbe",
+                "width": 900,
+                "height": 601,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Gdr3wJ4l9ii76LGoQ5Sq0g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/6efe6782f819956a0aed96c8d3117dbe",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MINT",
+            "PPA",
+            "DXJ",
+            "XLK",
+            "DBC"
+          ]
+        },
+        {
+          "uuid": "0a40c3a6-d267-3706-bdd7-b8b9bd53dfa2",
+          "title": "Will Equal Asset ETF Mix Beat Hype in Uncertain Markets?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/equal-asset-etf-mix-beat-120000176.html",
+          "providerPublishTime": 1778155200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UX2F0jVzo1q5W.Xu.VooRA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/ec93e4a47652cf9206c52a690222a4bc",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YEhTo7rFZTCpmK0dAg_N1A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/ec93e4a47652cf9206c52a690222a4bc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "STIP",
+            "QQQ",
+            "DBC",
+            "SPY",
+            "SMH",
+            "MINT",
+            "XLP",
+            "WIP"
+          ]
+        },
+        {
+          "uuid": "b3b65dbe-9d3b-32d8-a083-88f29042b5ec",
+          "title": "Considering \"Sell in May?\" 5 ETFs to Buy Instead",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/considering-sell-may-5-etfs-120000052.html",
+          "providerPublishTime": 1777636800,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/JfUL5E4YISEXXSpNchiB4Q--~B/aD05MDA7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/2305e92898f6283bc99563ad80734aa8",
+                "width": 900,
+                "height": 900,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cJchrAqhQA7N1rsq0RPvNg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/2305e92898f6283bc99563ad80734aa8",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "^GSPC",
+            "^DJI",
+            "DBC",
+            "XLK",
+            "MINT",
+            "USO",
+            "PPA",
+            "^IXIC"
+          ]
+        },
+        {
+          "uuid": "0d3ab7d9-3716-362c-8c52-d23c7350058b",
+          "title": "Commodity ETF (DBC) Hits New 52-Week High",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/commodities/articles/commodity-etf-dbc-hits-52-110000280.html",
+          "providerPublishTime": 1777460400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0K2vxHTAGj_tGrBqjPJ8Cg--~B/aD02MDA7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/f889276f4a638f3c7a79c0e3e6b768c1",
+                "width": 900,
+                "height": 600,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XoWe2u8bPKAKGhfRjcBBFA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/f889276f4a638f3c7a79c0e3e6b768c1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DBC"
+          ]
+        },
+        {
+          "uuid": "d5f5f5ad-1f58-329f-874b-febceb21a06a",
+          "title": "This 1 Commodity ETF Is up 42% as It’s the Perfect Inflation Hedge",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/d5f5f5ad-1f58-329f-874b-febceb21a06a/this-1-commodity-etf-is-up.html",
+          "providerPublishTime": 1776441823,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/G8v3K_NXGAO4ktWsIbbT3w--~B/aD0xMDAwO3c9MTUwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/24_7_wall_st__718/e9ac3a2f24713c0ca106175aad2dfac9",
+                "width": 1500,
+                "height": 1000,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4z6a4bi4B261r8FY92Y1Iw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/e9ac3a2f24713c0ca106175aad2dfac9",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "GC=F",
+            "PDBC",
+            "DBC",
+            "HG=F"
+          ]
+        },
+        {
+          "uuid": "6b818741-a467-34dc-a83b-b9e6b91510a5",
+          "title": "Inflation Risks Likely to Persist: ETFs Worth Watching Now",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/economy/policy/articles/inflation-risks-likely-persist-etfs-155300250.html",
+          "providerPublishTime": 1775577180,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Sn5qzHq6DYnHtVs3W0E6bQ--~B/aD0zNjA7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/5384ee08f5e443a11f70a68e7adf7c5b",
+                "width": 620,
+                "height": 360,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Q.RS0OPLGThucsUimNK0_A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/5384ee08f5e443a11f70a68e7adf7c5b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VIVAX",
+            "VIVIX",
+            "VTV",
+            "VVIAX",
+            "DFLV",
+            "SPHQ",
+            "FTGC",
+            "FQAL",
+            "VBR",
+            "VISVX",
+            "VSIAX",
+            "VSIIX",
+            "DBC",
+            "QUAL",
+            "AVLV",
+            "JQUA",
+            "GSG",
+            "PDBC",
+            "^VIX"
+          ]
+        },
+        {
+          "uuid": "4fd69d8d-5200-3705-bd2a-af8b899b555a",
+          "title": "Commodity ETF (DBC) Touches Fresh 52-Week High",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/commodities/articles/commodity-etf-dbc-touches-fresh-110000202.html",
+          "providerPublishTime": 1773918000,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/aMCT_Lh5K9xNn9.QUdX03w--~B/aD01ODc7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/17a4db66bb13bdabcbf848550a6ea15a",
+                "width": 900,
+                "height": 587,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/tcFLKwhz5YeAyf4wT0.fUA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/17a4db66bb13bdabcbf848550a6ea15a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DBC"
+          ]
+        },
+        {
+          "uuid": "b33ca643-1ed5-3209-a27a-d0b047a8c2f2",
+          "title": "Hedge Iran War Turmoil With These ETF Strategies",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/news/hedge-iran-war-turmoil-etf-170000281.html",
+          "providerPublishTime": 1773421200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Tw87WEC1wh0JNb8.IBuFMA--~B/aD02MDA7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/03fca48475577988aa4e0db94f484b4e",
+                "width": 900,
+                "height": 600,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/yp6cNdqNPYrEVdq5QZT5dA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/03fca48475577988aa4e0db94f484b4e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "SHV",
+            "TLT",
+            "SPY",
+            "CRPT",
+            "DBC",
+            "UUP",
+            "MINT"
+          ]
+        },
+        {
+          "uuid": "38c50aa2-310f-3353-afe4-504420d500af",
+          "title": "ETFs to Play as Oil Surges Past $110 on Middle East Conflict",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/news/etfs-play-oil-surges-past-110000894.html",
+          "providerPublishTime": 1773140400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UX2F0jVzo1q5W.Xu.VooRA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/ec93e4a47652cf9206c52a690222a4bc",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YEhTo7rFZTCpmK0dAg_N1A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/ec93e4a47652cf9206c52a690222a4bc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "DBC",
+            "XLP",
+            "CCOR",
+            "VDADX",
+            "VIG",
+            "VHCIX",
+            "VHT",
+            "RAAX",
+            "SPY",
+            "DBB",
+            "VHYAX",
+            "VYM"
+          ]
+        },
+        {
+          "uuid": "894dcf48-a757-39d9-9366-5e27805b152e",
+          "title": "Inflation Pressure Intensifying? ETFs May Help Stay Prepared",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/news/inflation-pressure-intensifying-etfs-may-162700370.html",
+          "providerPublishTime": 1772814420,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/LRMj.M4qwx40TCMzMXG8tw--~B/aD00MTU7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/bbff68641743b4e4ffd32e20ee440842",
+                "width": 620,
+                "height": 415,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/b10GrV4tQS5aTmWY_Miyxw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/bbff68641743b4e4ffd32e20ee440842",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "VPU",
+            "VUIAX",
+            "GLDM",
+            "IDU",
+            "XLP",
+            "PDBC",
+            "GLD",
+            "IYK",
+            "VDADX",
+            "VIG",
+            "IAU",
+            "XLU",
+            "SCHD",
+            "VCSAX",
+            "VDC",
+            "VHYAX",
+            "VYM",
+            "DBC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 139,
+      "timeTakenForQuotes": 446,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

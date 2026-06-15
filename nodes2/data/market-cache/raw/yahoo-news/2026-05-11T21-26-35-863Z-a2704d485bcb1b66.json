@@ -1,0 +1,329 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-26-35-863Z-a2704d485bcb1b66",
+  "storedAt": "2026-05-11T21:26:35.863Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=INTC&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:26:35.863Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "3bcd0638-52c8-3fd7-b1ae-0d5fc64a1394",
+          "title": "US Equity Indexes Advance, Treasury Yields Rise With Crude Oil as Trump Explores Options to Tame Iran",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-treasury-210926452.html",
+          "providerPublishTime": 1778533766,
+          "type": "STORY",
+          "relatedTickers": [
+            "^GSPC",
+            "^SPX",
+            "LITE",
+            "TTD",
+            "^IXIC",
+            "CL=F",
+            "^DJI",
+            "QCOM",
+            "MU",
+            "TSLA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "a10c1b2d-596f-37eb-8b04-6b076b01e581",
+          "title": "Why Navitas Semiconductor Rallied Today",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/a10c1b2d-596f-37eb-8b04-6b076b01e581/why-navitas-semiconductor.html",
+          "providerPublishTime": 1778533075,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/50cxCz6LkZjJtv64NmZzpQ--~B/aD04OTc7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e3025b26817b16a4e797c288d2ed7326",
+                "width": 1400,
+                "height": 897,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/lDfsI3AZuO02O_Yg4UJhag--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e3025b26817b16a4e797c288d2ed7326",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVTS",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "29e99759-536f-3683-9117-9686a7672ff4",
+          "title": "Is Circle Internet Group Stock Due for a Big Rally After This Positive Crypto News?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/29e99759-536f-3683-9117-9686a7672ff4/is-circle-internet-group.html",
+          "providerPublishTime": 1778532600,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/l1buKlyl6PUU91KeDfQTcA--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6c274c54c7d26353fedf71bba3765078",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cVOh4IceF4BplS_6EJWgYw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6c274c54c7d26353fedf71bba3765078",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CRCL",
+            "USDC-USD",
+            "NVDA",
+            "USDT-USD",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "88313c82-582f-3fb4-ab00-ef3675f745fb",
+          "title": "Shopify Retreats, Amazon Attacks",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/88313c82-582f-3fb4-ab00-ef3675f745fb/shopify-retreats%2C-amazon.html",
+          "providerPublishTime": 1778531962,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/OXOrSSLbk71_9GirNbNf4Q--~B/aD0yNzA7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/237489b9d52d5136d244b1c99cb36c5b",
+                "width": 480,
+                "height": 270,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RCPWolph7TzvA1tzh4f0mg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/237489b9d52d5136d244b1c99cb36c5b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SHOP",
+            "AMZN",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "3f1e778b-aaf2-3269-ab0a-b04d8705dc50",
+          "title": "Why Sandisk (Not Micron) Could Be the Biggest Winner Of the AI Memory Era",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/3f1e778b-aaf2-3269-ab0a-b04d8705dc50/why-sandisk-%28not-micron%29.html",
+          "providerPublishTime": 1778531760,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RKu0wAt5YPWMq00A4XPnqw--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/ff1885bcc12d29b45a4ec756ba3e461e",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DCliVsdaj6yChbfS7Ge9DQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/ff1885bcc12d29b45a4ec756ba3e461e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDK",
+            "MU",
+            "NVDA",
+            "INTC",
+            "WDC"
+          ]
+        },
+        {
+          "uuid": "ae7a884c-1162-3cc1-b59b-421b85c84c26",
+          "title": "Stock Market Today: Dow Up As Trump Gives Iran Warning; Michael Burry Says This As Micron Soars (Live Coverage)",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/ae7a884c-1162-3cc1-b59b-421b85c84c26/stock-market-today%3A-dow-up-as.html",
+          "providerPublishTime": 1778531655,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/mBbf_WiUXmFMmZxjwjCKrg--~B/aD01MTE7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/fb129800d73e93f371657cca70c8de7f",
+                "width": 1000,
+                "height": 511,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ffHYnQy_Gq4G8_8y0N7Dsw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/fb129800d73e93f371657cca70c8de7f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "MRNA",
+            "MU",
+            "AMD",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "fb5057a9-4dfc-3cdf-863d-321a4d1f0920",
+          "title": "Stocks to Watch: Moderna, Intel, Micron, Fox",
+          "publisher": "The Wall Street Journal",
+          "link": "https://finance.yahoo.com/m/fb5057a9-4dfc-3cdf-863d-321a4d1f0920/stocks-to-watch%3A-moderna%2C.html",
+          "providerPublishTime": 1778530936,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Lj_HzqGoLqJzAE7yQ6QlwQ--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/e7c0bb36d5e67181b2782be7c2dadb8c",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cTPdF__ZSDYD4GRiXC8juA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/e7c0bb36d5e67181b2782be7c2dadb8c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MFIC",
+            "MRNA",
+            "INTC",
+            "MU",
+            "FOX",
+            "FOXA",
+            "APO"
+          ]
+        },
+        {
+          "uuid": "d447c0b1-8bf2-30c7-84ee-60b4c4e49bb8",
+          "title": "Working While Claiming Social Security Early? You Could Be Eligible for a Future Benefit Boost.",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/d447c0b1-8bf2-30c7-84ee-60b4c4e49bb8/working-while-claiming-social.html",
+          "providerPublishTime": 1778530800,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/MIYzOF9O_If4.q_CG2vWgQ--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c86dbb15626f2e9a81fbf2b3affeeb06",
+                "width": 1400,
+                "height": 933,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fmQc3XAO5c6cooYWm4eZiA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c86dbb15626f2e9a81fbf2b3affeeb06",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "0fe26c8e-d25a-3aec-bc49-b00c5bcd40ca",
+          "title": "Why Circle Internet Stock Jumped 19% Monday Afternoon",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/0fe26c8e-d25a-3aec-bc49-b00c5bcd40ca/why-circle-internet-stock.html",
+          "providerPublishTime": 1778530781,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RMLe76GMIY8Ab8Zllnc7NQ--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/2adb067fa096a8eed7405ade3df862ff",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/rC_QaX2NbMo9mxvsJ2oJyQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/2adb067fa096a8eed7405ade3df862ff",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CRCL",
+            "USDC-USD",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "571d3e49-838b-3781-89ae-76c27b2f34a0",
+          "title": "Intel's Stock Keeps Hitting New Highs. Here's How Much Traders Expect It Could Move This Week",
+          "publisher": "Investopedia",
+          "link": "https://finance.yahoo.com/m/571d3e49-838b-3781-89ae-76c27b2f34a0/intel%27s-stock-keeps-hitting.html",
+          "providerPublishTime": 1778530080,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/D6FqUyGL98haMFwuEGRXUw--~B/aD0zODQzO3c9NTc5ODthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/investopedia_245/2f9260c9c1c89719f66d64f714fcd21d",
+                "width": 5798,
+                "height": 3843,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/HXzqSlw5Yi42.LSeRqx7Fg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/investopedia_245/2f9260c9c1c89719f66d64f714fcd21d",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "INTC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 116,
+      "timeTakenForQuotes": 442,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

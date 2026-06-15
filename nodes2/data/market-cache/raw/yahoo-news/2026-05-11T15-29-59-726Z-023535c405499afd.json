@@ -1,0 +1,287 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-29-59-726Z-023535c405499afd",
+  "storedAt": "2026-05-11T15:29:59.726Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=BB&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:29:59.726Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "85ed4fa5-6ead-3797-bec2-6cc594575d2a",
+          "title": "BlackBerry Limited (BB) Hit a 52 Week High, Can the Run Continue?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/blackberry-limited-bb-hit-52-131501499.html",
+          "providerPublishTime": 1778505301,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/auhFPLcthJM50UYepXcODg--~B/aD02MDA7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/2f0d6efdd8740952a371c97ddea6e926",
+                "width": 900,
+                "height": 600,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/tAIISbFeyqAamZ0jMaEx_g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/2f0d6efdd8740952a371c97ddea6e926",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BB"
+          ]
+        },
+        {
+          "uuid": "ee61aab4-07e0-3541-b613-727fba11f085",
+          "title": "BlackBerry Renews Share Buyback Program for Up to 26.8 Million Shares",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/blackberry-renews-share-buyback-program-131116687.html",
+          "providerPublishTime": 1778245876,
+          "type": "STORY",
+          "relatedTickers": [
+            "BB"
+          ]
+        },
+        {
+          "uuid": "38acfc4e-ee8b-3f28-919a-b1873e0b545e",
+          "title": "BlackBerry Renewing Share Buyback Program",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/blackberry-renewing-share-buyback-program-124303078.html",
+          "providerPublishTime": 1778244183,
+          "type": "STORY",
+          "relatedTickers": [
+            "BB"
+          ]
+        },
+        {
+          "uuid": "728c75e4-a2b5-3319-88e3-5dab3f4fe4df",
+          "title": "BlackBerry Announces Renewal of Normal Course Issuer Bid Share Buyback Program",
+          "publisher": "ACCESS Newswire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/blackberry-announces-renewal-normal-course-120000755.html",
+          "providerPublishTime": 1778241600,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/CsTerJM7oCeik3GDfKaMwQ--~B/aD00MDA7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/accesswire.ca/741a75324743587dbe26a7b77c824e67",
+                "width": 400,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/mbo5qnxxoXc7rif4mXDhZQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/accesswire.ca/741a75324743587dbe26a7b77c824e67",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BB"
+          ]
+        },
+        {
+          "uuid": "51cf6f28-a5f7-3486-a6dc-56c97a914411",
+          "title": "Unusual Shopify Stock Options Activity Signals a Unique Trade for Income and Upside",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/51cf6f28-a5f7-3486-a6dc-56c97a914411/unusual-shopify-stock-options.html",
+          "providerPublishTime": 1778175002,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Tm9EXYUCVS3BsaKInyxQYA--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/e61aec96e7a0bbc294b0f42db05b6663",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1dMTAUtM0qG9K14HcOo85g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/e61aec96e7a0bbc294b0f42db05b6663",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SHOP",
+            "BB"
+          ]
+        },
+        {
+          "uuid": "d1bb70f1-b1d9-3d9b-b0ea-db7dbe2f77e8",
+          "title": "QNX to Showcase Safe, Deterministic Foundations for Physical AI at Robotics Summit & Expo",
+          "publisher": "ACCESS Newswire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/qnx-showcase-safe-deterministic-foundations-120000877.html",
+          "providerPublishTime": 1778068800,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Ld3hMBD9shrK2i8Laq7Tyw--~B/aD00MDA7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/accesswire.ca/74d1c9b51a351eaec48558d9e65e4ff5",
+                "width": 400,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ZCOrfhRXd_9mjaf82q9KXQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/accesswire.ca/74d1c9b51a351eaec48558d9e65e4ff5",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BB"
+          ]
+        },
+        {
+          "uuid": "60c993d1-960f-3b57-acfc-a6e21f2a279c",
+          "title": "Investors Just Discovered BlackBerry’s Software Potential. The Stock Is Surging.",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/60c993d1-960f-3b57-acfc-a6e21f2a279c/investors-just-discovered.html",
+          "providerPublishTime": 1778010911,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/s75s1aE0H08L.5dWEvL4wA--~B/aD04MzQ7dz0xNjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/b755108c26b96e02f25cd85e604fb509",
+                "width": 1600,
+                "height": 834,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Ik3Xb7xy9EP0LfBzOgtIwA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/b755108c26b96e02f25cd85e604fb509",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BB",
+            "BMW.DE",
+            "VOLV-A.ST"
+          ]
+        },
+        {
+          "uuid": "8389aecc-75ad-3ee4-b496-491a1bbc0788",
+          "title": "BlackBerry (TSX:BB) Valuation Check As QNX Growth Story Draws Fresh Investor Attention",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/blackberry-tsx-bb-valuation-check-111301043.html",
+          "providerPublishTime": 1777979581,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/p9AmAMKjf.qGqvNo1JBhgQ--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/587bca1ec4acb3634ab3a458c085a4fc",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/wmZ9imhBgd1Syz4P7VPDWg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/587bca1ec4acb3634ab3a458c085a4fc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BB"
+          ]
+        },
+        {
+          "uuid": "fb7fcc90-a2f6-3de8-897d-56d3b21c0082",
+          "title": "Datang Mobile, KPN, NEC and Wilus are Latest Licensors to Join Sisvel POS Patent Pool as Incentive Deadline Nears",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/datang-mobile-kpn-nec-wilus-080200348.html",
+          "providerPublishTime": 1777968120,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/VF3MkbTD0QuTDuuCR347AA--~B/aD0zNjQ7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/c7006753d493a19e7118540f7ebc9484",
+                "width": 480,
+                "height": 364,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_WoP01.m3Pc1bWFKdyC0mA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/c7006753d493a19e7118540f7ebc9484",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "6701.T",
+            "066570.KS",
+            "NOK",
+            "BB",
+            "6632.T",
+            "SKM"
+          ]
+        },
+        {
+          "uuid": "a25ac510-28a0-3969-b507-67f3c40b3376",
+          "title": "Stock Market Today, May 4: BlackBerry Jumps After QNX Software Momentum Boosts Turnaround Optimism",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/a25ac510-28a0-3969-b507-67f3c40b3376/stock-market-today%2C-may-4%3A.html",
+          "providerPublishTime": 1777933587,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Ioww6HwEdI4T5kyfUchNfg--~B/aD0xODA7dz0zMDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/6470a161c4402c855b3eb26dbc820806",
+                "width": 300,
+                "height": 180,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9JE4N0c3LnwNebwUcBbq7g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6470a161c4402c855b3eb26dbc820806",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BB",
+            "^IXIC",
+            "CSCO",
+            "PANW"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 135,
+      "timeTakenForQuotes": 491,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

@@ -1,0 +1,341 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-06-15T02-22-33-988Z-a2704d485bcb1b66",
+  "storedAt": "2026-06-15T02:22:33.988Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=INTC&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-06-15T02:22:33.988Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "f3c693b6-c11c-31cf-ba98-a5f6be4f491b",
+          "title": "Here's How to Snag a 20% Dividend Yield",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/f3c693b6-c11c-31cf-ba98-a5f6be4f491b/here%27s-how-to-snag-a-20%25.html",
+          "providerPublishTime": 1781469180,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RRPW2JiH9PxPx_co94OEug--~B/aD0xMjkyO3c9MTQwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/motleyfool.com/f08e15f5490c15797935ee10ab698c98",
+                "width": 1400,
+                "height": 1292,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/StOAS.ZK9TkGRriF0qfitw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/f08e15f5490c15797935ee10ab698c98",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "684d302b-7384-3127-92f9-107224466db5",
+          "title": "The Invisible Layer Protecting the World's Biggest Companies",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/684d302b-7384-3127-92f9-107224466db5/the-invisible-layer.html",
+          "providerPublishTime": 1781468725,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ieaFXWa2ug11elfULilgfw--~B/aD00NTA7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/c22403882ef8d471ef2bffe7fd2fc055",
+                "width": 800,
+                "height": 450,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/tWmpTHgCQeblKGcXfYtGKQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c22403882ef8d471ef2bffe7fd2fc055",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "INTC",
+            "ZS"
+          ]
+        },
+        {
+          "uuid": "71da6a0e-4d68-3007-9348-99b4bd44d54e",
+          "title": "Best Altcoins to Buy in 2026",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/71da6a0e-4d68-3007-9348-99b4bd44d54e/best-altcoins-to-buy-in-2026.html",
+          "providerPublishTime": 1781465220,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zWwUvsVuuFzSKhMz40ujdw--~B/aD0xMDUwO3c9MTQwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/motleyfool.com/72857317a6d6ec862ba67add08083c34",
+                "width": 1400,
+                "height": 1050,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/GPhlbRiRjzvFpKUgtPCUeQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/72857317a6d6ec862ba67add08083c34",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "INTC",
+            "LINK-USD"
+          ]
+        },
+        {
+          "uuid": "60f47a6f-cc4a-3a51-98a6-5e231dde36b9",
+          "title": "Jim Cramer Says Intel (INTC) Is An Alternative To TSMC",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-intel-intc-190507968.html",
+          "providerPublishTime": 1781463907,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/7O5nEDS6X.56qPWE..TxPw--~B/aD01MTI7dz03Njg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/fbf1cada4e001c4a22f69561a679270c",
+                "width": 768,
+                "height": 512,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4LMtQMi.7_YkKMcMAsHz3g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/fbf1cada4e001c4a22f69561a679270c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "INTC",
+            "SPCX",
+            "TSM"
+          ]
+        },
+        {
+          "uuid": "2f9f6694-a1d6-3795-951f-640c1b47a085",
+          "title": "3 AI Stocks Poised for Long-Term Gains Despite Strong Year-to-Date Performance",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/2f9f6694-a1d6-3795-951f-640c1b47a085/3-ai-stocks-poised-for.html",
+          "providerPublishTime": 1781462100,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/iIGSQLq2ZeDvgz7RY5o63Q--~B/aD02ODY7dz0xMjAxO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/3c4fcceb74ec6942a66905a68bd54e26",
+                "width": 1201,
+                "height": 686,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/WTAOVzY.R_vrXAmdockV3Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/3c4fcceb74ec6942a66905a68bd54e26",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "TSM",
+            "GOOG",
+            "INTC",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "9876edcd-c7d7-3b18-8961-4b77e37d647f",
+          "title": "3 Top Consumer Stocks Building Durable Growth",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/9876edcd-c7d7-3b18-8961-4b77e37d647f/3-top-consumer-stocks.html",
+          "providerPublishTime": 1781457600,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/nj3vgs_ZNggnlyIBHqJ7ew--~B/aD03NTA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/dceccbc347d92da390fa6cfee5454e24",
+                "width": 1200,
+                "height": 750,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1JaNuzeMOSLDlmzxl33usQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/dceccbc347d92da390fa6cfee5454e24",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TPR",
+            "ONON",
+            "INTC",
+            "NVDA",
+            "SN"
+          ]
+        },
+        {
+          "uuid": "87cb1fd7-7c3c-333b-b4b9-d50bf302ff9e",
+          "title": "Adobe CFO Quits to Join a Chipmaker. You Shouldn’t Quit ADBE Stock.",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/87cb1fd7-7c3c-333b-b4b9-d50bf302ff9e/adobe-cfo-quits-to-join-a.html",
+          "providerPublishTime": 1781454369,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1SLovVdx60CXOFVE6AKmeg--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/2f8c2928a5e3383584a0d582ae3789dc",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/bKDObSHHoqmDo8RkPPQilA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/2f8c2928a5e3383584a0d582ae3789dc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ADBE",
+            "SNDK",
+            "MU",
+            "IT",
+            "$SPX",
+            "INTC",
+            "STX",
+            "^GSPC",
+            "MRVL",
+            "ACN",
+            "INTU",
+            "WDAY",
+            "CRM",
+            "CTSH"
+          ]
+        },
+        {
+          "uuid": "c32868be-1fd1-340e-a41d-61e563268497",
+          "title": "Meet the E-Commerce Stock That's Up 25% in 2026. Is It a Better Buy Than Amazon?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/c32868be-1fd1-340e-a41d-61e563268497/meet-the-e-commerce-stock.html",
+          "providerPublishTime": 1781452200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/D9MN3JGWuLsCn5iQ.Yvvzw--~B/aD05MzQ7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/dd8a35080f850cfc7b6cd89b31b36228",
+                "width": 1400,
+                "height": 934,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5hbsiLY9iFNKrTHR9e2eIw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/dd8a35080f850cfc7b6cd89b31b36228",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMZN",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "7126f2c6-bee6-3c7d-bad4-b1be0696f77b",
+          "title": "NASA Hires Firefly Aerospace to Build a Drone Aircraft Carrier -- to the Moon",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/7126f2c6-bee6-3c7d-bad4-b1be0696f77b/nasa-hires-firefly-aerospace.html",
+          "providerPublishTime": 1781450400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RR3Pzsz1Y_bS5bUKiyjTfg--~B/aD01MjM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/13e662a2f2f123ade46bfde820e60695",
+                "width": 1400,
+                "height": 523,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/3m3i3pKIqHeWUNw5u1ZU3w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/13e662a2f2f123ade46bfde820e60695",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FLY",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "68827e57-47d1-30ee-a146-c5ea6ea26630",
+          "title": "Why Wall Street Loves Cadence Design Systems Stock Here",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/68827e57-47d1-30ee-a146-c5ea6ea26630/why-wall-street-loves-cadence.html",
+          "providerPublishTime": 1781450102,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5XTsZqXe9Z_wzk2K0Z6SYg--~B/aD05NjA7dz0xNjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/3801f0db9ea9a219d861f30b9acf131a",
+                "width": 1600,
+                "height": 960,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/2e7B.ynOPgapNZ9ZWYnOpQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/3801f0db9ea9a219d861f30b9acf131a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CDNS",
+            "INTC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 64,
+      "timeTakenForQuotes": 443,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

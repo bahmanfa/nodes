@@ -1,0 +1,340 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-18-11-015Z-fb91f0908b2d9316",
+  "storedAt": "2026-05-11T21:18:11.015Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=SNDK&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:18:11.015Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "3f1e778b-aaf2-3269-ab0a-b04d8705dc50",
+          "title": "Why Sandisk (Not Micron) Could Be the Biggest Winner Of the AI Memory Era",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/3f1e778b-aaf2-3269-ab0a-b04d8705dc50/why-sandisk-%28not-micron%29.html",
+          "providerPublishTime": 1778531760,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RKu0wAt5YPWMq00A4XPnqw--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/ff1885bcc12d29b45a4ec756ba3e461e",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DCliVsdaj6yChbfS7Ge9DQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/ff1885bcc12d29b45a4ec756ba3e461e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDK",
+            "MU",
+            "NVDA",
+            "INTC",
+            "WDC"
+          ]
+        },
+        {
+          "uuid": "fec61e8f-34aa-3d18-bcb5-c0d81f4fa42d",
+          "title": "Qualcomm Stock Just Doubled: Breakout or Blow-Off?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/qualcomm-stock-just-doubled-breakout-193600970.html",
+          "providerPublishTime": 1778528160,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/vB3hn8UtaIpkOHTGMCq6gA--~B/aD00MTM7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/ddf3924b1ec6dc1f7af2495f083fa70e",
+                "width": 620,
+                "height": 413,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/yvgIPXL3uNJYvGjRfaJQZg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/ddf3924b1ec6dc1f7af2495f083fa70e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDK",
+            "QCOM",
+            "NVDA",
+            "MU",
+            "AVGO"
+          ]
+        },
+        {
+          "uuid": "88ab07a3-c7c9-37d1-82e0-4890f5747807",
+          "title": "Massive Demand for Memory Fund: DRAM ETF Is Now Up 100% in 2026",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/88ab07a3-c7c9-37d1-82e0-4890f5747807/massive-demand-for-memory.html",
+          "providerPublishTime": 1778522631,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4wdlou7WnA6RdW8VCVSVFg--~B/aD03Njg7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/a44cb40bd29b94c10e9b0212c6cd0b82",
+                "width": 1366,
+                "height": 768,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/nIJGvvLcnxHa8nkvrl6Clg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/a44cb40bd29b94c10e9b0212c6cd0b82",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MU",
+            "STX",
+            "DRAM",
+            "SNDK",
+            "WDC"
+          ]
+        },
+        {
+          "uuid": "21d9387b-a287-3a4b-a30c-1e28da70a783",
+          "title": "Sandisk (SNDK) Surges 550%+ In 2026; Check Out Why Shares Are At Their All-Time High",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sandisk-sndk-surges-550-2026-175957395.html",
+          "providerPublishTime": 1778522397,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/CaWLz4bUKl6i7Pndet05lg--~B/aD0xMDgwO3c9MTkyMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/insidermonkey.com/818518012d4ecce5efaebf1e6c7d4e1f",
+                "width": 1920,
+                "height": 1080,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Rd2klSrGYrT57qijNtCY4A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/818518012d4ecce5efaebf1e6c7d4e1f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDK"
+          ]
+        },
+        {
+          "uuid": "c5245336-a0ba-3f4c-a159-6446343e8e25",
+          "title": "Micron Rallies as Memory Chip Shortage Fuels AI Demand",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/micron-rallies-memory-chip-shortage-165900436.html",
+          "providerPublishTime": 1778518740,
+          "type": "STORY",
+          "relatedTickers": [
+            "MU",
+            "SNDK",
+            "AVGO"
+          ]
+        },
+        {
+          "uuid": "efc2f8c0-7c93-3616-93db-a5161f2be2db",
+          "title": "6 Billion Reasons to Buy This Dirt Cheap Artificial Intelligence (AI) Memory Stock Hand Over Fist",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/efc2f8c0-7c93-3616-93db-a5161f2be2db/6-billion-reasons-to-buy-this.html",
+          "providerPublishTime": 1778515500,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/lnO4iXA06UA5grr8OB_Mug--~B/aD03ODc7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/3d5d4eb61bf9cff845708b92f180da77",
+                "width": 1400,
+                "height": 787,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/v_dOsjuOFtX5R.9WlHpoYQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/3d5d4eb61bf9cff845708b92f180da77",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDK"
+          ]
+        },
+        {
+          "uuid": "c1de326c-5520-3270-8346-9e8739c97854",
+          "title": "Chipmaker Cerebras Upsizes IPO Amid AI Stocks Boom",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/c1de326c-5520-3270-8346-9e8739c97854/chipmaker-cerebras-upsizes.html",
+          "providerPublishTime": 1778513455,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UNjKC8D7Div4IMYZw_pQHw--~B/aD01NjM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/2715eb2456c2daae040f750954b6f428",
+                "width": 1000,
+                "height": 563,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/OG0ZNppjVG9nXfLP0vgGqw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/2715eb2456c2daae040f750954b6f428",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CESY.PVT",
+            "NVDA",
+            "INTC",
+            "MU",
+            "AMD",
+            "SNDK"
+          ]
+        },
+        {
+          "uuid": "9963e4bd-6844-3247-aa19-696af07aa2fa",
+          "title": "Zacks Investment Ideas feature highlights Intel, Micron, Advanced Micro Devices, Sandisk and QQQ",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-124700880.html",
+          "providerPublishTime": 1778503620,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/mYQcKrBErD723LN8P5V9xQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d87cc8e5693753ce8e232e0a527e4885",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4sRxY11S5IcQIY38NXtlew--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d87cc8e5693753ce8e232e0a527e4885",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "INTC",
+            "AMD",
+            "MU",
+            "SNDK",
+            "QQQ",
+            "^GSPC",
+            "^NDX"
+          ]
+        },
+        {
+          "uuid": "06d6776d-f75c-3608-943d-a1691f726461",
+          "title": "Why These 3 High-Flying Memory & Storage Stocks Will Rise Further",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-3-high-flying-memory-122800946.html",
+          "providerPublishTime": 1778502480,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/as5m4_sYhwbum22y4k2zVQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Z1m74p3x3wT6vxkVuT4qpQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GOOG",
+            "MU",
+            "SNDK",
+            "WDC",
+            "MSFT",
+            "AMZN",
+            "META"
+          ]
+        },
+        {
+          "uuid": "592f0c28-3ba2-348f-988b-45ea2144e4d9",
+          "title": "Stocks Set for Muted Open as Oil Rises After Trump Rejects Iran’s Response to Peace Proposal, U.S. Inflation Data Awaited",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/592f0c28-3ba2-348f-988b-45ea2144e4d9/stocks-set-for-muted-open-as.html",
+          "providerPublishTime": 1778496047,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/hFuEcwR_ORVvdzgoFLbmdw--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/fcebfc40d659e147fc2e5eab7e6cb524",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Qq_NfZin8SKQzW69huzEew--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/fcebfc40d659e147fc2e5eab7e6cb524",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMAT",
+            "APO",
+            "NBIS",
+            "MRNA",
+            "LITE",
+            "DHER.D.DX",
+            "CEG",
+            "CSCO",
+            "TTD",
+            "AKAM",
+            "SNDK",
+            "NQM26",
+            "RKLB",
+            "GLW",
+            "MTD",
+            "MU",
+            "ESM26",
+            "OKLO"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 80,
+      "timeTakenForQuotes": 455,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

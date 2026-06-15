@@ -1,0 +1,283 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-38-28-866Z-f026ffdb8a1ad257",
+  "storedAt": "2026-05-11T21:38:28.866Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=XLY&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:38:28.866Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "c14b0434-d952-3ea8-b8a2-4aeb6519eacc",
+          "title": "Sector Update: Consumer Stocks Decline Late Afternoon",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-afternoon-195630310.html",
+          "providerPublishTime": 1778529390,
+          "type": "STORY",
+          "relatedTickers": [
+            "DIS",
+            "NFLX",
+            "FOXA",
+            "GM",
+            "XLP",
+            "XLY",
+            "FOX"
+          ]
+        },
+        {
+          "uuid": "e1808c7a-2e77-34ef-a9b8-a418b6147d9f",
+          "title": "Sector Update: Consumer",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-193614531.html",
+          "providerPublishTime": 1778528174,
+          "type": "STORY",
+          "relatedTickers": [
+            "GM",
+            "XLP",
+            "XLY"
+          ]
+        },
+        {
+          "uuid": "730e12a8-7bb7-3d28-9b6f-a2e7958be266",
+          "title": "Sector Update: Consumer Stocks Decline Monday Afternoon",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-decline-monday-174848113.html",
+          "providerPublishTime": 1778521728,
+          "type": "STORY",
+          "relatedTickers": [
+            "DIS",
+            "NFLX",
+            "FOXA",
+            "XLP",
+            "XLY",
+            "FOX"
+          ]
+        },
+        {
+          "uuid": "634f612f-01ac-379b-a5f8-7d72a7e4c222",
+          "title": "Sector Update: Consumer Stocks Mixed Pre-Bell Monday",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-mixed-pre-131159715.html",
+          "providerPublishTime": 1778505119,
+          "type": "STORY",
+          "relatedTickers": [
+            "BZH",
+            "DFH",
+            "XLY",
+            "DOLE",
+            "XLP",
+            "PRKS"
+          ]
+        },
+        {
+          "uuid": "a5984774-c582-3102-bae0-bbd19e2be9d8",
+          "title": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Monday as Trump Rejects Reported Iran Proposal",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130725999.html",
+          "providerPublishTime": 1778504845,
+          "type": "STORY",
+          "relatedTickers": [
+            "BTC-USD",
+            "SLV",
+            "PMR",
+            "MNDY",
+            "XLP",
+            "FAS",
+            "MRNA",
+            "XLV",
+            "GLD",
+            "XLF",
+            "FAZ",
+            "BETH",
+            "PAC",
+            "IGM",
+            "VHT",
+            "IYJ",
+            "PRKS",
+            "XRT",
+            "XLI",
+            "EXI",
+            "IVV",
+            "IPK",
+            "IYE",
+            "VIS",
+            "CCJ",
+            "IYK",
+            "^SPX",
+            "SOXX",
+            "RTH",
+            "UNG",
+            "XLY",
+            "EETH",
+            "IYH",
+            "XLE",
+            "USO",
+            "IWM",
+            "XSD",
+            "EEM",
+            "IGV",
+            "IBB",
+            "IX",
+            "VDC",
+            "IYW",
+            "XLK",
+            "QQQ",
+            "^GSPC",
+            "^DJI",
+            "^IXIC",
+            "BITO",
+            "SPY"
+          ]
+        },
+        {
+          "uuid": "6acb9d20-fdc6-3889-9ffb-2ee72050a414",
+          "title": "What Are Wall Street Analysts' Target Price for Tapestry Stock?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/6acb9d20-fdc6-3889-9ffb-2ee72050a414/what-are-wall-street.html",
+          "providerPublishTime": 1778501197,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Gv5Zk3XoC9Inb_QAvUnMvw--~B/aD03NTA7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/9a1ed0d76776f97db3930b202e1be5fc",
+                "width": 1000,
+                "height": 750,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zTIwcO0XE1MaTNfZwzPP1g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/9a1ed0d76776f97db3930b202e1be5fc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "$SPX",
+            "XLY",
+            "TPR"
+          ]
+        },
+        {
+          "uuid": "0dc51541-903c-359e-a046-b2d3aff5a80f",
+          "title": "What Are Wall Street Analysts' Target Price for International Paper Stock?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/0dc51541-903c-359e-a046-b2d3aff5a80f/what-are-wall-street.html",
+          "providerPublishTime": 1778500323,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/jjC10YoKsqk6POaMiHYlkw--~B/aD02Njc7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/8641d2d4a2f648476d0f1b68da177252",
+                "width": 1000,
+                "height": 667,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KGT_xMBev9S8F_36X6sMEg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/8641d2d4a2f648476d0f1b68da177252",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "$SPX",
+            "XLY",
+            "IP"
+          ]
+        },
+        {
+          "uuid": "ecdf35dc-9a02-3563-92e3-5ebd835581a2",
+          "title": "Sector Update: Consumer Stocks Rise Late Afternoon",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-afternoon-195402637.html",
+          "providerPublishTime": 1778270042,
+          "type": "STORY",
+          "relatedTickers": [
+            "BF.B",
+            "WEN",
+            "BF.A",
+            "BF-A",
+            "XLY",
+            "XLP",
+            "ABNB",
+            "RI.PA",
+            "MNST"
+          ]
+        },
+        {
+          "uuid": "c85fb50f-ccd6-3b5b-ad90-24fd7e6e3be1",
+          "title": "Sector Update: Consumer Stocks Rise Friday Afternoon",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sector-consumer-stocks-rise-friday-174440547.html",
+          "providerPublishTime": 1778262280,
+          "type": "STORY",
+          "relatedTickers": [
+            "MNST",
+            "WEN",
+            "XLY",
+            "XLP",
+            "ABNB"
+          ]
+        },
+        {
+          "uuid": "cbd71775-f062-3fe5-96bc-2a9313ece962",
+          "title": "Tesla and Amazon Stock Could Lead This Sector Higher. (Hint: It Isn’t Tech.)",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/cbd71775-f062-3fe5-96bc-2a9313ece962/tesla-and-amazon-stock-could.html",
+          "providerPublishTime": 1778260800,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/f5VOm8PurHIxXvn3xuC1ew--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/ff5d8e956151fe7483925ad9a2f8070c",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/j1U69yfEe.PtQRGDSTF_CQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/ff5d8e956151fe7483925ad9a2f8070c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMZN",
+            "TSLA",
+            "^GSPC",
+            "XLY",
+            "RIVN"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 96,
+      "timeTakenForQuotes": 456,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

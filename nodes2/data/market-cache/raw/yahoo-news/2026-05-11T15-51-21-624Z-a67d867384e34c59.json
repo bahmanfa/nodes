@@ -1,0 +1,308 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-51-21-624Z-a67d867384e34c59",
+  "storedAt": "2026-05-11T15:51:21.624Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=AMD&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:51:21.624Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "c1de326c-5520-3270-8346-9e8739c97854",
+          "title": "Chipmaker Cerebras Upsizes IPO Amid AI Stocks Boom",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/c1de326c-5520-3270-8346-9e8739c97854/chipmaker-cerebras-upsizes.html",
+          "providerPublishTime": 1778513455,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UNjKC8D7Div4IMYZw_pQHw--~B/aD01NjM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/2715eb2456c2daae040f750954b6f428",
+                "width": 1000,
+                "height": 563,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/OG0ZNppjVG9nXfLP0vgGqw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/2715eb2456c2daae040f750954b6f428",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CESY.PVT",
+            "NVDA",
+            "INTC",
+            "MU",
+            "AMD",
+            "SNDK"
+          ]
+        },
+        {
+          "uuid": "19b50474-2a2b-3157-b477-1c89ae9f7c92",
+          "title": "Markets swing between AI optimism and oil fears",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/markets-swing-between-ai-optimism-144204412.html",
+          "providerPublishTime": 1778510524,
+          "type": "STORY",
+          "relatedTickers": [
+            "SHEL",
+            "^GSPC",
+            "AMD",
+            "TM",
+            "^IXIC"
+          ]
+        },
+        {
+          "uuid": "0c45958a-c736-3752-9064-86c594a57400",
+          "title": "Here is Why Advanced Micro Devices (AMD) is Among the 9 Best American Semiconductor Stocks to Buy According to Analysts",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-advanced-micro-devices-amd-143813826.html",
+          "providerPublishTime": 1778510293,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IeSE6wm0KaBvCDjrOiUreg--~B/aD00ODM7dz03Njg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/c21fbacb6c2f871b98f480a40a563913",
+                "width": 768,
+                "height": 483,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/xt71JPyV2oz62M2s.zuo_Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/c21fbacb6c2f871b98f480a40a563913",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMD",
+            "RXT"
+          ]
+        },
+        {
+          "uuid": "aa139e86-f91d-3e90-b018-7c3dacd2c43b",
+          "title": "Today Is All About Chip Stocks—Again",
+          "publisher": "The Wall Street Journal",
+          "link": "https://finance.yahoo.com/m/aa139e86-f91d-3e90-b018-7c3dacd2c43b/today-is-all-about-chip.html",
+          "providerPublishTime": 1778509381,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Fwf5HL4GsEGPbDfR3MJBPg--~B/aD02MzA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8",
+                "width": 1200,
+                "height": 630,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zIJaagDuCJitt1Cvcwyc7A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/7b2c285183be07ca3c4e8242b25a59a8",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^GSPC",
+            "INTC",
+            "NVDA",
+            "MU",
+            "AMD",
+            "QCOM"
+          ]
+        },
+        {
+          "uuid": "7c68dc29-6c16-313a-9358-791c4f66bfa2",
+          "title": "Rackspace Technology (RXT) Extends Rally as Short Covering Accelerates Gains",
+          "publisher": "InvestorsHub",
+          "link": "https://finance.yahoo.com/m/7c68dc29-6c16-313a-9358-791c4f66bfa2/rackspace-technology-%28rxt%29.html",
+          "providerPublishTime": 1778507599,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/BwYI.gB_JSpTS90BHUHL8A--~B/aD0zNTE7dz02NDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/investorshub_458/2bcac700eaff1db393003f13465e3307",
+                "width": 640,
+                "height": 351,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/mzM1MdA2xoG0NNdExxpW8g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/investorshub_458/2bcac700eaff1db393003f13465e3307",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "RXT",
+            "AMD"
+          ]
+        },
+        {
+          "uuid": "fad8b416-2bdb-3cef-8e05-668956dddc08",
+          "title": "Nvidia Stock Heads for Record. What Can Give It Another Boost.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/fad8b416-2bdb-3cef-8e05-668956dddc08/nvidia-stock-heads-for.html",
+          "providerPublishTime": 1778507400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/spK8cTx_.ceW6DpAewgUtg--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/ad906746d864d7b057c2bd3e29f6fd9a",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/dukUIOxvKeI5akSKUgYN3g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/ad906746d864d7b057c2bd3e29f6fd9a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "GC=F",
+            "INTC",
+            "AMD"
+          ]
+        },
+        {
+          "uuid": "9963e4bd-6844-3247-aa19-696af07aa2fa",
+          "title": "Zacks Investment Ideas feature highlights Intel, Micron, Advanced Micro Devices, Sandisk and QQQ",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-124700880.html",
+          "providerPublishTime": 1778503620,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/mYQcKrBErD723LN8P5V9xQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d87cc8e5693753ce8e232e0a527e4885",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4sRxY11S5IcQIY38NXtlew--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d87cc8e5693753ce8e232e0a527e4885",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "INTC",
+            "AMD",
+            "MU",
+            "SNDK",
+            "QQQ",
+            "^GSPC",
+            "^NDX"
+          ]
+        },
+        {
+          "uuid": "ba74dc63-acc3-3547-b73c-4a2b44581401",
+          "title": "AI chip stocks surge as investors refocus on growth",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/ai-chip-stocks-surge-investors-122602017.html",
+          "providerPublishTime": 1778502362,
+          "type": "STORY",
+          "relatedTickers": [
+            "MU",
+            "AMD",
+            "NVDA",
+            "QCOM",
+            "AVGO",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "18a27368-5a9a-30c4-bada-7d027a85886f",
+          "title": "Dynabook Canada expands AMD-powered offerings with new Portégé® X45W 14-inch 2-in-1 convertible laptop",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/dynabook-canada-expands-amd-powered-122100535.html",
+          "providerPublishTime": 1778502060,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Nm.Uj53cArokCQgU21RndA--~B/aD0yMTU3O3c9Mzg0MDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/globenewswire.com/e24a9af33ba10093336ac37e374cab36",
+                "width": 3840,
+                "height": 2157,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Wo00VbUOdmN4VKG7eu0R.w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/e24a9af33ba10093336ac37e374cab36",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMD"
+          ]
+        },
+        {
+          "uuid": "184fd072-7fec-3e5b-a207-ab645c9862e7",
+          "title": "This Week In AI Chips - NVIDIA Strengthens Board with Strategic Leadership Addition",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/week-ai-chips-nvidia-strengthens-113723116.html",
+          "providerPublishTime": 1778499443,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ThKtT6bZ2uQ.hQLRanR2Wg--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/ce92e7ae6d602b61807a836f4291633e",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/QCokH0K43v54eDo_UdN_eg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/ce92e7ae6d602b61807a836f4291633e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "MU",
+            "AMD"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 103,
+      "timeTakenForQuotes": 455,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

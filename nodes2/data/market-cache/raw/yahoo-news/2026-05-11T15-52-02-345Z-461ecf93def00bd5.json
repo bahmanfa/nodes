@@ -1,0 +1,295 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-52-02-345Z-461ecf93def00bd5",
+  "storedAt": "2026-05-11T15:52:02.345Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=APA&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:52:02.345Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "df10a2c6-0b81-39cc-9887-19262414d6bb",
+          "title": "S&P 500 Posts Sixth Consecutive Weekly Gain, Hits Highs in Tech-Led Rise",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-posts-sixth-consecutive-204513304.html",
+          "providerPublishTime": 1778273113,
+          "type": "STORY",
+          "relatedTickers": [
+            "^GSPC",
+            "APA",
+            "^SPX",
+            "DIS",
+            "AKAM",
+            "^DJI",
+            "TSLA",
+            "^IXIC",
+            "NRG",
+            "DDOG",
+            "INTC",
+            "AAPL"
+          ]
+        },
+        {
+          "uuid": "f3acbe60-e86b-3e00-b241-a32db22f52d1",
+          "title": "APA Q1 Earnings Call Highlights",
+          "publisher": "MarketBeat",
+          "link": "https://finance.yahoo.com/m/f3acbe60-e86b-3e00-b241-a32db22f52d1/apa-q1-earnings-call.html",
+          "providerPublishTime": 1778175759,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/PCdx5TQIz1ekLFscOZJeow--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/87937a1de01723b91c39edf3bc8c50b0",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/nLvXw7FEHBpoeBlivuZ5fA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/87937a1de01723b91c39edf3bc8c50b0",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "APA",
+            "CL=F"
+          ]
+        },
+        {
+          "uuid": "2e50044f-a98a-3c70-be4e-beb2a9887d5e",
+          "title": "APA (APA) Q1 2026 Earnings Call Transcript",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/2e50044f-a98a-3c70-be4e-beb2a9887d5e/apa-%28apa%29-q1-2026-earnings.html",
+          "providerPublishTime": 1778172342,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AgPxjmk.l0_x4qaFILkqiQ--~B/aD00Mjc7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/e48e86dda35543079ee2080fd9208b73",
+                "width": 400,
+                "height": 427,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/oVP_Q9NIziRyCtD.nB7xKw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e48e86dda35543079ee2080fd9208b73",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "APA"
+          ]
+        },
+        {
+          "uuid": "876282ed-9ea8-3ea8-83b6-1c1691b74f88",
+          "title": "APA Corporation Q1 2026 Earnings Call Summary",
+          "publisher": "Moby",
+          "link": "https://finance.yahoo.com/m/876282ed-9ea8-3ea8-83b6-1c1691b74f88/apa-corporation-q1-2026.html",
+          "providerPublishTime": 1778157000,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0m8GS0wpRfwEoQ8D5hv69Q--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/0539016bbf00bab370d6cd1d551e6782",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/VrlXcf24xFW8bXBfQE90lQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/0539016bbf00bab370d6cd1d551e6782",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "APA",
+            "CL=F"
+          ]
+        },
+        {
+          "uuid": "251c1930-46be-3a39-9144-dc519dfbd04d",
+          "title": "APA (APA) Reports Q1 Earnings: What Key Metrics Have to Say",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apa-apa-reports-q1-earnings-230004622.html",
+          "providerPublishTime": 1778108404,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ksLAzii1aL14haHFbPC1Rg--~B/aD02MDE7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/bdc2850a48a0f40806db817a9e24f36f",
+                "width": 900,
+                "height": 601,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/sz.PXkOG_KtvLQskImJYTA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/bdc2850a48a0f40806db817a9e24f36f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "APA"
+          ]
+        },
+        {
+          "uuid": "46ce3a00-d8c6-394a-aa02-62c36b3d6ee7",
+          "title": "APA (APA) Surpasses Q1 Earnings and Revenue Estimates",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apa-apa-surpasses-q1-earnings-223018632.html",
+          "providerPublishTime": 1778106618,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/QOfludHza1dTKV8R6Coeiw--~B/aD02MDE7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/48ad4265c55e3ba7a1fb9148d6e717d9",
+                "width": 900,
+                "height": 601,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/syGPuhdcxJrEtuZed80ilQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/48ad4265c55e3ba7a1fb9148d6e717d9",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "APA",
+            "KGEI",
+            "NG=F"
+          ]
+        },
+        {
+          "uuid": "9d19e65f-8ed7-3d5c-b9dc-e11754ef3189",
+          "title": "BofA Lifts APA PT to $30 amid Updated U.S. Energy Sector Outlook",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/bofa-lifts-apa-pt-30-215128368.html",
+          "providerPublishTime": 1778104288,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/c1h6opCQTSFRDtp.b94U6Q--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/99a13e841bfd5e5b957d334d96e3f90d",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/b.7GVrHLgWLFsveX98n4yA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/99a13e841bfd5e5b957d334d96e3f90d",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "BAC",
+            "APA"
+          ]
+        },
+        {
+          "uuid": "3f45f633-a60d-35f6-b9b9-009ef6883ba0",
+          "title": "APA Corporation (NASDAQ:APA) Reports Bullish Q1 CY2026",
+          "publisher": "StockStory",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/apa-corporation-nasdaq-apa-reports-211128438.html",
+          "providerPublishTime": 1778101888,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/CBfGJ2k5h3H0srw1NhRpFg--~B/aD03MjA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/1dad43a508dffb3817ac068c47f1dc3b",
+                "width": 1280,
+                "height": 720,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/uXAYIum4tRpPNhYlGfy5pA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/1dad43a508dffb3817ac068c47f1dc3b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "APA",
+            "CL=F",
+            "NG=F"
+          ]
+        },
+        {
+          "uuid": "2653531c-a0f9-3a66-a9c5-cd6d1619cae0",
+          "title": "APA: Q1 Earnings Snapshot",
+          "publisher": "Associated Press",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apa-q1-earnings-snapshot-203346671.html",
+          "providerPublishTime": 1778099626,
+          "type": "STORY",
+          "relatedTickers": [
+            "APA",
+            "NG=F"
+          ]
+        },
+        {
+          "uuid": "d3ef0534-347e-3242-b12a-884df9e132cf",
+          "title": "APA Corporation Announces First-Quarter 2026 Financial And Operational Results",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apa-corporation-announces-first-quarter-201500476.html",
+          "providerPublishTime": 1778098500,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cx6_.x2MiMcWUtjH2uhiVQ--~B/aD0xNjk7dz0zMDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/globenewswire.com/c57853a465fc9ee9daf82a1d202d9b8f",
+                "width": 300,
+                "height": 169,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cllNlSoq0YcLbre0zGM.6Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/c57853a465fc9ee9daf82a1d202d9b8f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "APA"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 117,
+      "timeTakenForQuotes": 462,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

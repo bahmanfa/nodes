@@ -1,0 +1,299 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-35-05-376Z-f877345b648183d9",
+  "storedAt": "2026-05-11T21:35:05.376Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=EVRG&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:35:05.376Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "9c35dcc9-3e60-384d-9003-5db34aec2a6e",
+          "title": "Evergy Stock Outlook: Is Wall Street Bullish or Bearish?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/9c35dcc9-3e60-384d-9003-5db34aec2a6e/evergy-stock-outlook%3A-is-wall.html",
+          "providerPublishTime": 1778508498,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/p0yVl2fRGgX3V1hBA6mX9g--~B/aD03NTA7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/74702c191eeed59ea81c71eaba9e1c13",
+                "width": 1000,
+                "height": 750,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5Os624Bd3HJrMz0Q2bQ68w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/74702c191eeed59ea81c71eaba9e1c13",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "XLU",
+            "EVRG",
+            "$SPX"
+          ]
+        },
+        {
+          "uuid": "9c970601-8aed-3cb4-93ca-4132fe8d47e4",
+          "title": "Revenue Beat: Evergy, Inc. Beat Analyst Estimates By 17%",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/revenue-beat-evergy-inc-beat-103842657.html",
+          "providerPublishTime": 1778495922,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/vufsA66WUrIdn1cTA_PBdw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/8825248dd2026431674a1820f2d9889e",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Q2ZFqZk.tGLkDeWjhzQILA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/8825248dd2026431674a1820f2d9889e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG"
+          ]
+        },
+        {
+          "uuid": "341e6f8e-8e3c-3b1a-aee5-dad4242c9d64",
+          "title": "Evergy (EVRG) Reports Q1 EPS Beat",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/evergy-evrg-reports-q1-eps-024854594.html",
+          "providerPublishTime": 1778381334,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/imAKDa1_9OmWdtqEff54Ag--~B/aD02Njc7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/f266c442e3773eddb308b408405553bc",
+                "width": 1000,
+                "height": 667,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/bidbtrOneG8qoWwwIayYMw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/f266c442e3773eddb308b408405553bc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG"
+          ]
+        },
+        {
+          "uuid": "ac9d85de-45cf-3897-90cf-a30c055ae0df",
+          "title": "Assessing Evergy (EVRG) Valuation After Recent Share Price Momentum And Growth Expectations",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/assessing-evergy-evrg-valuation-recent-101315007.html",
+          "providerPublishTime": 1778321595,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/vufsA66WUrIdn1cTA_PBdw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/8825248dd2026431674a1820f2d9889e",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Q2ZFqZk.tGLkDeWjhzQILA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/8825248dd2026431674a1820f2d9889e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG"
+          ]
+        },
+        {
+          "uuid": "9325d01c-62b3-3fab-b851-044d1fd077bc",
+          "title": "UBS Raises Price Target on Evergy to $91 From $88, Maintains Neutral Rating",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-raises-price-target-evergy-135349374.html",
+          "providerPublishTime": 1778248429,
+          "type": "STORY",
+          "relatedTickers": [
+            "EVRG"
+          ]
+        },
+        {
+          "uuid": "37333ea3-2a2a-3f75-a9b1-d0371d52c4ae",
+          "title": "Evergy expects retail sales to rise up to 8% annually on data center growth",
+          "publisher": "Utility Dive",
+          "link": "https://finance.yahoo.com/m/37333ea3-2a2a-3f75-a9b1-d0371d52c4ae/evergy-expects-retail-sales.html",
+          "providerPublishTime": 1778231604,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/H.AyBqC2X5xXsKpxLJ8izg--~B/aD05MDA7dz0xNjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/utility_dive_591/f3b6b5dcd7e6df9f8d2ed1f34dcb5041",
+                "width": 1600,
+                "height": 900,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ZCZuON4nST5pY6rJ2fIWbg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/utility_dive_591/f3b6b5dcd7e6df9f8d2ed1f34dcb5041",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG",
+            "6752.T"
+          ]
+        },
+        {
+          "uuid": "0d6a7068-1f0d-3ebd-9ce7-4247e52be230",
+          "title": "Evergy Q1 Earnings Call Highlights",
+          "publisher": "MarketBeat",
+          "link": "https://finance.yahoo.com/m/0d6a7068-1f0d-3ebd-9ce7-4247e52be230/evergy-q1-earnings-call.html",
+          "providerPublishTime": 1778183273,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ZER40VkNHSUSTVbIgcGmzA--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/e12a40fd4d49c5fbdc14653bce3eb2b8",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1fnQFK9JsdBD3Ji4TJ.wrg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/e12a40fd4d49c5fbdc14653bce3eb2b8",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG"
+          ]
+        },
+        {
+          "uuid": "e9824356-bcdb-3079-8779-36922354c333",
+          "title": "Evergy, Inc. Q1 2026 Earnings Call Summary",
+          "publisher": "Moby",
+          "link": "https://finance.yahoo.com/m/e9824356-bcdb-3079-8779-36922354c333/evergy%2C-inc.-q1-2026-earnings.html",
+          "providerPublishTime": 1778172798,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XUKlea1w7K8AQDavtJjvEg--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/bbca46beb60961b010c05aba732a1504",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/xcJkfFLR.qGxZZZhQG4d6w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/bbca46beb60961b010c05aba732a1504",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG",
+            "6752.T"
+          ]
+        },
+        {
+          "uuid": "f67e4be0-7ad6-3233-b92e-25e2b8056ef7",
+          "title": "Evergy (EVRG) Q1 2026 Earnings Transcript",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/f67e4be0-7ad6-3233-b92e-25e2b8056ef7/evergy-%28evrg%29-q1-2026.html",
+          "providerPublishTime": 1778164523,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AgPxjmk.l0_x4qaFILkqiQ--~B/aD00Mjc7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/e48e86dda35543079ee2080fd9208b73",
+                "width": 400,
+                "height": 427,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/oVP_Q9NIziRyCtD.nB7xKw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e48e86dda35543079ee2080fd9208b73",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG"
+          ]
+        },
+        {
+          "uuid": "4b75133d-8cd0-34ee-917f-156f7b447b39",
+          "title": "Evergy's Q1 Earnings Beat Estimates, Revenues Increase Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/evergys-q1-earnings-beat-estimates-143400353.html",
+          "providerPublishTime": 1778164440,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/S7uT.wy.HkYRlP2T7QoIpw--~B/aD00MTM7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/e8f09b50a47469cf87783427a728366f",
+                "width": 620,
+                "height": 413,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XNYk3wx48Jzc1Ym_p_xpXw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/e8f09b50a47469cf87783427a728366f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG",
+            "PCG",
+            "CNP",
+            "EIX"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 130,
+      "timeTakenForQuotes": 470,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

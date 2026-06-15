@@ -1,0 +1,296 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T20-40-59-232Z-4edc435eee255413",
+  "storedAt": "2026-05-11T20:40:59.232Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=CSX&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T20:40:59.232Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "4bd6c37a-1a56-32a2-9c7a-574ebd8c1252",
+          "title": "Evercore ISI Adjusts CSX Price Target to $46 From $44",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-csx-price-123654940.html",
+          "providerPublishTime": 1778503014,
+          "type": "STORY",
+          "relatedTickers": [
+            "CSX"
+          ]
+        },
+        {
+          "uuid": "5ea4b4a8-702d-3160-829d-fbcd055b5661",
+          "title": "Weekly Stock List",
+          "publisher": "Argus Research",
+          "link": "https://finance.yahoo.com/m/5ea4b4a8-702d-3160-829d-fbcd055b5661/weekly-stock-list.html",
+          "providerPublishTime": 1778499423,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SVKRhvYIgdoUv2HlogaP.A--~B/aD0wO3c9MDthcHBpZD15dGFjaHlvbg--/https://s.yimg.com/uc/fin/img/non-sub-report-thumb.png",
+                "width": 0,
+                "height": 0,
+                "tag": "original"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DE",
+            "JBHT",
+            "PWR",
+            "ETN",
+            "RTX",
+            "STRL",
+            "HON",
+            "GE",
+            "PH",
+            "HWM",
+            "CAT",
+            "GEV",
+            "ALB",
+            "ALB-PA",
+            "CSX",
+            "TT",
+            "LHX"
+          ]
+        },
+        {
+          "uuid": "66e8ba08-615f-33d1-a803-15aade30aefc",
+          "title": "CSX Insider Ups Holding By 1,701% During Year",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/csx-insider-ups-holding-1-120010860.html",
+          "providerPublishTime": 1778328010,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/8uWrCF9a3i4ZaPer_KZ_4g--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/38662a96334e08fc72c41b7a64c9180f",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AhIq6J0nFc3kpeH_PbfALQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/38662a96334e08fc72c41b7a64c9180f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CSX"
+          ]
+        },
+        {
+          "uuid": "1f0a785f-705d-381b-b633-cdf52b86da09",
+          "title": "CPKC, CSX Upgrade Southeast Mexico Express",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cpkc-csx-upgrade-southeast-mexico-141957469.html",
+          "providerPublishTime": 1778077197,
+          "type": "STORY",
+          "relatedTickers": [
+            "CSX"
+          ]
+        },
+        {
+          "uuid": "e085596e-476e-314b-b382-562d2a65cc5d",
+          "title": "CPKC, CSX upgrade Southeast Mexico Express with dedicated train, faster transit times",
+          "publisher": "PR Newswire",
+          "link": "https://finance.yahoo.com/markets/articles/cpkc-csx-upgrade-southeast-mexico-130000298.html",
+          "providerPublishTime": 1778072400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DhlD45Uy63rupqGYaCKTCA--~B/aD0yNzU7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/prnewswire.com/6d7c5e1e5150692867ec4961c64ada24",
+                "width": 400,
+                "height": 275,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/PdudKySo88kMrGO.AisW_Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/prnewswire.com/6d7c5e1e5150692867ec4961c64ada24",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CSX",
+            "CP"
+          ]
+        },
+        {
+          "uuid": "71da5dcf-e61b-37c5-870c-7571228aa4f2",
+          "title": "CSX, CPKC upgrade Southeast Mexico Express with dedicated train, faster transit times",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/markets/articles/csx-cpkc-upgrade-southeast-mexico-130000315.html",
+          "providerPublishTime": 1778072400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/lNILLxK.KszKiz7QqsEXOg--~B/aD05NDY7dz0xNzM0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/b30d262534bd747b7cc4edd414bd2110",
+                "width": 1734,
+                "height": 946,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Wu.kmdNt6zu5YX3NYaVg5g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/b30d262534bd747b7cc4edd414bd2110",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CSX",
+            "CP",
+            "SNDR"
+          ]
+        },
+        {
+          "uuid": "95f849fb-7431-3838-ad88-a7fa60b8100f",
+          "title": "CSX Executive Vice President and Chief Financial Officer to Address Bank of America Industrials, Transportation & Airlines Key Leaders Conference",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/csx-executive-vice-president-chief-130000301.html",
+          "providerPublishTime": 1777986000,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/lNILLxK.KszKiz7QqsEXOg--~B/aD05NDY7dz0xNzM0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/b30d262534bd747b7cc4edd414bd2110",
+                "width": 1734,
+                "height": 946,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Wu.kmdNt6zu5YX3NYaVg5g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/b30d262534bd747b7cc4edd414bd2110",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CSX"
+          ]
+        },
+        {
+          "uuid": "e9d19340-5b2a-3e97-be1a-8c0f2b3f2433",
+          "title": "How The CSX (CSX) Investment Story Is Shifting With New Targets And Freight Signals",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/csx-csx-investment-story-shifting-121411155.html",
+          "providerPublishTime": 1777983251,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/8uWrCF9a3i4ZaPer_KZ_4g--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/38662a96334e08fc72c41b7a64c9180f",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AhIq6J0nFc3kpeH_PbfALQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/38662a96334e08fc72c41b7a64c9180f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CSX",
+            "JEF"
+          ]
+        },
+        {
+          "uuid": "825dab22-0181-3dc9-a296-b4688f4a321a",
+          "title": "3 S&P 500 Stocks We Steer Clear Of",
+          "publisher": "StockStory",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-p-500-stocks-steer-092455209.html",
+          "providerPublishTime": 1777973095,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/MWWWAwd.G4Pc3kh3zwh8Hw--~B/aD03MDA7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/1c2468ec6d84dc254161b35393d81c18",
+                "width": 1400,
+                "height": 700,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/xYsIgGyv7Lz9w3auo9ho2Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/1c2468ec6d84dc254161b35393d81c18",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^GSPC",
+            "ADBE",
+            "CSX",
+            "ORCL",
+            "ORCL-PD"
+          ]
+        },
+        {
+          "uuid": "147894ce-c388-3f88-8aad-29dcaa92900c",
+          "title": "What Are Wall Street Analysts' Target Price for CSX Corporation Stock?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/147894ce-c388-3f88-8aad-29dcaa92900c/what-are-wall-street.html",
+          "providerPublishTime": 1777919903,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/e1X60e7GprZ7C4v8gwtkSQ--~B/aD02Njc7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/8116c91b4afba2c255d6fd4f66466e9b",
+                "width": 1000,
+                "height": 667,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XhnW1y0YhEzE9HzhX9k7jw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/8116c91b4afba2c255d6fd4f66466e9b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CSX",
+            "XLI",
+            "^GSPC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 88,
+      "timeTakenForQuotes": 445,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

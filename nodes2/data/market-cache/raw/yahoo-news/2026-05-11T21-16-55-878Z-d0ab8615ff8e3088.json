@@ -1,0 +1,343 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-16-55-878Z-d0ab8615ff8e3088",
+  "storedAt": "2026-05-11T21:16:55.878Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=WBD&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:16:55.878Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "fb23e37e-acf4-345f-bd4b-e1294e8657c5",
+          "title": "Is It Time To Reassess Warner Bros. Discovery (WBD) After The Terminated Netflix Proposal?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/time-reassess-warner-bros-discovery-231545808.html",
+          "providerPublishTime": 1778368545,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/WpuHC90VC2N6rzSphG2Bug--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/abe6319362eec70b59e31eb3eb696286",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/avGKFBtpgGtEaxZNFkp2Zg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/abe6319362eec70b59e31eb3eb696286",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "WBD",
+            "NFLX"
+          ]
+        },
+        {
+          "uuid": "43536522-250d-39f0-b4ee-45d03e2e2a45",
+          "title": "Ted Turner Watched CNN Go From “World Peace Through Hard News” to “Dumbed Down” Infotainment. Warner Bros. Discovery Shareholders Are Now Funding the Decline.",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/43536522-250d-39f0-b4ee-45d03e2e2a45/ted-turner-watched-cnn-go.html",
+          "providerPublishTime": 1778194160,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/V379h4AJJGinLgbLX7i_kw--~B/aD03Njc7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/a613d756fdd8be1ee2b631a8a534e8e4",
+                "width": 1366,
+                "height": 767,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/J1s4Pn2yFXuIQCRjIAOuMg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/a613d756fdd8be1ee2b631a8a534e8e4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "WBD"
+          ]
+        },
+        {
+          "uuid": "8bc09b7b-9b63-3d26-b764-f30a453f8276",
+          "title": "IPO Edge Nasdaq Firesides Scheduled for June 1 & July 27",
+          "publisher": "IPO-Edge.com",
+          "link": "https://finance.yahoo.com/news/ipo-edge-nasdaq-firesides-scheduled-211235888.html",
+          "providerPublishTime": 1778184335,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/gQ4RpRuGmKriB2dB5ggwqg--~B/aD05MDI7dz0xMzU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ipo_edge_com_346/2c8f543da3d5e731a96454679bc33c89",
+                "width": 1356,
+                "height": 902,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/pG1If5lYXPC0miw7INvqug--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ipo_edge_com_346/2c8f543da3d5e731a96454679bc33c89",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SF",
+            "SF-PB",
+            "SF-PD",
+            "NDAQ",
+            "DFIN",
+            "PLTR",
+            "WBD"
+          ]
+        },
+        {
+          "uuid": "0531ecb0-25ee-3970-8447-05bee3e87536",
+          "title": "IPO Edge NYSE Firesides Scheduled for June 2 & July 28",
+          "publisher": "IPO-Edge.com",
+          "link": "https://finance.yahoo.com/news/ipo-edge-nyse-firesides-scheduled-211107368.html",
+          "providerPublishTime": 1778184007,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/s4G4klMDDpzxa.d9Hv7DtA--~B/aD03MjA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ipo_edge_com_346/a3de5623d50cddd25be4a108034fa780",
+                "width": 1280,
+                "height": 720,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/rTG.th5NzmfnMFcib2ZJtA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ipo_edge_com_346/a3de5623d50cddd25be4a108034fa780",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GS",
+            "PLTR",
+            "WBD",
+            "DFIN",
+            "SF",
+            "SF-PB",
+            "SF-PD"
+          ]
+        },
+        {
+          "uuid": "9176ef2d-507b-3846-a653-d10bc1bc8da9",
+          "title": "Warner Bros Discovery posts wider Q1 loss driven by Netflix termination fee",
+          "publisher": "Proactive",
+          "link": "https://finance.yahoo.com/m/9176ef2d-507b-3846-a653-d10bc1bc8da9/warner-bros-discovery-posts.html",
+          "providerPublishTime": 1778162880,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/E73W656JhReVMvQuSkkxZg--~B/aD03MjA7dz0xMTEzO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/proactive_us_504/496f08c951e1cdc3f5fea8d03d760e6d",
+                "width": 1113,
+                "height": 720,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/s1XvrDCvRxctuQhRvvPHdw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/proactive_us_504/496f08c951e1cdc3f5fea8d03d760e6d",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "WBD",
+            "NFLX",
+            "PSKY"
+          ]
+        },
+        {
+          "uuid": "7d200b14-a91b-3edb-8951-a36da717993d",
+          "title": "Warner Bros. Discovery Q1 Earnings Miss Estimates, Revenues Fall Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/warner-bros-discovery-q1-earnings-134000162.html",
+          "providerPublishTime": 1778161200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KDpGyr9ZQFPxxwQStAz65A--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/151519fd4c75e212a2ab48d80ba94bea",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KhTbsuoZnd3lkClTBJ1NZw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/151519fd4c75e212a2ab48d80ba94bea",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "WBD",
+            "NFLX",
+            "CCOEF",
+            "CCOEY",
+            "SONY"
+          ]
+        },
+        {
+          "uuid": "e31e91d1-7ea6-3493-b24a-1d654085caf1",
+          "title": "S&P 500 Gains Unleashed on Chip Stock Strength, Falling Oil and Return to Optimism",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/e31e91d1-7ea6-3493-b24a-1d654085caf1/s%26p-500-gains-unleashed-on.html",
+          "providerPublishTime": 1778160147,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/i8WFHJzZGgXWjvvTlSa9kA--~B/aD0xNDM1O3c9MjU2MDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/24_7_wall_st__718/89a048f4b6b49fcb7280fbde79e27071",
+                "width": 2560,
+                "height": 1435,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.fOvj02zda7PgHxc_1ireQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/89a048f4b6b49fcb7280fbde79e27071",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMD",
+            "^GSPC",
+            "MCD",
+            "WBD",
+            "SOXS",
+            "NFLX",
+            "SPY",
+            "SHEL",
+            "QQQ",
+            "ABNB",
+            "COIN",
+            "DDOG",
+            "NVDA",
+            "CL=F"
+          ]
+        },
+        {
+          "uuid": "1a8b2861-68cb-3f66-84ed-34e012ebe0fa",
+          "title": "Warner Bros. Discovery, Inc. Q1 2026 Earnings Call Summary",
+          "publisher": "Moby",
+          "link": "https://finance.yahoo.com/m/1a8b2861-68cb-3f66-84ed-34e012ebe0fa/warner-bros.-discovery%2C-inc..html",
+          "providerPublishTime": 1778157000,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/HLqn8ZORzJWMjQR.snNZLA--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/434c5701859d8f9ddae9fc1dcbc0f3cb",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/bD4gVqLA7LmQmoAv9PF0Qg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/434c5701859d8f9ddae9fc1dcbc0f3cb",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "WBD"
+          ]
+        },
+        {
+          "uuid": "5b88c1f7-3063-33b4-b386-7fd87d04e305",
+          "title": "Warner Bros Discovery Streaming Revenue Rises on HBO Max Expansion",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/warner-bros-discovery-streaming-revenue-122238286.html",
+          "providerPublishTime": 1778156558,
+          "type": "STORY",
+          "relatedTickers": [
+            "WBD"
+          ]
+        },
+        {
+          "uuid": "886629d1-a5da-3342-ba23-ab16893a4dc7",
+          "title": "Stocks Rise Pre-Bell as Traders Monitor Developments on Potential US-Iran Peace Deal",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-rise-pre-bell-traders-113013007.html",
+          "providerPublishTime": 1778153413,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eYNqcCgn3G_qEuDD8GI7aw--~B/aD03NTA7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/mt_newswires_premium_news_706/2475a8618428bf41d7b045240805a142",
+                "width": 1000,
+                "height": 750,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/LrkzM0CxMdNkMTDmn2vSDw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/mt_newswires_premium_news_706/2475a8618428bf41d7b045240805a142",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "USFD",
+            "MCD",
+            "WBD",
+            "DDOG",
+            "NET",
+            "ABNB",
+            "VST",
+            "SRE",
+            "GILD",
+            "DASH",
+            "CRWV",
+            "^SPX",
+            "SNAP",
+            "BDX",
+            "TPR",
+            "MNST",
+            "MCK",
+            "^GSPC",
+            "^IXIC",
+            "^DJI"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 100,
+      "timeTakenForQuotes": 448,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

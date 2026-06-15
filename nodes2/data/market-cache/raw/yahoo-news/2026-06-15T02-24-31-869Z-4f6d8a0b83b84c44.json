@@ -1,0 +1,289 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-06-15T02-24-31-869Z-4f6d8a0b83b84c44",
+  "storedAt": "2026-06-15T02:24:31.869Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=FOXA&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-06-15T02:24:31.869Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "b6d010dc-2b4c-3df9-b812-cc560196fb07",
+          "title": "Fox Could Unlock 800+ World Cup Ad Spots",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fox-could-unlock-800-world-121945881.html",
+          "providerPublishTime": 1781266785,
+          "type": "STORY",
+          "relatedTickers": [
+            "T",
+            "LOW",
+            "FOX",
+            "KO",
+            "FOXA",
+            "CMCSA"
+          ]
+        },
+        {
+          "uuid": "b39736bd-1bb6-39e5-9bf0-66c96f33116a",
+          "title": "Why Is Fox (FOXA) Up 3.3% Since Last Earnings Report?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-fox-foxa-3-3-153006663.html",
+          "providerPublishTime": 1781105406,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/hYDVEF34jJNULlluFRTwjg--~B/aD05MDA7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4",
+                "width": 900,
+                "height": 900,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SurBRNrCPD6U_NI2v5UP3A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FOX",
+            "FOXA",
+            "SIRI",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "cfb70355-9053-3edf-9513-ee5f4697f2ab",
+          "title": "Fox Targets 150 Million Viewers as World Cup Expands to 104 Matches",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fox-targets-150-million-viewers-170129516.html",
+          "providerPublishTime": 1781024489,
+          "type": "STORY",
+          "relatedTickers": [
+            "CMCSA",
+            "FOX"
+          ]
+        },
+        {
+          "uuid": "310f4d70-f748-3e59-8e2b-13f73a7d52cd",
+          "title": "FOX SECURES LIVE NFL GAME PACKAGE IN MEXICO STARTING IN FALL 2026",
+          "publisher": "PR Newswire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fox-secures-live-nfl-game-120000389.html",
+          "providerPublishTime": 1780920000,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.XUf4LZF6UCUCvMnj._ppw--~B/aD0xNzM7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/prnewswire.com/d8a9c5ab42346a8f844bf0e91d9865af",
+                "width": 400,
+                "height": 173,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YTmVvUthSnB1hazkN.9FaQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/prnewswire.com/d8a9c5ab42346a8f844bf0e91d9865af",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FOX",
+            "FOXA"
+          ]
+        },
+        {
+          "uuid": "d31ddcf7-8e04-302e-bcce-a880c0c2c1eb",
+          "title": "Assessing Fox Corp. (FOXA) Valuation As 2026 World Cup Advertising Upside Draws Attention",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/assessing-fox-corp-foxa-valuation-050638531.html",
+          "providerPublishTime": 1780895198,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/WpuHC90VC2N6rzSphG2Bug--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/abe6319362eec70b59e31eb3eb696286",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/avGKFBtpgGtEaxZNFkp2Zg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/abe6319362eec70b59e31eb3eb696286",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FOX",
+            "FOXA"
+          ]
+        },
+        {
+          "uuid": "218d7fe7-06c1-3e4d-8158-1aa4c9e1b6b4",
+          "title": "FIFA World Cup: Deutsche Bank says these are the best stocks to own",
+          "publisher": "Investing.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fifa-world-cup-deutsche-bank-144133860.html",
+          "providerPublishTime": 1780843293,
+          "type": "STORY",
+          "relatedTickers": [
+            "SHO",
+            "DRH",
+            "CMCSA",
+            "FOX",
+            "FOXA"
+          ]
+        },
+        {
+          "uuid": "e07eed09-0f45-3459-aa1c-dd1912a533be",
+          "title": "The Dealmaking 3: World Cup on Fox, WNBA’s Historic CBA, Knicks Give Back",
+          "publisher": "CorpGov.com",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dealmaking-3-world-cup-fox-162619728.html",
+          "providerPublishTime": 1780676779,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EhYwtbbbAYLnY3vgX7Jn_A--~B/aD0xNTk4O3c9MjIxMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/corpgov_com_597/4b4117d0dd6aa9b76da0a3cfc736566b",
+                "width": 2210,
+                "height": 1598,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/vnKUzSaXOims2980x1iBPw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/corpgov_com_597/4b4117d0dd6aa9b76da0a3cfc736566b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FOXA",
+            "FOX",
+            "MSGS",
+            "IHRT",
+            "MSGE",
+            "TKO"
+          ]
+        },
+        {
+          "uuid": "4c437cf5-35a1-3fbe-8037-7c8669c2fbc8",
+          "title": "Top 3 Streaming Stocks to Watch as Monetization Gains Momentum",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-3-streaming-stocks-watch-151500067.html",
+          "providerPublishTime": 1780413300,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/K0rSeHRWG..zG8RAbXEz5g--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/0d14c9bbbc554bf0f9d76a00b77df356",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/PTvgqxt707e5d4yx2m3Ktg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/0d14c9bbbc554bf0f9d76a00b77df356",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FOX",
+            "CURI",
+            "FUBO"
+          ]
+        },
+        {
+          "uuid": "83f33cbe-40bc-390d-a1a0-44c03025a852",
+          "title": "Consumer Discretionary - Broadcasting Stocks Q1 Earnings: FOX (NASDAQ:FOXA) Best of the Bunch",
+          "publisher": "StockStory",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/consumer-discretionary-broadcasting-stocks-q1-195027741.html",
+          "providerPublishTime": 1779997827,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_sSOSyk0TPY5y9llqYRLng--~B/aD03MDA7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/59b0a4189c44a8c219f02814b98e9419",
+                "width": 1400,
+                "height": 700,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/k.KxvfN2h3ciVSD8JtLaEQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/59b0a4189c44a8c219f02814b98e9419",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FOX",
+            "FOXA"
+          ]
+        },
+        {
+          "uuid": "bb436214-e982-393d-8ed7-ec529ad6b51b",
+          "title": "Sone Capital Management Adds to MarketAxess Stake, According to Recent SEC Filing",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/bb436214-e982-393d-8ed7-ec529ad6b51b/sone-capital-management-adds.html",
+          "providerPublishTime": 1779909010,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/snkpPdRPMGHxTcFdzH.qIQ--~B/aD03MTQ7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/b8ee175b3efdac64fb5a89fc976af15e",
+                "width": 800,
+                "height": 714,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AO05AVDsa1PMQj_reUbJrw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/b8ee175b3efdac64fb5a89fc976af15e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ALLE",
+            "LII",
+            "MKTX",
+            "UNP",
+            "IEX",
+            "FOX",
+            "^GSPC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 98,
+      "timeTakenForQuotes": 446,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

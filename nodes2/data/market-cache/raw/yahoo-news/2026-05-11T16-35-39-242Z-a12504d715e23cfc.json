@@ -1,0 +1,340 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T16-35-39-242Z-a12504d715e23cfc",
+  "storedAt": "2026-05-11T16:35:39.242Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=FIX&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T16:35:39.242Z",
+    "data": {
+      "explains": [],
+      "count": 12,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "d217edb3-7835-3952-8838-c9822a79e767",
+          "title": "Fluor Q1 Earnings & Revenues Miss Estimates, Stock Down",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/fluor-q1-earnings-revenues-miss-135400871.html",
+          "providerPublishTime": 1778507640,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ZDzCZHDJ4z2_sW9MWfWvIQ--~B/aD00MTM7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/32f2cfad3680b658b4aef3d5eafe606c",
+                "width": 620,
+                "height": 413,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zGogV2eUUHr7nFcAmqIK8A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/32f2cfad3680b658b4aef3d5eafe606c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FLR",
+            "SMR",
+            "FIX",
+            "VMC",
+            "EME"
+          ]
+        },
+        {
+          "uuid": "5909034b-ce61-3c5b-96f0-aca6ccbdd0de",
+          "title": "Comfort Systems USA (FIX) Rallied on Strong Demand from Data Center Construction",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/comfort-systems-usa-fix-rallied-134744469.html",
+          "providerPublishTime": 1778507264,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/GBgMpgv0lih.06zGIsX0_w--~B/aD00MzA7dz03Njg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/3bac60329805141d72db5a784663895e",
+                "width": 768,
+                "height": 430,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/m30.q64rU33eg2xtXjzniQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/3bac60329805141d72db5a784663895e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FIX"
+          ]
+        },
+        {
+          "uuid": "7f81a0b1-7987-31fa-bfb2-1374bab8efd5",
+          "title": "Is Comfort Systems USA, Inc. (NYSE:FIX) Potentially Undervalued?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/comfort-systems-usa-inc-nyse-120016878.html",
+          "providerPublishTime": 1778500816,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/kpZnHWmVXh9fa.5MJ5otJg--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/e18325c660d04f2fe88569956b7babe1",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4j3rd4whPIAaLLFElrnNnQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/e18325c660d04f2fe88569956b7babe1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FIX"
+          ]
+        },
+        {
+          "uuid": "e3760dac-435e-3a28-947e-19a8770d5d40",
+          "title": "Why This Fund Trimmed $4 Million of Turning Point Brands Despite Surging Oral Nicotine Sales",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/e3760dac-435e-3a28-947e-19a8770d5d40/why-this-fund-trimmed-%244.html",
+          "providerPublishTime": 1778425561,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zuMIUleFFhF9ZzsrWqdSjQ--~B/aD03MTQ7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/b90ccf524949da75b6dd88cce261a471",
+                "width": 800,
+                "height": 714,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SiDuQ84Ubd6TRlAYGcq_Qg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/b90ccf524949da75b6dd88cce261a471",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TPB",
+            "NVDA",
+            "FIX",
+            "STRL",
+            "LRCX"
+          ]
+        },
+        {
+          "uuid": "ffcafdaf-e00e-350f-bbfb-81f3e9393726",
+          "title": "Why One Fund’s $6 Million Farmer Mac Exit Could Be More About Discipline Than Doubt",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/ffcafdaf-e00e-350f-bbfb-81f3e9393726/why-one-fund%E2%80%99s-%246-million.html",
+          "providerPublishTime": 1778425203,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/3cjgmPOuJ_IgdtgGQ8caZw--~B/aD03MTQ7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/c5718b6096ba583eb5530856e9c08112",
+                "width": 800,
+                "height": 714,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/U.7uzY2PzhkFvcZlLQh9gQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c5718b6096ba583eb5530856e9c08112",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AGM",
+            "NVDA",
+            "FIX",
+            "LRCX"
+          ]
+        },
+        {
+          "uuid": "3b4621b6-abc9-31cc-8b77-ba0fd5206a00",
+          "title": "Innodata Q1 Earnings & Revenues Top Estimates, 2026 Sales View Up",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/innodata-q1-earnings-revenues-top-153400990.html",
+          "providerPublishTime": 1778254440,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/HmzO4hG6F5lvYdwJqrJhIA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/1290895ea116abc01d03b7db2920a026",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Ae4pK4Tb3NAk6efnEAeJCA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/1290895ea116abc01d03b7db2920a026",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "INOD",
+            "EME",
+            "FIX",
+            "VMC"
+          ]
+        },
+        {
+          "uuid": "ed82b399-3d10-3b23-8404-7f23047038fd",
+          "title": "Why Comfort Systems USA (FIX) is One of the Best Strong Buy Growth Stocks to Buy Right Now",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-comfort-systems-usa-fix-173026436.html",
+          "providerPublishTime": 1778175026,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_YAxq0rOd2BJY2UV9OUa5Q--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/d65758831478114d8f9db5b451d8ae56",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IeBoICBFcDpd6ygGO8jtWA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/d65758831478114d8f9db5b451d8ae56",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FIX"
+          ]
+        },
+        {
+          "uuid": "10015c4a-c788-3ce6-b150-0af55701e0db",
+          "title": "Is Comfort Systems USA (FIX) One of the Best Engineering Stocks to Buy in 2026?",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/comfort-systems-usa-fix-one-152904664.html",
+          "providerPublishTime": 1778167744,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/imAKDa1_9OmWdtqEff54Ag--~B/aD02Njc7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/f266c442e3773eddb308b408405553bc",
+                "width": 1000,
+                "height": 667,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/bidbtrOneG8qoWwwIayYMw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/f266c442e3773eddb308b408405553bc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FIX"
+          ]
+        },
+        {
+          "uuid": "88de89f8-0c5a-3a2b-963d-a19c14bcc1a6",
+          "title": "Assessing Comfort Systems USA (FIX) Valuation After Earnings Beat Backlog Growth And Dividend Increase",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/assessing-comfort-systems-usa-fix-142237940.html",
+          "providerPublishTime": 1778163757,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/kpZnHWmVXh9fa.5MJ5otJg--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/e18325c660d04f2fe88569956b7babe1",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4j3rd4whPIAaLLFElrnNnQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/e18325c660d04f2fe88569956b7babe1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FIX"
+          ]
+        },
+        {
+          "uuid": "29e2782d-986a-3b35-9085-b8928b031fd1",
+          "title": "Stifel Keeps Buy Rating on Comfort Systems (FIX) After Q1 Results",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stifel-keeps-buy-rating-comfort-100056883.html",
+          "providerPublishTime": 1778148056,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_YAxq0rOd2BJY2UV9OUa5Q--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/d65758831478114d8f9db5b451d8ae56",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IeBoICBFcDpd6ygGO8jtWA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/d65758831478114d8f9db5b451d8ae56",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FIX",
+            "SF"
+          ]
+        }
+      ],
+      "nav": [
+        {
+          "navName": "Furnishings, Fixtures & Appliances",
+          "navUrl": "https://finance.yahoo.com/sectors/consumer-cyclical/furnishings-fixtures-appliances"
+        }
+      ],
+      "lists": [
+        {
+          "index": "71710d80-fd39-4ba1-96b4-df8826e2f91f",
+          "id": "71710d80-fd39-4ba1-96b4-df8826e2f91f",
+          "title": "Furnishings, Fixtures & Appliances",
+          "canonicalName": "FURNISHINGS_FIXTURES_APPLIANCES",
+          "score": 1,
+          "type": "PREDEFINED_SCREENER",
+          "total": 20,
+          "isPremium": false,
+          "iconUrl": "https://edgecast-img.yahoo.net/mysterio/api/624dccbb0fd51562af7026256e2706b262063d8efbd0e8909ecee7d0914ab605/finance/resizefill_w96_h96/https://s.yimg.com/cv/apiv2/fin/img/assets/predefined_screeners/home.png"
+        }
+      ],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 119,
+      "timeTakenForQuotes": 463,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

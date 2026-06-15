@@ -1,0 +1,127 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-05-12T01-36-32-494Z-a0cec225347d8ab6",
+  "storedAt": "2026-05-12T01:36:32.494Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/CBOE?symbol=CBOE&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1778549792",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-12T01:36:32.494Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "CBOE"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            },
+            "timestamp": [
+              1662681600,
+              1712016000,
+              1717977600,
+              1720742400,
+              1726704000,
+              1751414400,
+              1755648000,
+              1759363200,
+              1778198400
+            ],
+            "trailingPeRatio": [
+              {
+                "dataId": 14008,
+                "asOfDate": "2022-09-09",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 63.25,
+                  "fmt": "63.25"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-04-02",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 25.617111,
+                  "fmt": "25.62"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-06-10",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 22.99866,
+                  "fmt": "23.00"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-07-12",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 22.72118,
+                  "fmt": "22.72"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2024-09-19",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 28.66205,
+                  "fmt": "28.66"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-07-02",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 30.360892,
+                  "fmt": "30.36"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-08-20",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 29.569249,
+                  "fmt": "29.57"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2025-10-02",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 28.343897,
+                  "fmt": "28.34"
+                }
+              },
+              {
+                "dataId": 14008,
+                "asOfDate": "2026-05-08",
+                "periodType": "TTM",
+                "reportedValue": {
+                  "raw": 29.766012,
+                  "fmt": "29.77"
+                }
+              }
+            ]
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

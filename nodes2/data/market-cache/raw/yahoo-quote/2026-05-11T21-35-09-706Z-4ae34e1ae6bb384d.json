@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-11T21-35-09-706Z-4ae34e1ae6bb384d",
+  "storedAt": "2026-05-11T21:35:09.706Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=XLE",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-11T21:35:09.706Z",
+    "data": null,
+    "error": null
+  }
+}

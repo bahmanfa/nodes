@@ -1,0 +1,351 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-38-14-874Z-160283504a5aa9d1",
+  "storedAt": "2026-05-11T21:38:14.874Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=XLC&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:38:14.874Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "f8103136-655b-3271-9e4c-647d2a319f4e",
+          "title": "Is Wall Street Bullish or Bearish on Live Nation Stock?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/f8103136-655b-3271-9e4c-647d2a319f4e/is-wall-street-bullish-or.html",
+          "providerPublishTime": 1778499168,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/nIH7kgfwO68dvw39PZCz6A--~B/aD02Njc7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/0714cad56f51c1e38764891b50311ebd",
+                "width": 1000,
+                "height": 667,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fUG3TTSBIXniPyzCsLXlkA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/0714cad56f51c1e38764891b50311ebd",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "LYV",
+            "$SPX",
+            "XLC"
+          ]
+        },
+        {
+          "uuid": "48113700-cb97-3300-a4dc-402c4a070aec",
+          "title": "Disney-Heavy ETFs to Watch After Impressive Q2 Earnings",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/disney-heavy-etfs-watch-impressive-152100019.html",
+          "providerPublishTime": 1778167260,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KFxhTIr24e26iovb1aqdOg--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/8451ec02293067d8b55c2f43bafc778a",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eDij.n9BjOSmYsab3DSObQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/8451ec02293067d8b55c2f43bafc778a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DIS",
+            "IXP",
+            "VOX",
+            "VTCAX",
+            "XLC",
+            "DHLX",
+            "MFVL",
+            "RSPC",
+            "BNGE"
+          ]
+        },
+        {
+          "uuid": "e15fbbb5-08f7-3981-8fa6-954933e16c0a",
+          "title": "Is Wall Street Bullish or Bearish on T-Mobile Stock?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/e15fbbb5-08f7-3981-8fa6-954933e16c0a/is-wall-street-bullish-or.html",
+          "providerPublishTime": 1778147161,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/E7bRW_0htYMcGywyiDoHBQ--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/c953c14eafe26858a65bbf70cee12832",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fzOGtAIiqM7Mew4DI.AVhQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/c953c14eafe26858a65bbf70cee12832",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TMUS",
+            "^GSPC",
+            "XLC"
+          ]
+        },
+        {
+          "uuid": "a8e7612b-11c0-30f1-9299-93ec466ab753",
+          "title": "Alphabet Stock: Analyst Estimates & Ratings",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/a8e7612b-11c0-30f1-9299-93ec466ab753/alphabet-stock%3A-analyst.html",
+          "providerPublishTime": 1777894301,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zKnCU3Nv4ncmtOZuJuS3LQ--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/92ef183c42026825f0de825fd26975b4",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/JxFmLaj9bBF_9nZor0GOvg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/92ef183c42026825f0de825fd26975b4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GOOG",
+            "XLC",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "8cb87b0f-8810-34a4-8009-270d96dc43cc",
+          "title": "Stock Market News for May 1, 2026",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-may-1-132200516.html",
+          "providerPublishTime": 1777641720,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KrJm9ktFdJz09QZArKeMUA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/3c91a0562c12b43bce0ef8ba5b7cd83e",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/pjB3RIH10o5TOucUvFxRDw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/3c91a0562c12b43bce0ef8ba5b7cd83e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^DJI",
+            "CL=F",
+            "MMM",
+            "DIS",
+            "^IXIC",
+            "XLC",
+            "^GSPC",
+            "XLU"
+          ]
+        },
+        {
+          "uuid": "f792f2cf-8104-39a0-b2e2-2a770fc4d807",
+          "title": "ETFs to Watch as META Shares Tumble Despite Q1 Earnings Beat",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/etfs-watch-meta-shares-tumble-171300563.html",
+          "providerPublishTime": 1777569180,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0XJsmCRQIKxNY9TtQ.k50A--~B/aD00MTM7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/7ead80764882dffe3925053b7b28f3ed",
+                "width": 620,
+                "height": 413,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/CaOmk3ws9Lk7NR8C50nrKQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/7ead80764882dffe3925053b7b28f3ed",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "META",
+            "IXP",
+            "VOX",
+            "VTCAX",
+            "GXPC",
+            "XLC"
+          ]
+        },
+        {
+          "uuid": "f60bfeda-2237-3964-8c3b-7980f3018f70",
+          "title": "What Are Wall Street Analysts' Target Price for Walt Disney Stock?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/f60bfeda-2237-3964-8c3b-7980f3018f70/what-are-wall-street.html",
+          "providerPublishTime": 1777544179,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5nlfuy_np.8BXtbeQ6Gukg--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/0a7d2df217d87f1c3eddea9b7f43f7d0",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_E7YjHzqc4awvoBdbvOrHg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/0a7d2df217d87f1c3eddea9b7f43f7d0",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DIS",
+            "XLC",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "ec2bde8b-6484-33a6-b8c2-97471ea87248",
+          "title": "Comcast Stock: Is Wall Street Bullish or Bearish?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/ec2bde8b-6484-33a6-b8c2-97471ea87248/comcast-stock%3A-is-wall-street.html",
+          "providerPublishTime": 1777394084,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ALtYzsBxMqtdnw67Urx7eg--~B/aD02Njc7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/f2008b27611f9d56dc56553cf14341f4",
+                "width": 1000,
+                "height": 667,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/BZ_uzAlK9Rike17pGWc.4A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/f2008b27611f9d56dc56553cf14341f4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CMCSA",
+            "XLC",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "77d0d088-aaeb-3d8d-ae72-3da8afff39bc",
+          "title": "Are Wall Street Analysts Predicting AT&T Stock Will Climb or Sink?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/77d0d088-aaeb-3d8d-ae72-3da8afff39bc/are-wall-street-analysts.html",
+          "providerPublishTime": 1777380862,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/pHufqgYNku1xuUYUKOU8Gw--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/69716b4a62933280e62670a5d6cb6368",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/vvYCGSlXbSEY5vOv3kodww--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/69716b4a62933280e62670a5d6cb6368",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "T",
+            "^GSPC",
+            "XLC"
+          ]
+        },
+        {
+          "uuid": "ca880392-da02-3a00-981d-abea36bd14ed",
+          "title": "Stock Market News for Apr 28, 2026",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-apr-28-124600480.html",
+          "providerPublishTime": 1777380360,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/as5m4_sYhwbum22y4k2zVQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Z1m74p3x3wT6vxkVuT4qpQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^DJI",
+            "META",
+            "AMZN",
+            "AAPL",
+            "SNDK",
+            "INTC",
+            "GOOGL",
+            "MSFT",
+            "^IXIC",
+            "XLC",
+            "CL=F",
+            "^GSPC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 108,
+      "timeTakenForQuotes": 450,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-11T21-38-14-971Z-e713feb833fcc025",
+  "storedAt": "2026-05-11T21:38:14.971Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=GLD",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-11T21:38:14.971Z",
+    "data": null,
+    "error": null
+  }
+}

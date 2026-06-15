@@ -1,0 +1,320 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T20-47-31-576Z-95878e2de312e7ff",
+  "storedAt": "2026-05-11T20:47:31.576Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=ELV&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T20:47:31.576Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "5064ebaa-f49e-31fd-8744-ec49c3d14f74",
+          "title": "Myomo, Inc. Q1 2026 Earnings Call Summary",
+          "publisher": "Moby",
+          "link": "https://finance.yahoo.com/m/5064ebaa-f49e-31fd-8744-ec49c3d14f74/myomo%2C-inc.-q1-2026-earnings.html",
+          "providerPublishTime": 1778201270,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_0jJl5Dj13ELz8TynyZzBw--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/ba41ed2542cb812968fbe0ef63984ceb",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/u6kq._S2akGqvIkBeIvuzw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/ba41ed2542cb812968fbe0ef63984ceb",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MYO",
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "42078bde-0a76-38c1-b04e-c2ddb7076602",
+          "title": "This $4 Million Warrior Met Coal Sale May Be More About Profit Taking Than Coal Prices",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/42078bde-0a76-38c1-b04e-c2ddb7076602/this-%244-million-warrior-met.html",
+          "providerPublishTime": 1778186559,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.QA4rGJ.XMgVH.N0Z1eFPQ--~B/aD03MTQ7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/32b2b775ed06cba8de27aabcf8574343",
+                "width": 800,
+                "height": 714,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/xCWzCRSYTVjrnY4XBWlYdA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/32b2b775ed06cba8de27aabcf8574343",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "HCC",
+            "HUM",
+            "ACGL",
+            "AER",
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "e27025fa-1cb6-3aa9-b1ad-8fe677ce6ab2",
+          "title": "Davenport & Company Relocates Headquarters to Kinsale Center",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/davenport-company-relocates-headquarters-kinsale-200500363.html",
+          "providerPublishTime": 1778184300,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.5LlJ92p0zw3nyI.HAsGaw--~B/aD00MDA7dz0xNzU0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/fe19f4dc7662f5d98742599fc1ba6b1c",
+                "width": 1754,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/8y2VNCCqbWQkb9R38rY6kg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/fe19f4dc7662f5d98742599fc1ba6b1c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "KNSL",
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "86bbcf20-4c3f-345f-885d-d59b526a00a0",
+          "title": "A Look At Elevance Health (ELV) Valuation After Q1 Beat And Raised EPS Guidance",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/look-elevance-health-elv-valuation-112550526.html",
+          "providerPublishTime": 1778153150,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/scn.cFak.x2ijrH6xB17qw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/3e695c35ab2bf9c83822def1d840a300",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ukTiZzGCNqcilvIVvJlt.g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/3e695c35ab2bf9c83822def1d840a300",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "309f2e7c-5bc5-363b-ab8e-0c9507a898d1",
+          "title": "Is It Time To Reassess Elevance Health (ELV) After Its Recent Price Surge?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/time-reassess-elevance-health-elv-091816129.html",
+          "providerPublishTime": 1778145496,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/scn.cFak.x2ijrH6xB17qw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/3e695c35ab2bf9c83822def1d840a300",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ukTiZzGCNqcilvIVvJlt.g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/3e695c35ab2bf9c83822def1d840a300",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "bb8be05e-eae7-3c55-b319-8e64cdb7fc21",
+          "title": "Amwell (AMWL) Q1 2026 Earnings Transcript",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/bb8be05e-eae7-3c55-b319-8e64cdb7fc21/amwell-%28amwl%29-q1-2026.html",
+          "providerPublishTime": 1778080629,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AgPxjmk.l0_x4qaFILkqiQ--~B/aD00Mjc7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/e48e86dda35543079ee2080fd9208b73",
+                "width": 400,
+                "height": 427,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/oVP_Q9NIziRyCtD.nB7xKw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e48e86dda35543079ee2080fd9208b73",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "0d5862b8-6f1a-3325-9b81-1c3ffde684ca",
+          "title": "American Well Q1 Earnings Call Highlights",
+          "publisher": "MarketBeat",
+          "link": "https://finance.yahoo.com/m/0d5862b8-6f1a-3325-9b81-1c3ffde684ca/american-well-q1-earnings.html",
+          "providerPublishTime": 1778044136,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RkPfj5LfN7LGNNsGHikOKw--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/e640b8d7c5847095ef954f5129ac6c6b",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/QiOmffqq16LVTOfH0CMI5Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/e640b8d7c5847095ef954f5129ac6c6b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMWL",
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "9a238259-d197-3b2b-b00e-c69f77d563cb",
+          "title": "ENSG Tops Q1 EPS Estimates on Patient Growth, Raises '26 Outlook",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/ensg-tops-q1-eps-estimates-185700873.html",
+          "providerPublishTime": 1778007420,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/8DL4Urc.vcUKmmhh1cXSgg--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/529a2bf6a4c772f942409efa3808349b",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_Bm5AxivJCEj4Yit_Mc9sA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/529a2bf6a4c772f942409efa3808349b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ENSG",
+            "HCA",
+            "UNH",
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "f3e46944-3dc8-3599-89b0-a3ca7b5a4098",
+          "title": "Pediatrix Medical Q1 Earnings Beat Estimates on Same-Unit Strength",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/pediatrix-medical-q1-earnings-beat-185600234.html",
+          "providerPublishTime": 1778007360,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cJ7Tfg7ljIEMGiDFsviYYw--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/afe95824683969079aeba27c8210bd37",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/_JDRBuDgQEBpTvZ4OPbTWg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/afe95824683969079aeba27c8210bd37",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MD",
+            "HCA",
+            "ELV"
+          ]
+        },
+        {
+          "uuid": "9e2da84a-d04a-3ecc-881a-1d59f86322b0",
+          "title": "Elevance Health Advances Efforts to Close Critical Gaps in Mental Health Care",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/elevance-health-advances-efforts-close-181000994.html",
+          "providerPublishTime": 1777918200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/z1tXC9OFo6y_E27ZoMtNpw--~B/aD0yMDY7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/b5d3bb5325531cd03398515f6fc76bd5",
+                "width": 480,
+                "height": 206,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/k72t3VpzunUkieSW99EwQQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/b5d3bb5325531cd03398515f6fc76bd5",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ELV"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 128,
+      "timeTakenForQuotes": 458,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

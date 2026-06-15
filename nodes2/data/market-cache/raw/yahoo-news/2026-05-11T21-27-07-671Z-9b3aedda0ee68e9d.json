@@ -1,0 +1,300 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-27-07-671Z-9b3aedda0ee68e9d",
+  "storedAt": "2026-05-11T21:27:07.671Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=LITE&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:27:07.671Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "3bcd0638-52c8-3fd7-b1ae-0d5fc64a1394",
+          "title": "US Equity Indexes Advance, Treasury Yields Rise With Crude Oil as Trump Explores Options to Tame Iran",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-treasury-210926452.html",
+          "providerPublishTime": 1778533766,
+          "type": "STORY",
+          "relatedTickers": [
+            "^GSPC",
+            "^SPX",
+            "LITE",
+            "TTD",
+            "^IXIC",
+            "CL=F",
+            "^DJI",
+            "QCOM",
+            "MU",
+            "TSLA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "6eccb2ca-7df0-3fb2-9f6f-38c1781164ad",
+          "title": "S&P 500, Nasdaq Reach New Peaks as Traders Track US-Iran Conflict",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-reach-peaks-205223932.html",
+          "providerPublishTime": 1778532743,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eYNqcCgn3G_qEuDD8GI7aw--~B/aD03NTA7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/mt_newswires_premium_news_706/2475a8618428bf41d7b045240805a142",
+                "width": 1000,
+                "height": 750,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/LrkzM0CxMdNkMTDmn2vSDw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/mt_newswires_premium_news_706/2475a8618428bf41d7b045240805a142",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "LITE",
+            "FOXA",
+            "NVDA",
+            "TTD",
+            "FOX",
+            "QCOM",
+            "AMAT",
+            "CSCO",
+            "^SPX",
+            "^DJI",
+            "^GSPC",
+            "^IXIC"
+          ]
+        },
+        {
+          "uuid": "557ccf95-26e9-328c-8c78-777f46800b80",
+          "title": "US Equity Markets End Higher Despite Renewed US-Iran Tensions",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-markets-end-higher-201545099.html",
+          "providerPublishTime": 1778530545,
+          "type": "STORY",
+          "relatedTickers": [
+            "CL=F",
+            "^SPX",
+            "TTD",
+            "^DJI",
+            "^IXIC",
+            "LITE",
+            "^GSPC",
+            "^NDX"
+          ]
+        },
+        {
+          "uuid": "ee30570f-c308-33d3-9775-c8579357743c",
+          "title": "Equities Rise Intraday, Oil Jumps as Markets Montior Middle East Developments",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-oil-jumps-180424796.html",
+          "providerPublishTime": 1778522664,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/totm8rpJQGjdfrcu9s_sTQ--~B/aD02Njc7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/mt_newswires_premium_news_706/97f8529991dafd96c1cb04f4325c2221",
+                "width": 1000,
+                "height": 667,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1.wR2Dbnhas8XQranF.66g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/mt_newswires_premium_news_706/97f8529991dafd96c1cb04f4325c2221",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CL=F",
+            "CSCO",
+            "AMAT",
+            "NVDA",
+            "^SPX",
+            "TTD",
+            "QCOM",
+            "MU",
+            "LITE",
+            "^GSPC",
+            "^DJI",
+            "^IXIC"
+          ]
+        },
+        {
+          "uuid": "828350eb-8f70-3687-a69b-a9a997869a2a",
+          "title": "Lumentum (LITE) Surged To Its All-Time High Amid Strong Fundamentals, Jefferies Raises PT to $1,200",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-surged-time-high-180004254.html",
+          "providerPublishTime": 1778522404,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/f92038NhOjKlunt7kxbXSA--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/2a1e83d3cf1f479e2ed9d6092ca05aaf",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ujQGL8hODpg.VhaauKzdkw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/2a1e83d3cf1f479e2ed9d6092ca05aaf",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "LITE",
+            "JEF"
+          ]
+        },
+        {
+          "uuid": "9f669972-84b0-35d8-96a0-1ab05476f0a5",
+          "title": "Top Midday Gainers",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-gainers-171551670.html",
+          "providerPublishTime": 1778519751,
+          "type": "STORY",
+          "relatedTickers": [
+            "LITE",
+            "^GSPC",
+            "ODYS"
+          ]
+        },
+        {
+          "uuid": "dd895c11-e387-3aff-8170-84bdc625c65a",
+          "title": "US Equity Indexes Mixed, Crude Oil Rises With Treasury Yields as Iran Ceasefire on 'Massive Life Support'",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-crude-170729576.html",
+          "providerPublishTime": 1778519249,
+          "type": "STORY",
+          "relatedTickers": [
+            "^IXIC",
+            "LITE",
+            "^SPX",
+            "TTD",
+            "CL=F",
+            "^GSPC",
+            "^DJI",
+            "QCOM",
+            "MU",
+            "NVDA"
+          ]
+        },
+        {
+          "uuid": "73d0d7e0-e126-3167-9e9d-cbd44db61bfa",
+          "title": "Lumentum Stock Soars as AI Optical Networking Rally Resumes",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/73d0d7e0-e126-3167-9e9d-cbd44db61bfa/lumentum-stock-soars-as-ai.html",
+          "providerPublishTime": 1778516820,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/pESMYknnUkfKLb4n5zFOgw--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/f3bda9a71267ee59660c28682bf30f25",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/L8hFd3tp7.8keMG7X3txDw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/f3bda9a71267ee59660c28682bf30f25",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^GSPC",
+            "LITE"
+          ]
+        },
+        {
+          "uuid": "6ccf9fd1-2659-345c-a3c4-63b969e1753e",
+          "title": "Applied Optoelectronics Rips 24%, Lumentum Jumps 17%, Coherent Rallies 13% as Optics Trade Catches Fire",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/6ccf9fd1-2659-345c-a3c4-63b969e1753e/applied-optoelectronics-rips.html",
+          "providerPublishTime": 1778514732,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5TRGp3OBelryNK2yguVP8A--~B/aD01OTk7dz0xNTAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/83c597fdd93a0ae3e24978750aa03289",
+                "width": 1500,
+                "height": 599,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fHdq4Kt6DT9UQcr5ZCTK8A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/83c597fdd93a0ae3e24978750aa03289",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "COHR",
+            "AAOI",
+            "LITE",
+            "CIEN"
+          ]
+        },
+        {
+          "uuid": "9abdd6ce-84fc-36ac-9b62-5ee5497fc547",
+          "title": "Lumentum (LITE) Shares Up Significantly After It Was Said To Have A Radical New Idea",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/lumentum-lite-shares-significantly-said-152801657.html",
+          "providerPublishTime": 1778513281,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ly1qgJdICq0COjbWdg7zaA--~B/aD02MDA7dz02MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/ac1b7bc226ce9b97a00c2d84c49aa59c",
+                "width": 600,
+                "height": 600,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/uSy.ldd0H7A.oK7cSDb8Zw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/ac1b7bc226ce9b97a00c2d84c49aa59c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "LITE"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 96,
+      "timeTakenForQuotes": 462,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

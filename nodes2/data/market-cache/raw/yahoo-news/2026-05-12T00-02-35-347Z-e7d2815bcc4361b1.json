@@ -1,0 +1,335 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-12T00-02-35-347Z-e7d2815bcc4361b1",
+  "storedAt": "2026-05-12T00:02:35.347Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=TLT&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-12T00:02:35.347Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "12212916-9865-3255-968d-8e19811c01de",
+          "title": "MoneyMasters Podcast 5-7-26- As 60-40 Investing Fails, Expect a \"Great Migration\"",
+          "publisher": "MoneyShow",
+          "link": "https://finance.yahoo.com/markets/commodities/articles/moneymasters-podcast-5-7-26-163000639.html",
+          "providerPublishTime": 1778171400,
+          "type": "STORY",
+          "relatedTickers": [
+            "QQQ",
+            "SLV",
+            "USO",
+            "AGG",
+            "DRI",
+            "CAKE",
+            "MCD",
+            "ALB",
+            "UDN",
+            "HD",
+            "TLT",
+            "GLD",
+            "XLE",
+            "SOXX",
+            "MAGS",
+            "XRT",
+            "TIP",
+            "GC=F"
+          ]
+        },
+        {
+          "uuid": "d4771dd7-1e0c-3e68-a47d-7fd90fe0454b",
+          "title": "Daily ETF Flows: TLT Picks Up $153M",
+          "publisher": "etf.com",
+          "link": "https://finance.yahoo.com/m/d4771dd7-1e0c-3e68-a47d-7fd90fe0454b/daily-etf-flows%3A-tlt-picks-up.html",
+          "providerPublishTime": 1778101204,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/l1TnB8UpFqI42pxuQtFjcg--~B/aD01MjA7dz03NjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/indexuniverse.com/1d45f9488d95ad21b16acbe33a9dfed0",
+                "width": 760,
+                "height": 520,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/OLfGk0.oyHVgso5sGztSXw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/indexuniverse.com/1d45f9488d95ad21b16acbe33a9dfed0",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TLT"
+          ]
+        },
+        {
+          "uuid": "27448449-d438-3bc9-bebf-719628fe3b6d",
+          "title": "Rate Cuts Are Coming: Here’s How to Position TLT, XLRE, and ITB Now",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/27448449-d438-3bc9-bebf-719628fe3b6d/rate-cuts-are-coming%3A-here%E2%80%99s.html",
+          "providerPublishTime": 1778081448,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SaHjgnq3_.Sbh9pQh1h6Iw--~B/aD0xMDAwO3c9MTUwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/24_7_wall_st__718/cbecd1beefd2c063c7701d81e6e026ca",
+                "width": 1500,
+                "height": 1000,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/rj_x_Zy73AGYJD9M4p4Cww--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/cbecd1beefd2c063c7701d81e6e026ca",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TLT",
+            "XLRE",
+            "WELL",
+            "ITB",
+            "DHI",
+            "PHM",
+            "LEN"
+          ]
+        },
+        {
+          "uuid": "82cdbb6f-ecf4-3c35-97c6-ddd79e24c868",
+          "title": "Fed Policy, Higher Energy Prices, and the Road Ahead",
+          "publisher": "MoneyShow",
+          "link": "https://finance.yahoo.com/economy/policy/articles/fed-policy-higher-energy-prices-050100148.html",
+          "providerPublishTime": 1778043660,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/m7Q_LmIiXjNlzBLHRZejNQ--~B/aD0yMDA7dz00NjU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/moneyshow_610/e928d4e21bee4f6084eb61aae6dcef02",
+                "width": 465,
+                "height": 200,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/dFAx9vZFBrqPQb4BrIhqzQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moneyshow_610/e928d4e21bee4f6084eb61aae6dcef02",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "USO",
+            "SPY",
+            "TLT",
+            "CL=F"
+          ]
+        },
+        {
+          "uuid": "735f7da9-2f73-35cc-922c-fdbdc9526bb4",
+          "title": "Betting on long Treasury bonds when yields near 5% has been a slam-dunk trade over the past few years. Is this time different?",
+          "publisher": "MarketWatch",
+          "link": "https://finance.yahoo.com/m/735f7da9-2f73-35cc-922c-fdbdc9526bb4/betting-on-long-treasury.html",
+          "providerPublishTime": 1778021280,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Q7egpqI.0_mggCjEiGTNiQ--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketwatch_hosted_869/82e0323a2acf156cc484f50a648d2d06",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Q9Z4KTFoUETzA9JEuWVjAQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketwatch_hosted_869/82e0323a2acf156cc484f50a648d2d06",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TMF",
+            "TLT"
+          ]
+        },
+        {
+          "uuid": "e8c36083-3a54-3c29-8120-5edfe07615ff",
+          "title": "Privium Fund Buys $15.97 Million Stake in Alaska Air Amid Fuel Cost Crisis",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/e8c36083-3a54-3c29-8120-5edfe07615ff/privium-fund-buys-%2415.97.html",
+          "providerPublishTime": 1778009868,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/snkpPdRPMGHxTcFdzH.qIQ--~B/aD03MTQ7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/b8ee175b3efdac64fb5a89fc976af15e",
+                "width": 800,
+                "height": 714,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AO05AVDsa1PMQj_reUbJrw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/b8ee175b3efdac64fb5a89fc976af15e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ALK",
+            "MSFT",
+            "TLT"
+          ]
+        },
+        {
+          "uuid": "2466b6e4-c120-30d6-82cd-996b35d8fed8",
+          "title": "Market Minute 5-5-26- Palantir Profits, Coinbase Cuts, Yields in Focus",
+          "publisher": "MoneyShow",
+          "link": "https://finance.yahoo.com/markets/articles/market-minute-5-5-26-141500944.html",
+          "providerPublishTime": 1777990500,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/rBNkQ8zSWnKwkkHwUUTVvQ--~B/aD0zMjI7dz01Nzk7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/moneyshow_610/066550ba954e9967889c02cdbb73c09d",
+                "width": 579,
+                "height": 322,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/H3ERAq01h.Sa8a1brQrJVA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moneyshow_610/066550ba954e9967889c02cdbb73c09d",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PLTR",
+            "USO",
+            "COIN",
+            "HOOD",
+            "TLT",
+            "CL=F",
+            "GC=F",
+            "DX-Y.NYB"
+          ]
+        },
+        {
+          "uuid": "912a4d64-3919-3362-94a9-14a9d15ffc99",
+          "title": "Bond Yields Are Rising. Why That Could End the Stock Market’s Rally.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/912a4d64-3919-3362-94a9-14a9d15ffc99/bond-yields-are-rising.-why.html",
+          "providerPublishTime": 1777925940,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DUffBw3XOlBsAgWlxBqGig--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/65a6fc317bba989dea92f520dbe36719",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/WURxlmAj8A5Uwb.tkOP5iQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/65a6fc317bba989dea92f520dbe36719",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^GSPC",
+            "AMZN",
+            "MSFT",
+            "GOOG",
+            "TLT",
+            "AAPL"
+          ]
+        },
+        {
+          "uuid": "5ad3e5c4-1b42-3bb8-9424-bf02b3e3e317",
+          "title": "Investment Advisor Closes Entire Position in ETF, According to Recent SEC Filing",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/5ad3e5c4-1b42-3bb8-9424-bf02b3e3e317/investment-advisor-closes.html",
+          "providerPublishTime": 1777902463,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/s1emhqMYalu642ZRmLYljw--~B/aD03MTQ7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/c27a7e2773e2dd4be080db2e8154f7c0",
+                "width": 800,
+                "height": 714,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/JL1qMUwd10Vt.rsTAiu3PA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c27a7e2773e2dd4be080db2e8154f7c0",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "3772.T",
+            "TLT"
+          ]
+        },
+        {
+          "uuid": "2b050916-4925-4d1f-8704-97584cfb21f0",
+          "title": "The bond market is testing Washington again: Chart of the Day",
+          "publisher": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/article/the-bond-market-is-testing-washington-again-chart-of-the-day-100000179.html",
+          "providerPublishTime": 1777456800,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Jc2o7eNFEHo0gXNWiTR_8g--~B/aD0zMzk4O3c9NTA5NzthcHBpZD15dGFjaHlvbg--/https://d29szjachogqwa.cloudfront.net/images/2026-04/96591964-4dcb-4c0c-a77d-4016a8c190ab",
+                "width": 5097,
+                "height": 3398,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Coww0DfRvBuN0FJOiAJX9w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://d29szjachogqwa.cloudfront.net/images/2026-04/96591964-4dcb-4c0c-a77d-4016a8c190ab",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TLT",
+            "^TYX"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 99,
+      "timeTakenForQuotes": 459,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

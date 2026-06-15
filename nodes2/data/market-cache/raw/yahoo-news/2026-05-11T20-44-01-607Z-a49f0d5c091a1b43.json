@@ -1,0 +1,336 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T20-44-01-607Z-a49f0d5c091a1b43",
+  "storedAt": "2026-05-11T20:44:01.607Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=CNP&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T20:44:01.607Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "e37b773a-2ae0-337e-8432-ccc93b504acf",
+          "title": "Are Wall Street Analysts Predicting CenterPoint Energy Stock Will Climb or Sink?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/e37b773a-2ae0-337e-8432-ccc93b504acf/are-wall-street-analysts.html",
+          "providerPublishTime": 1778295977,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/F6jskwZMzR8.qvj59Fx4IQ--~B/aD03NTA7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/9f1ec3a8671c634fd53820e4230a1efc",
+                "width": 1000,
+                "height": 750,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/wivrTN2qZ78aOnGG7ys1yQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/9f1ec3a8671c634fd53820e4230a1efc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CNP",
+            "^GSPC",
+            "XLU"
+          ]
+        },
+        {
+          "uuid": "6ce88349-c525-3571-85ca-b14174a88ced",
+          "title": "PPL Q1 Earnings Surpass Estimates, Revenues Increase Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ppl-q1-earnings-surpass-estimates-144500907.html",
+          "providerPublishTime": 1778251500,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/X7.d9CjC3VuMRhFxK8jNwQ--~B/aD0yNjQ7dz01Njg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/3b7cc6aca9b5a4368266b7a48532166a",
+                "width": 568,
+                "height": 264,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XKfXjNx3xr68TvKw6y9b6Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/3b7cc6aca9b5a4368266b7a48532166a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PPL",
+            "EIX",
+            "CNP",
+            "PPLC"
+          ]
+        },
+        {
+          "uuid": "4b75133d-8cd0-34ee-917f-156f7b447b39",
+          "title": "Evergy's Q1 Earnings Beat Estimates, Revenues Increase Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/evergys-q1-earnings-beat-estimates-143400353.html",
+          "providerPublishTime": 1778164440,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/S7uT.wy.HkYRlP2T7QoIpw--~B/aD00MTM7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/e8f09b50a47469cf87783427a728366f",
+                "width": 620,
+                "height": 413,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XNYk3wx48Jzc1Ym_p_xpXw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/e8f09b50a47469cf87783427a728366f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "EVRG",
+            "PCG",
+            "CNP",
+            "EIX"
+          ]
+        },
+        {
+          "uuid": "a424aeb9-cd32-3f7e-9dd3-33d1cf0235b4",
+          "title": "Ameren Q1 Earnings Outpace Estimates, Revenues Increase Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ameren-q1-earnings-outpace-estimates-154400876.html",
+          "providerPublishTime": 1778082240,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/xXUEfppCpMZ9XtP2gw_Xdg--~B/aD0yNjQ7dz01NzI7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/31b4bc46fb95078d224ebbf05e80e3bc",
+                "width": 572,
+                "height": 264,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Xuic1uibHGpkTd45S_0xwA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/31b4bc46fb95078d224ebbf05e80e3bc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AEE",
+            "EIX",
+            "CMS",
+            "CNP"
+          ]
+        },
+        {
+          "uuid": "4ed0ef66-9222-33df-b290-daf70e39bd2a",
+          "title": "NRG Energy Q1 Earnings Lag Estimates, Revenues Increase Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nrg-energy-q1-earnings-lag-152200758.html",
+          "providerPublishTime": 1778080920,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/WXH3OuOr64NhdNKBUTuc5g--~B/aD0yNjQ7dz01Nzg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/5a3756b4b34101a284bd3b6c460293ff",
+                "width": 578,
+                "height": 264,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Lc1dYWcHLVcduxnD0EAoBQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/5a3756b4b34101a284bd3b6c460293ff",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NRG",
+            "PCG",
+            "EIX",
+            "CNP"
+          ]
+        },
+        {
+          "uuid": "25d298cb-6d12-3f03-bc78-1bd06ec2e7d4",
+          "title": "American Electric's Q1 Earnings Beat Estimates, Revenues Increase Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/american-electrics-q1-earnings-beat-152600941.html",
+          "providerPublishTime": 1777994760,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w7QjANKX2A0CvdhHBLF9bA--~B/aD0yNjQ7dz01NzM7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/abe0e5ae4ae49fa2e506190a93a8df45",
+                "width": 573,
+                "height": 264,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/pJvWVOnywtW.exdyUMrN4w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/abe0e5ae4ae49fa2e506190a93a8df45",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AEP",
+            "CNP",
+            "CMS",
+            "EIX"
+          ]
+        },
+        {
+          "uuid": "a499da29-19fe-3066-8a72-7763c274162f",
+          "title": "PEG Q1 Earnings Beat Expectations, Revenues Increase Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/peg-q1-earnings-beat-expectations-144900020.html",
+          "providerPublishTime": 1777992540,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SZN1KtruvN1kE7KHISHrJw--~B/aD00MTM7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/124f1f4e4fcc578e5486ea52e0d08740",
+                "width": 620,
+                "height": 413,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/W6i2Jum630AIBMyg1lu8LA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/124f1f4e4fcc578e5486ea52e0d08740",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "PCG",
+            "CNP",
+            "EIX",
+            "PEG"
+          ]
+        },
+        {
+          "uuid": "3974d0fe-0477-3184-9e98-14ceb8ca7273",
+          "title": "Duke Energy Q1 Earnings Beat Estimates, Revenues Increase Y/Y",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/duke-energy-q1-earnings-beat-143300029.html",
+          "providerPublishTime": 1777991580,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9jt_JISE9G3lJZse3D9.pQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/7e05d6001e9c05d719c24f6004aa8fdd",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Zg6o0_YYO1fq4ao7LtFG4A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/7e05d6001e9c05d719c24f6004aa8fdd",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DUK",
+            "CMS",
+            "CNP",
+            "EIX",
+            "DUK-PA"
+          ]
+        },
+        {
+          "uuid": "8dce0e9c-064b-3db9-989d-841c5e43d192",
+          "title": "National Fuel Gas Q2 Earnings Call Highlights",
+          "publisher": "MarketBeat",
+          "link": "https://finance.yahoo.com/m/8dce0e9c-064b-3db9-989d-841c5e43d192/national-fuel-gas-q2-earnings.html",
+          "providerPublishTime": 1777694891,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/L_iLfGHLPWeuPh5PVCyK9A--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/4b8c2ca3bbaf6cd2974d72e419445366",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zf7RqbsGLBlcp7AMZQlKfA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/4b8c2ca3bbaf6cd2974d72e419445366",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NFG",
+            "CNP"
+          ]
+        },
+        {
+          "uuid": "2ee7d0dd-da6a-32a4-89e0-875808e8c362",
+          "title": "DTE Energy's Q1 Earnings Miss Estimates, Decrease Year Over Year",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/dte-energys-q1-earnings-miss-174300866.html",
+          "providerPublishTime": 1777570980,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/veM3e4rEph5cgopYwUsfZg--~B/aD00MTM7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/9c8787491917ce830049cb60abed84e5",
+                "width": 620,
+                "height": 413,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YmMHgpqXrTfaUVOOVXtTMA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/9c8787491917ce830049cb60abed84e5",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DTE",
+            "CMS",
+            "CNP",
+            "EIX"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 124,
+      "timeTakenForQuotes": 474,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

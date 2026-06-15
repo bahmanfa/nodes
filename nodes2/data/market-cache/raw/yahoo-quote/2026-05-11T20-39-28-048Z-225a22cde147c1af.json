@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-05-11T20-39-28-048Z-225a22cde147c1af",
+  "storedAt": "2026-05-11T20:39:28.048Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=AMZN",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-11T20:39:28.048Z",
+    "data": null,
+    "error": null
+  }
+}

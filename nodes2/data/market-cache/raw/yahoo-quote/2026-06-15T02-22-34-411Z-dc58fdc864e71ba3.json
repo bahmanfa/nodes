@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-06-15T02-22-34-411Z-dc58fdc864e71ba3",
+  "storedAt": "2026-06-15T02:22:34.412Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=SNDK",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-06-15T02:22:34.411Z",
+    "data": null,
+    "error": null
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-30-00-480Z-831b092a6403b4b8",
+  "storedAt": "2026-05-11T15:30:00.480Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=UNH&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:30:00.480Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "efb885fb-075e-3abc-82da-c59cf07a3891",
+          "title": "Nvidia Tops Buy Point. 5 Dow Stocks Near Entries Share This Flaw",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/efb885fb-075e-3abc-82da-c59cf07a3891/nvidia-tops-buy-point.-5-dow.html",
+          "providerPublishTime": 1778510946,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Oz0SfNHWOcPY349ptkxsrg--~B/aD01MTE7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/d21071775ea8dc4698fec09e59424952",
+                "width": 1000,
+                "height": 511,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/bMbrNMfaY4X2_C3v8DGWMw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/d21071775ea8dc4698fec09e59424952",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "GS",
+            "WMT",
+            "^GSPC",
+            "BA",
+            "UNH"
+          ]
+        },
+        {
+          "uuid": "648c7d37-e803-3394-8441-38de97baf7a3",
+          "title": "UnitedHealth Group (UNH) Valuation Check After Earnings Beat Guidance Lift And Prior Authorization Cuts",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/unitedhealth-group-unh-valuation-check-051837896.html",
+          "providerPublishTime": 1778303917,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fX9gw.aXpZpsQHTfuEf0dA--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/4d58843d812aaad1f116a601fa4b94ab",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0u8I79PuSyc7d8N5akXybA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/4d58843d812aaad1f116a601fa4b94ab",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "UNH"
+          ]
+        },
+        {
+          "uuid": "9d8224e8-2e6d-3518-a506-30f4f6779a49",
+          "title": "UnitedHealth to Eliminate Prior Authorization for 30% of Healthcare Services",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/unitedhealth-eliminate-prior-authorization-30-234156634.html",
+          "providerPublishTime": 1778197316,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1bfBDItN9gRB3yoZ6996Zg--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/c34a56642082d17e3fa7c8675c6742b3",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Q7WanwVZkdzcXt661XDi4g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/c34a56642082d17e3fa7c8675c6742b3",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "UNH"
+          ]
+        },
+        {
+          "uuid": "ca505576-e443-3f74-a451-6fd105344a47",
+          "title": "Bullish Quarterly Results: 3 Companies Raising Guidance",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bullish-quarterly-results-3-companies-224100713.html",
+          "providerPublishTime": 1778193660,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/gZjRnl9Pb7eWScwDdIeCSA--~B/aD0zMjk7dz00ODU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/15bad1041eef92bc348e5f0ff4d7f36f",
+                "width": 485,
+                "height": 329,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0iZO5gmtMPbOj.qsqWIHXA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/15bad1041eef92bc348e5f0ff4d7f36f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "UNH",
+            "PWR",
+            "DGX"
+          ]
+        },
+        {
+          "uuid": "01ddf2f1-d464-318e-a028-fcc08328ed91",
+          "title": "How CVS Health's Transformation Is Facing A Hard Valuation Floor",
+          "publisher": "Trefis",
+          "link": "https://finance.yahoo.com/m/01ddf2f1-d464-318e-a028-fcc08328ed91/how-cvs-health%27s.html",
+          "providerPublishTime": 1778163545,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/CgXSgwnZuJ4528hp1dzCHg--~B/aD02ODM7dz0xMDI0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/trefis_142/df994c03c40386483414248362268fe6",
+                "width": 1024,
+                "height": 683,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RAAa.HfyxD3zkcg8yZ4JJg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/trefis_142/df994c03c40386483414248362268fe6",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CVS",
+            "UNH",
+            "CI"
+          ]
+        },
+        {
+          "uuid": "fba2441e-5905-3002-bbfa-4332f0c0d01f",
+          "title": "THC Beats Q1 Earnings Estimates on Strong Ambulatory Growth, Ups '26 EPS View",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/thc-beats-q1-earnings-estimates-154600836.html",
+          "providerPublishTime": 1778082360,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/GmVc8.ZtfGjPFG_U83F8fA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/e34d884fa2c79bf8b02903b1effd4c0b",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/H7LTwaRmshxenlNcNQKw1w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/e34d884fa2c79bf8b02903b1effd4c0b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "THC",
+            "HCA",
+            "UNH"
+          ]
+        },
+        {
+          "uuid": "eb38fb2f-f466-3ca9-a2ba-9a2512c291d7",
+          "title": "CVS Stock Breaks Out On Earnings Due To ACA Exit, Premium Hikes",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/eb38fb2f-f466-3ca9-a2ba-9a2512c291d7/cvs-stock-breaks-out-on.html",
+          "providerPublishTime": 1778076540,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/oWD7OyuDtP85ow2gNzTAdQ--~B/aD02Njc7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/4601d54c2f4eb5abc15094b4765d33c1",
+                "width": 1000,
+                "height": 667,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/sTfqRQM1oTA95CisXjluug--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/4601d54c2f4eb5abc15094b4765d33c1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CVS",
+            "UNH"
+          ]
+        },
+        {
+          "uuid": "92b5323d-389d-32f7-9fee-6da0a8957cde",
+          "title": "5 Goldman Sachs Top Picks for May Are Safe, Pay Dividends With Double-Digit Upside",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/92b5323d-389d-32f7-9fee-6da0a8957cde/5-goldman-sachs-top-picks-for.html",
+          "providerPublishTime": 1778068082,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/nsVBR5zpcM8RWRSSZZobvw--~B/aD0xMTI1O3c9MTUwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/24_7_wall_st__718/8239aecabfe6736ae08c5240d95b924c",
+                "width": 1500,
+                "height": 1125,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/dGVpTFEqCu7u9MoDBguHvg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/8239aecabfe6736ae08c5240d95b924c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GS",
+            "BRX",
+            "MCD",
+            "DUK",
+            "DUK-PA",
+            "COP",
+            "UNH"
+          ]
+        },
+        {
+          "uuid": "27c2a4ed-9a44-35a7-90c1-1c7a42dac8e6",
+          "title": "CVS Health Stock Jumps After Earnings. What’s Encouraging Wall Street.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/27c2a4ed-9a44-35a7-90c1-1c7a42dac8e6/cvs-health-stock-jumps-after.html",
+          "providerPublishTime": 1778065320,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1FdTm9eMnOL3QE194CjnFw--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/f185d0e36642a62d16cf66325640de28",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/aE7g6BHTh0s1Gtarm4MC8g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/f185d0e36642a62d16cf66325640de28",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CVS",
+            "UNH",
+            "^GSPC",
+            "CI",
+            "HUM"
+          ]
+        },
+        {
+          "uuid": "706d1b3b-0cf3-3f62-88db-80274c42dfe2",
+          "title": "UnitedHealth Prior Authorization Shift And What It Could Mean For UNH Stock",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/unitedhealth-prior-authorization-shift-could-010815262.html",
+          "providerPublishTime": 1778029695,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fX9gw.aXpZpsQHTfuEf0dA--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/4d58843d812aaad1f116a601fa4b94ab",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0u8I79PuSyc7d8N5akXybA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/4d58843d812aaad1f116a601fa4b94ab",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "UNH"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 156,
+      "timeTakenForQuotes": 506,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

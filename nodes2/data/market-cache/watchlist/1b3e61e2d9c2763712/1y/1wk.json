@@ -1,0 +1,123 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "watchlist",
+  "key": "1b3e61e2d9c2763712/1y/1wk",
+  "storedAt": "2026-05-11T21:36:17.057Z",
+  "meta": {
+    "symbols": [
+      "USO",
+      "DBC",
+      "XLK"
+    ],
+    "window": "1y",
+    "interval": "1wk",
+    "sourceInterval": "1d",
+    "baseRange": "10y"
+  },
+  "data": {
+    "range": "1y",
+    "window": "1y",
+    "windowLabel": "1Y",
+    "interval": "1wk",
+    "intervalLabel": "1 Week",
+    "updatedAt": "2026-05-11T21:36:17.057Z",
+    "rows": [
+      {
+        "symbol": "USO",
+        "name": "USO",
+        "price": 138.66000366210938,
+        "marketCap": null,
+        "pe": null,
+        "sector": null,
+        "industry": null,
+        "technicals": {
+          "close": 138.66000366210938,
+          "interval": "1wk",
+          "return1m": 19.493280393067668,
+          "return3m": 81.92075759826423,
+          "return6m": 94.25610674910718,
+          "return1y": 103.61234474153773,
+          "ytdReturn": 101.07309382683951,
+          "volatility63d": 76.05673997570075,
+          "volatility252d": 48.630455131158534,
+          "beta": null,
+          "atr14": 17.040001460484095,
+          "atrPercent": 12.28905308700817,
+          "maxDrawdown": -18.214628115217437,
+          "rsi14": 74.59127615686872,
+          "sma20Spread": 33.23788932161391,
+          "sma50Spread": 62.090512480809934,
+          "sma200Spread": null,
+          "averageVolume20d": 118374077.5
+        },
+        "source": "Yahoo",
+        "interval": "1wk",
+        "window": "1y"
+      },
+      {
+        "symbol": "DBC",
+        "name": "DBC",
+        "price": 31.059999465942383,
+        "marketCap": null,
+        "pe": null,
+        "sector": null,
+        "industry": null,
+        "technicals": {
+          "close": 31.059999465942383,
+          "interval": "1wk",
+          "return1m": 9.791440299652617,
+          "return3m": 30.0670040096655,
+          "return6m": 35.2198536979688,
+          "return1y": 46.57856858484366,
+          "ytdReturn": 38.72264543384644,
+          "volatility63d": 22.60241927321584,
+          "volatility252d": 18.073057994852842,
+          "beta": null,
+          "atr14": 1.442856924874442,
+          "atrPercent": 4.6453861870041235,
+          "maxDrawdown": -6.4058459005002,
+          "rsi14": 83.86166830162419,
+          "sma20Spread": 15.666776512228592,
+          "sma50Spread": 28.24747490480153,
+          "sma200Spread": null,
+          "averageVolume20d": 6412445.7
+        },
+        "source": "Yahoo",
+        "interval": "1wk",
+        "window": "1y"
+      },
+      {
+        "symbol": "XLK",
+        "name": "XLK",
+        "price": 177.8800048828125,
+        "marketCap": null,
+        "pe": null,
+        "sector": null,
+        "industry": null,
+        "technicals": {
+          "close": 177.8800048828125,
+          "interval": "1wk",
+          "return1m": 15.244572626395856,
+          "return3m": 27.45773000471015,
+          "return6m": 23.463479889376295,
+          "return1y": 51.45813388822516,
+          "ytdReturn": 23.270964047734736,
+          "volatility63d": 26.358829170114518,
+          "volatility252d": 19.86667961312095,
+          "beta": null,
+          "atr14": 7.702853066580636,
+          "atrPercent": 4.330364771271107,
+          "maxDrawdown": -13.58254534146134,
+          "rsi14": 79.72818581696077,
+          "sma20Spread": 21.290642850570205,
+          "sma50Spread": 26.905040770029558,
+          "sma200Spread": null,
+          "averageVolume20d": 76979911.5
+        },
+        "source": "Yahoo",
+        "interval": "1wk",
+        "window": "1y"
+      }
+    ]
+  }
+}

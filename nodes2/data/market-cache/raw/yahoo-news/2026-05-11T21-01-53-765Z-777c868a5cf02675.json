@@ -1,0 +1,339 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-01-53-765Z-777c868a5cf02675",
+  "storedAt": "2026-05-11T21:01:53.765Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=CAT&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:01:53.765Z",
+    "data": {
+      "explains": [],
+      "count": 11,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "ae7a884c-1162-3cc1-b59b-421b85c84c26",
+          "title": "Stock Market Today: Dow Up As Trump Gives Iran Warning; Michael Burry Says This As Micron Soars (Live Coverage)",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/ae7a884c-1162-3cc1-b59b-421b85c84c26/stock-market-today%3A-dow-up-as.html",
+          "providerPublishTime": 1778531655,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/mBbf_WiUXmFMmZxjwjCKrg--~B/aD01MTE7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/fb129800d73e93f371657cca70c8de7f",
+                "width": 1000,
+                "height": 511,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ffHYnQy_Gq4G8_8y0N7Dsw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/fb129800d73e93f371657cca70c8de7f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "MRNA",
+            "MU",
+            "AMD",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "be7c7b90-260d-31c3-9be8-cb807a9d8b43",
+          "title": "Ford Goes Full Tesla—Again",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/be7c7b90-260d-31c3-9be8-cb807a9d8b43/ford-goes-full-tesla%E2%80%94again.html",
+          "providerPublishTime": 1778530020,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Vcqiz8_aSlO_qxEIltUARA--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/2818b916dc3be47268ecd962ab2ad072",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/B9cN.RtyjE2gNMQuVyZLXw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/2818b916dc3be47268ecd962ab2ad072",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "F",
+            "TSLA",
+            "GM",
+            "GEV",
+            "CAT"
+          ]
+        },
+        {
+          "uuid": "5a19382e-3e3b-30d5-a82d-4bfd004b037f",
+          "title": "Meet the Old Economy Industrial Companies That Now Are AI Plays",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/5a19382e-3e3b-30d5-a82d-4bfd004b037f/meet-the-old-economy.html",
+          "providerPublishTime": 1778519940,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EEtJsOSOKwq9wG2XfEh5IQ--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/302f07c925382981ce7e81cceb39cc02",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/6bcAoosrWlgU7_pPaLE8RQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/302f07c925382981ce7e81cceb39cc02",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AESI",
+            "CAT"
+          ]
+        },
+        {
+          "uuid": "5ea4b4a8-702d-3160-829d-fbcd055b5661",
+          "title": "Weekly Stock List",
+          "publisher": "Argus Research",
+          "link": "https://finance.yahoo.com/m/5ea4b4a8-702d-3160-829d-fbcd055b5661/weekly-stock-list.html",
+          "providerPublishTime": 1778499423,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SVKRhvYIgdoUv2HlogaP.A--~B/aD0wO3c9MDthcHBpZD15dGFjaHlvbg--/https://s.yimg.com/uc/fin/img/non-sub-report-thumb.png",
+                "width": 0,
+                "height": 0,
+                "tag": "original"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DE",
+            "JBHT",
+            "PWR",
+            "ETN",
+            "RTX",
+            "STRL",
+            "HON",
+            "GE",
+            "PH",
+            "HWM",
+            "CAT",
+            "GEV",
+            "ALB",
+            "ALB-PA",
+            "CSX",
+            "TT",
+            "LHX"
+          ]
+        },
+        {
+          "uuid": "29c6d2f1-a4cb-34e9-8e86-a7d8c7b2b2e2",
+          "title": "Evercore ISI Adjusts Price Target on Caterpillar to $1,103 From $878",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-price-target-112426498.html",
+          "providerPublishTime": 1778498666,
+          "type": "STORY",
+          "relatedTickers": [
+            "CAT"
+          ]
+        },
+        {
+          "uuid": "234800d0-6448-39a9-b330-50e8619bc5a9",
+          "title": "Diesel Generator Market Industry Report 2026: Market Forecast to Surpass $25 Billion by 2031 with Caterpillar, Cummins, Generac Power Systems, Rolls-Royce plc, and Mitsubishi Dominating",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/diesel-generator-market-industry-report-081300686.html",
+          "providerPublishTime": 1778487180,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/bp0sIojFi2e1J1FWpy6_qA--~B/aD00MDA7dz02MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/globenewswire.com/bafc2ad32cb137f7f8c6b5ff09947c79",
+                "width": 600,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w6oDfYy6bR1kbGPNNO7w9Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/bafc2ad32cb137f7f8c6b5ff09947c79",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CAT",
+            "CMI"
+          ]
+        },
+        {
+          "uuid": "3e026f0b-b206-3926-ac24-98243db5831e",
+          "title": "Why Caterpillar Could Be the AI Stock of the Year",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/3e026f0b-b206-3926-ac24-98243db5831e/why-caterpillar-could-be-the.html",
+          "providerPublishTime": 1778377860,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KIB5pymZkEyIilN717ZFwA--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/cfef548b91cd317b82db7982f67bd449",
+                "width": 1400,
+                "height": 933,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/lU9Rr5UtO8FBj7s4f_mBnQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/cfef548b91cd317b82db7982f67bd449",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CAT",
+            "NVDA",
+            "AMZN",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "1798c37e-baea-3835-b9fa-a1a3c9d75968",
+          "title": "Caterpillar (CAT) Valuation Check As AI Data Center Power Contracts Follow Strong First Quarter Results",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-valuation-check-ai-051833752.html",
+          "providerPublishTime": 1778303913,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/boNfI3Jvc5a24_EtsUDiwg--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/380cee108664e03df52933d767981db0",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5oMVbD.TsgibqtAqv8unDQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/380cee108664e03df52933d767981db0",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CAT"
+          ]
+        },
+        {
+          "uuid": "8decd216-52c1-33ca-b209-a9330b7cbff1",
+          "title": "Google, Broadcom Drive Delirious Demand. So Do 16 More Stocks.",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/8decd216-52c1-33ca-b209-a9330b7cbff1/google%2C-broadcom-drive.html",
+          "providerPublishTime": 1778256964,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EBfh0dJPPGkzgALa0NSjpw--~B/aD01NjM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/cf732e8724102ad38365809bab92411e",
+                "width": 1000,
+                "height": 563,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EecdA5Hy5o..dZSKDXT0OQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/cf732e8724102ad38365809bab92411e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO",
+            "GOOG",
+            "ASML",
+            "CAT",
+            "NVDA",
+            "MU",
+            "ADI",
+            "ANET",
+            "TSM"
+          ]
+        },
+        {
+          "uuid": "ff145fb3-5df4-3ad1-abe7-a4bf748b35cd",
+          "title": "Jim Cramer Highlights Caterpillar As One of the Backup Power Plays",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-highlights-caterpillar-one-150710686.html",
+          "providerPublishTime": 1778252830,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0.Ta_hTOT8b.voq4pArSjQ--~B/aD04NTY7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/ba2a6f7e107d4ed8376bd0de7f9faa45",
+                "width": 1280,
+                "height": 856,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/QwoKZPj9CMAQPkm4vAajbA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/ba2a6f7e107d4ed8376bd0de7f9faa45",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CAT",
+            "CMI",
+            "CRWV",
+            "ORCL",
+            "BAM"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [
+        {
+          "index": "d70e5ae4-8714-4570-bfb5-2fe3915a51dc",
+          "id": "d70e5ae4-8714-4570-bfb5-2fe3915a51dc",
+          "title": "Top Stocks owned by Cathie Wood",
+          "canonicalName": "TOP_STOCKS_OWNED_BY_CATHIE_WOOD",
+          "score": 1,
+          "type": "PREDEFINED_SCREENER",
+          "total": 549,
+          "isPremium": true,
+          "iconUrl": "https://edgecast-img.yahoo.net/mysterio/api/319326188ab631f219d2c8249304fa9f506bbeaadef6c6d388164ead6b95fcaf/finance/resizefill_w96_h96/https://s.yimg.com/cv/apiv2/fin/img/assets/predefined_screeners/arrowUp.png"
+        }
+      ],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 105,
+      "timeTakenForQuotes": 451,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

@@ -1,0 +1,309 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-17-04-944Z-74f5d23c210c35fa",
+  "storedAt": "2026-05-11T21:17:04.944Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=VLO&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:17:04.944Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "17ac7021-a38f-361b-8c02-8e3ab93515ad",
+          "title": "Is It Too Late To Consider Valero Energy (VLO) After A 100% One Year Rally?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/too-consider-valero-energy-vlo-131728471.html",
+          "providerPublishTime": 1778332648,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/wVBvlHQvGs8ZUjpINOIDcw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/d3a411057b98955e763856eb6a647e44",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.yUq1wW.04mJG39E2pln6A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/d3a411057b98955e763856eb6a647e44",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VLO"
+          ]
+        },
+        {
+          "uuid": "9eba225e-3b4c-3673-bc21-4c6d9ecacc6d",
+          "title": "Best Low-Beta Stocks to Own Right Away: LQDA, CBOE, VLO & FANG",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/best-low-beta-stocks-own-150600179.html",
+          "providerPublishTime": 1778252760,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ZsRLKmWzd9YpiHaSqhwnOQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/7be9d67b93b627c1b9eb8fbeee74af1b",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cKOz9LERB9tHisnhdwJ79Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/7be9d67b93b627c1b9eb8fbeee74af1b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CBOE",
+            "LQDA",
+            "VLO",
+            "FANG",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "d989594f-f762-38c1-94c6-bb88fbe8c3f9",
+          "title": "Zacks.com featured highlights include Dow, Valero Energy, Ultrapar Participacoes and Nexa Resources",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-dow-073900456.html",
+          "providerPublishTime": 1778225940,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/6iD5E1j49yhM4DW3STpL8A--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/a162db310eadf3a53e7c1325236322af",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/z.DcA7cDgEVJWF03kbXrGQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/a162db310eadf3a53e7c1325236322af",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VLO",
+            "UGP",
+            "DOW",
+            "NEXA"
+          ]
+        },
+        {
+          "uuid": "9d49a8b2-ad31-3bd6-a885-879cfc62c9fd",
+          "title": "Valero Energy Corporation Declares Regular Cash Dividend on Common Stock",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/valero-energy-corporation-declares-regular-202100542.html",
+          "providerPublishTime": 1778185260,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/TDebSzReCGS50dAqfvqwzw--~B/aD0zNDA7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/e651ac9a0a6bada6f22c3e0523ce4f21",
+                "width": 480,
+                "height": 340,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/hKteQ67RhwqcbkjGzRLGrg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/e651ac9a0a6bada6f22c3e0523ce4f21",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VLO"
+          ]
+        },
+        {
+          "uuid": "8803929b-5753-3c3a-bb92-80f58e69b907",
+          "title": "4 PEG-Driven GARP Stocks Offering High Growth Potential for 2026",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/4-peg-driven-garp-stocks-190000713.html",
+          "providerPublishTime": 1778180400,
+          "type": "STORY",
+          "relatedTickers": [
+            "NEXA",
+            "VLO",
+            "DOW",
+            "UGP"
+          ]
+        },
+        {
+          "uuid": "bb147254-16d5-367c-bb69-15f2c9ad1b16",
+          "title": "Morgan Stanley Raises its Price Target on Valero Energy (VLO) to $232",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/morgan-stanley-raises-price-target-135931712.html",
+          "providerPublishTime": 1778162371,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/VkBnf7iFif2S98HYu8U6BQ--~B/aD01NjU7dz04NDg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/739a48aadfc0a1e30c6eafb3a70347cc",
+                "width": 848,
+                "height": 565,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/n1uwAo14EpuiF.hElMQanA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/739a48aadfc0a1e30c6eafb3a70347cc",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VLO"
+          ]
+        },
+        {
+          "uuid": "cd378aaa-db68-32df-ada6-02fc64fdd9e3",
+          "title": "Best Growth Stocks to Buy for May 7th",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/best-growth-stocks-buy-may-095400013.html",
+          "providerPublishTime": 1778147640,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1IxsmZ1E.c6MquAzSOjXZw--~B/aD00MTQ7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/34a5f2c69a545b7c24e90ff09fcdc54f",
+                "width": 620,
+                "height": 414,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/2W1SHFnrnUwK.b7ZTGMK_g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/34a5f2c69a545b7c24e90ff09fcdc54f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CNC",
+            "WOOF",
+            "VLO"
+          ]
+        },
+        {
+          "uuid": "18c789ab-0dcc-3eec-821c-bfaec8b41855",
+          "title": "Zacks Industry Outlook Highlights Valero Energy, Phillips 66 and HF Sinclair",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/zacks-industry-outlook-highlights-valero-091700688.html",
+          "providerPublishTime": 1778145420,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/URo4y7qb2pQm0hRaH0.ekw--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/297e46fdf3a8eb158eacb7ef05b47a98",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4BcO67AFiTEa0VuqkxL_tA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/297e46fdf3a8eb158eacb7ef05b47a98",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VLO",
+            "DINO",
+            "CL=F",
+            "^GSPC",
+            "PSX"
+          ]
+        },
+        {
+          "uuid": "cad24c17-ec99-3deb-b765-4c0013e87fce",
+          "title": "Why Valero Energy (VLO) is a Top Momentum Stock for the Long-Term",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/why-valero-energy-vlo-top-135006793.html",
+          "providerPublishTime": 1778075406,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/hYDVEF34jJNULlluFRTwjg--~B/aD05MDA7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4",
+                "width": 900,
+                "height": 900,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/SurBRNrCPD6U_NI2v5UP3A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/39dfb058875b6e691de9136bc97a47b4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VLO"
+          ]
+        },
+        {
+          "uuid": "06191904-a0b8-305a-9460-c4635af19118",
+          "title": "Valero Energy Corporation (VLO) is Attracting Investor Attention: Here is What You Should Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/valero-energy-corporation-vlo-attracting-130004585.html",
+          "providerPublishTime": 1778072404,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eeFsK50..hTdRBoBNDEyoA--~B/aD03MTE7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d2f7ed3d1940141716bfd200f5c94c6b",
+                "width": 900,
+                "height": 711,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/U.GeD2pq81ETtKFpwtAvMA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d2f7ed3d1940141716bfd200f5c94c6b",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VLO",
+            "^GSPC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 107,
+      "timeTakenForQuotes": 458,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

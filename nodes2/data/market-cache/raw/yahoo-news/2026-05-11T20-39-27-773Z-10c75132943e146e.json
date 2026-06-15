@@ -1,0 +1,379 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T20-39-27-773Z-10c75132943e146e",
+  "storedAt": "2026-05-11T20:39:27.773Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=ADI&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T20:39:27.773Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "903aa84a-e9ae-3f06-a60e-9e7ca1ae4fd0",
+          "title": "Analog Devices Insiders Sold US$16m Of Shares Suggesting Hesitancy",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/analog-devices-insiders-sold-us-110009308.html",
+          "providerPublishTime": 1778410809,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cPker4b4CiFEGM31lVVD8g--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/d746df58f78ffd38b9fd76ce39d96d46",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/trachW81CZ4MguBV3X6Xow--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/d746df58f78ffd38b9fd76ce39d96d46",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ADI"
+          ]
+        },
+        {
+          "uuid": "7229a083-2391-4049-a9a1-ff24b8786f38",
+          "title": "The Nasdaq's top winners are now running hotter than in 2000: Chart of the Day",
+          "publisher": "Yahoo Finance",
+          "link": "https://finance.yahoo.com/markets/article/the-nasdaqs-top-winners-are-now-running-hotter-than-in-2000-chart-of-the-day-122715863.html",
+          "providerPublishTime": 1778329635,
+          "type": "STORY",
+          "relatedTickers": [
+            "^NDX",
+            "SNDK",
+            "^IXIC",
+            "MSTR",
+            "QCOM",
+            "AAPL",
+            "ADBE",
+            "ADI",
+            "LRCX",
+            "REGN",
+            "NVDA",
+            "CTSH"
+          ]
+        },
+        {
+          "uuid": "d3940de9-25f8-30d7-bcf8-ae850e50800f",
+          "title": "Airbnb Q1 Earnings Miss Estimates, Revenues Rise Y/Y, Shares Up",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/airbnb-q1-earnings-miss-estimates-180400258.html",
+          "providerPublishTime": 1778263440,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/R9tNvpZhIbKJy6fuy3PU1w--~B/aD0yNjQ7dz01NzM7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/fca1d902d6df3a62a4ab625335ff7b02",
+                "width": 573,
+                "height": 264,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w2A9UmcEi5xGkCDXII6kNg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/fca1d902d6df3a62a4ab625335ff7b02",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ABNB",
+            "AMAT",
+            "ADI",
+            "AEYE"
+          ]
+        },
+        {
+          "uuid": "8decd216-52c1-33ca-b209-a9330b7cbff1",
+          "title": "Google, Broadcom Drive Delirious Demand. So Do 16 More Stocks.",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/8decd216-52c1-33ca-b209-a9330b7cbff1/google%2C-broadcom-drive.html",
+          "providerPublishTime": 1778256964,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EBfh0dJPPGkzgALa0NSjpw--~B/aD01NjM7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/cf732e8724102ad38365809bab92411e",
+                "width": 1000,
+                "height": 563,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EecdA5Hy5o..dZSKDXT0OQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/cf732e8724102ad38365809bab92411e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AVGO",
+            "GOOG",
+            "ASML",
+            "CAT",
+            "NVDA",
+            "MU",
+            "ADI",
+            "ANET",
+            "TSM"
+          ]
+        },
+        {
+          "uuid": "855f6578-a83f-3960-b0c8-aae5b0d7a548",
+          "title": "Earnings Strength Lifts S&P 500 and Nasdaq 100 to Record Highs",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/855f6578-a83f-3960-b0c8-aae5b0d7a548/earnings-strength-lifts-s%26p.html",
+          "providerPublishTime": 1778253632,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/dlj5bxkFgOFYybbDha8zSA--~B/aD0xMDY3O3c9MTYwMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/barchart_com_477/fda4fa13493a27d0c8a4c56df32e0629",
+                "width": 1600,
+                "height": 1067,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/WXecLmO_4Kg7pAEef_AlEA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/fda4fa13493a27d0c8a4c56df32e0629",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "KLAC",
+            "QQQ",
+            "ZN*0",
+            "$IUXX",
+            "FCX",
+            "ADSK",
+            "MTD",
+            "MCHP",
+            "XYZ",
+            "AMAT",
+            "FLNC",
+            "SNDK",
+            "MRVL",
+            "CPAY",
+            "SPY",
+            "WDC",
+            "HL",
+            "MU",
+            "ADI",
+            "CRWV",
+            "$DOWI",
+            "AVGO",
+            "INTC",
+            "TEAM",
+            "$SPX",
+            "TTD",
+            "CDE",
+            "B",
+            "MNST",
+            "AMD",
+            "CRM",
+            "WDAY",
+            "IREN",
+            "MSFT",
+            "EXPE",
+            "NQ*0",
+            "NOW",
+            "INTU",
+            "MELIOVERVIEW",
+            "CL*0",
+            "QCOM",
+            "NEM",
+            "HUBS",
+            "ES*0",
+            "LRCX",
+            "ADBE",
+            "NET",
+            "DIA",
+            "AU",
+            "AKAM",
+            "SCCO",
+            "ASML",
+            "WEN"
+          ]
+        },
+        {
+          "uuid": "c7a08f12-7fcb-3b86-80b7-37104e55f5b4",
+          "title": "Microchip Technology (MCHP) Q4 Earnings and Revenues Surpass Estimates",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/microchip-technology-mchp-q4-earnings-215506879.html",
+          "providerPublishTime": 1778190906,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/t6.OdXEVKQihFo9otNenfg--~B/aD01NjU7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/4f1a8d86cead9f96536efb147945dcc9",
+                "width": 900,
+                "height": 565,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/k5cTNiJKtV5aggvBgwLXAQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/4f1a8d86cead9f96536efb147945dcc9",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MCHP",
+            "ADI"
+          ]
+        },
+        {
+          "uuid": "c3763790-aaa1-3769-8556-fabacf8d571c",
+          "title": "MKSI Q1 Earnings Beat Estimates, Revenue Increase Y/Y, Shares Up",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/mksi-q1-earnings-beat-estimates-181600759.html",
+          "providerPublishTime": 1778177760,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/tX09Xfu4pT5xPK6b_2TQiQ--~B/aD0yNjQ7dz01Nzg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/e5e1cbfa95fe6dbfddbb0c261ac7d2cd",
+                "width": 578,
+                "height": 264,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/JX7mr9_72.PQ5odBM9Pgdg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/e5e1cbfa95fe6dbfddbb0c261ac7d2cd",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MKSI",
+            "AMAT",
+            "AEYE",
+            "ADI"
+          ]
+        },
+        {
+          "uuid": "8937239f-0105-3c36-8dc4-1f6919830e6d",
+          "title": "NICE Q1 Earnings Beat Estimates on Strong Cloud Revenues, Shares Up",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nice-q1-earnings-beat-estimates-181100352.html",
+          "providerPublishTime": 1778177460,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/2h2TXmjQM4kLUqt6A_33dg--~B/aD0yNTQ7dz01Mjc7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/b0e93accf85bad9e8ef3cfdd6e023a7e",
+                "width": 527,
+                "height": 254,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/2llzIMOj_z.ku4TqoYE2hA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/b0e93accf85bad9e8ef3cfdd6e023a7e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NICE",
+            "AMAT",
+            "AEYE",
+            "ADI"
+          ]
+        },
+        {
+          "uuid": "816841cf-e3cf-3d01-9bbb-0c1b3c323340",
+          "title": "DoorDash Q1 Earnings Top Estimates, Revenues Increase Y/Y, Shares Up",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/doordash-q1-earnings-top-estimates-180900576.html",
+          "providerPublishTime": 1778177340,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/opMMXnwjJZ1a9WoOVsXgBw--~B/aD00MTM7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/7e319d31961b4f6216a7a669f1f56c99",
+                "width": 620,
+                "height": 413,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YQZHHrvGvpO2CO8iL98G6w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/7e319d31961b4f6216a7a669f1f56c99",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DASH",
+            "ADI",
+            "AEYE",
+            "AMAT"
+          ]
+        },
+        {
+          "uuid": "89ca7a61-7384-3860-8219-396a3b42bd81",
+          "title": "Monolithic Stock Rises 158.2% in the Past Year: How to Play the Stock",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/monolithic-stock-rises-158-2-164200760.html",
+          "providerPublishTime": 1778172120,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/yq04QnX6H3bPSGZ9wbT0Ig--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/f3466aebbef6850826a46314bf4b3ccf",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/wfmenj4qMdHHfgLYBhExIg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/f3466aebbef6850826a46314bf4b3ccf",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MPWR",
+            "MCHP",
+            "ADI",
+            "^GSPC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 80,
+      "timeTakenForQuotes": 456,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

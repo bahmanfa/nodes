@@ -1,0 +1,312 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-00-47-335Z-9072ea43a1f6631d",
+  "storedAt": "2026-05-11T15:00:47.336Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=AMZN&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:00:47.336Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "ecb8a1d4-5cba-3cb5-8e43-683e28de5bda",
+          "title": "Amazon's AI Chip Backlog Stands at a Massive $225 Billion. That's Great News for This Semiconductor Stock That Has Doubled in 2026",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/ecb8a1d4-5cba-3cb5-8e43-683e28de5bda/amazon%27s-ai-chip-backlog.html",
+          "providerPublishTime": 1778510580,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/pjeg0.WktoJh_.L4nPBhQg--~B/aD05MzM7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/48da92c85900afb9e308070e145b9cd1",
+                "width": 1400,
+                "height": 933,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/e2gVMnj0GCuD8xnXBWuRew--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/48da92c85900afb9e308070e145b9cd1",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMZN",
+            "NVDA"
+          ]
+        },
+        {
+          "uuid": "fe79a608-20dd-3391-862c-86518818efb1",
+          "title": "Amazon Prepares to Sell First Swiss Franc Bond in AI Push",
+          "publisher": "Bloomberg",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-prepares-issue-first-swiss-090439437.html",
+          "providerPublishTime": 1778509061,
+          "type": "STORY",
+          "relatedTickers": [
+            "AMZN",
+            "CHF=X",
+            "GOOG",
+            "DB",
+            "JPM",
+            "META",
+            "MSFT",
+            "BNP.PA"
+          ]
+        },
+        {
+          "uuid": "311caaad-eae8-3b4b-b353-0c3e64c4fb8a",
+          "title": "AI Chipmaker Cerebras Seeks $4.8 Billion in Upsized US IPO",
+          "publisher": "Bloomberg",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-chipmaker-cerebras-seeks-4-134030815.html",
+          "providerPublishTime": 1778506830,
+          "type": "STORY",
+          "relatedTickers": [
+            "PSUS",
+            "MS",
+            "MS-PQ",
+            "BCS",
+            "NVDA",
+            "C",
+            "C-PR",
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "fc3db00a-85a1-3d99-91df-a0a18ad775ef",
+          "title": "AI Wins Have Alphabet Poised to Become World’s Biggest Company",
+          "publisher": "Bloomberg",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-wins-alphabet-poised-become-130007285.html",
+          "providerPublishTime": 1778506563,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/HSmpke29bwXU3glgJCLFsw--~B/aD0xMzkyO3c9MjAxMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/bloomberg_holding_pen_162/c06f30c3635c34b8f7fecaaaaba0af0c",
+                "width": 2010,
+                "height": 1392,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/2Sqj1q2KOoNLtj_dRRcwYA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/bloomberg_holding_pen_162/c06f30c3635c34b8f7fecaaaaba0af0c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AAPL",
+            "NVDA",
+            "GOOG",
+            "MSFT",
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "6ebfd4f1-ed5c-3f31-ad9c-667f57cd1db1",
+          "title": "Alphabet Could Pass Nvidia As World’s Most Valuable Company",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/6ebfd4f1-ed5c-3f31-ad9c-667f57cd1db1/alphabet-could-pass-nvidia-as.html",
+          "providerPublishTime": 1778506404,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w6RyXOKwTTXYUBzyQx2Tgw--~B/aD03Njg7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/5dc416cc067073fdf8e3b19ec896c1bb",
+                "width": 1366,
+                "height": 768,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/f2q2M0F4L1_XZrgrWgpBiQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/5dc416cc067073fdf8e3b19ec896c1bb",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "GOOG",
+            "MSFT",
+            "META",
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "b2765358-625c-3e6f-b869-7a3c37a9e424",
+          "title": "Apple Stock: Alpha Engine Or Portfolio Diversifier?",
+          "publisher": "Trefis",
+          "link": "https://finance.yahoo.com/m/b2765358-625c-3e6f-b869-7a3c37a9e424/apple-stock%3A-alpha-engine-or.html",
+          "providerPublishTime": 1778505452,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/aeMuMejHcbKpyu2uKutEqQ--~B/aD04NTM7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/trefis_142/e76e791c1b6cea7424945e38299e2f7d",
+                "width": 1280,
+                "height": 853,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/LdINvgfyRQCEbDxDjMj.fA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/trefis_142/e76e791c1b6cea7424945e38299e2f7d",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AAPL",
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "65cff291-3c8e-3e01-aaf6-4fa63b34a7c0",
+          "title": "Cerebras To Raise IPO Price Amid Strong Demand",
+          "publisher": "CryptoProwl",
+          "link": "https://finance.yahoo.com/m/65cff291-3c8e-3e01-aaf6-4fa63b34a7c0/cerebras-to-raise-ipo-price.html",
+          "providerPublishTime": 1778503740,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/hxJX0QZ9Bdl04mIczRQeZw--~B/aD02MDA7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/cryptoprowl_304/3d48ed2fb88bcb183b5845f3c3ce6176",
+                "width": 1000,
+                "height": 600,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/PGCiZOAlpSPOaDV5LIzxNw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/cryptoprowl_304/3d48ed2fb88bcb183b5845f3c3ce6176",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CESY.PVT",
+            "NDAQ",
+            "NVDA",
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "a71dfe69-2607-3705-bcc9-58f81d117d7c",
+          "title": "Amazon's,Cisco,  Applied Materials and  Mosaic are part of Zacks Earnings Preview",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazons-cisco-applied-materials-mosaic-123800083.html",
+          "providerPublishTime": 1778503080,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EW5J2mTHnTyNfdMxx3VZiw--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/77a053cf2d2dc44c2e658d9c7a167193",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eU_RY.q2VctBBQnH.mJCqw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/77a053cf2d2dc44c2e658d9c7a167193",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CSCO",
+            "AMZN",
+            "AMAT",
+            "MOS"
+          ]
+        },
+        {
+          "uuid": "597108f2-b646-3357-9d8f-65055a61a338",
+          "title": "Here's How Much You'd Have If You Invested $1000 in Amazon a Decade Ago",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/heres-much-youd-invested-1000-123002231.html",
+          "providerPublishTime": 1778502602,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XFzKRSTb2_xUaLSOCP9.Bg--~B/aD02MDI7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/a41b81fe729c761f3f94f42ff348f70c",
+                "width": 900,
+                "height": 602,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UF5vS9CCA_LIuCo4lg9rzA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/a41b81fe729c761f3f94f42ff348f70c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "06d6776d-f75c-3608-943d-a1691f726461",
+          "title": "Why These 3 High-Flying Memory & Storage Stocks Will Rise Further",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-3-high-flying-memory-122800946.html",
+          "providerPublishTime": 1778502480,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/as5m4_sYhwbum22y4k2zVQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Z1m74p3x3wT6vxkVuT4qpQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GOOG",
+            "MU",
+            "SNDK",
+            "WDC",
+            "MSFT",
+            "AMZN",
+            "META"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 158,
+      "timeTakenForQuotes": 515,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

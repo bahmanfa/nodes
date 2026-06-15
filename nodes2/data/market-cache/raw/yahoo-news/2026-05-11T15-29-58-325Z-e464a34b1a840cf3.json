@@ -1,0 +1,299 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-29-58-325Z-e464a34b1a840cf3",
+  "storedAt": "2026-05-11T15:29:58.325Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=SNDL&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:29:58.325Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "e17b8edc-2c72-3a14-8144-5b952f763ef0",
+          "title": "Undervalued Small Caps With Insider Buying Opportunities In May 2026",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/undervalued-small-caps-insider-buying-113952820.html",
+          "providerPublishTime": 1778153992,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Ox9tvV8.zS7T2eE7P66USA--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/0879100571fc0755502bcfa39cd0a464",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/s4xGbD9ZErqAJEQ3kwneEw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/0879100571fc0755502bcfa39cd0a464",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "FUNC",
+            "MCB",
+            "PCB",
+            "RBBN",
+            "TGLS",
+            "ADV",
+            "SNDL",
+            "GABC",
+            "BMRC",
+            "NWPP"
+          ]
+        },
+        {
+          "uuid": "0ffb1b08-12a8-37dd-9c8b-e183d2f4fcd6",
+          "title": "Should SNDL Stock Be in Your Portfolio Post Q1 Earnings?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sndl-stock-portfolio-post-q1-123800896.html",
+          "providerPublishTime": 1778071080,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ISyoX00rzBzYuhk715DW7g--~B/aD00MTQ7dz02MjA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/957378b1f1e1d8983ccac64b6f75db06",
+                "width": 620,
+                "height": 414,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/3r2FNJcuzERDpKQXdFycdA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/957378b1f1e1d8983ccac64b6f75db06",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDL",
+            "ACB",
+            "TLRY"
+          ]
+        },
+        {
+          "uuid": "ee4fa261-3b4a-348e-9b3e-52919f3e5115",
+          "title": "Weekly Roundup on the Cannabis Sector & Psychedelic Sector",
+          "publisher": "Market Exclusive",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/weekly-roundup-cannabis-sector-psychedelic-151124959.html",
+          "providerPublishTime": 1777907484,
+          "type": "STORY",
+          "relatedTickers": [
+            "SNDL",
+            "VREO.CN",
+            "HELP",
+            "VREOF",
+            "SILO",
+            "ACB"
+          ]
+        },
+        {
+          "uuid": "7a5416b9-5517-38ad-97e5-8c538789db8e",
+          "title": "SNDL Inc. (SNDL) Reports its First-quarter 2026 Results",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sndl-inc-sndl-reports-first-103629058.html",
+          "providerPublishTime": 1777631789,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/.EykgAWc6rB2z_1YnAUbCA--~B/aD01NjU7dz04NDc7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/eef789a3c7133eed053ee623862746c3",
+                "width": 847,
+                "height": 565,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/h5K108piz51pAQRPae6Nnw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/eef789a3c7133eed053ee623862746c3",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDL"
+          ]
+        },
+        {
+          "uuid": "13a4895e-7b8b-3c0a-a4ba-28fcd240d816",
+          "title": "Forget SNDL: HITI is a Significantly Better Cannabis Stock",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/13a4895e-7b8b-3c0a-a4ba-28fcd240d816/forget-sndl%3A-hiti-is-a.html",
+          "providerPublishTime": 1777550182,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/3A.AtHJegoHCFenbxTFGuw--~B/aD03Njg7dz0xMzc2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/936d4e6d4ff33a8dd2dd747c06e53418",
+                "width": 1376,
+                "height": 768,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Vegr3HuVldPs8cmR9MQZlg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/936d4e6d4ff33a8dd2dd747c06e53418",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDL",
+            "HITI",
+            "NVDA"
+          ]
+        },
+        {
+          "uuid": "0ea44ea1-c20c-306b-a42f-4eca48ff9897",
+          "title": "SNDL Q1 Earnings Call Highlights",
+          "publisher": "MarketBeat",
+          "link": "https://finance.yahoo.com/m/0ea44ea1-c20c-306b-a42f-4eca48ff9897/sndl-q1-earnings-call.html",
+          "providerPublishTime": 1777494628,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/vFP_vY2RlnY4BBPWbV.LIQ--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/bdcdbcc4a18c8f1fb20aa6fa6d68fa6f",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/itIFClHnkOCswLZY4x.img--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/bdcdbcc4a18c8f1fb20aa6fa6d68fa6f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDL"
+          ]
+        },
+        {
+          "uuid": "1c457a3d-a316-381f-8971-2d15cd3312ab",
+          "title": "SNDL Inc. Q1 2026 Earnings Call Summary",
+          "publisher": "Moby",
+          "link": "https://finance.yahoo.com/m/1c457a3d-a316-381f-8971-2d15cd3312ab/sndl-inc.-q1-2026-earnings.html",
+          "providerPublishTime": 1777481203,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/arAaUYPwxZAJMRWsolOeNg--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/e4525494bb979ac8c26994916c507096",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Y.7_MpeBWPPfeAMTGcaFfQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/e4525494bb979ac8c26994916c507096",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDL"
+          ]
+        },
+        {
+          "uuid": "0e6b1194-5e12-32e0-8a06-d40b7d278db6",
+          "title": "SNDL (SNDL) Q1 2026 Earnings Transcript",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/0e6b1194-5e12-32e0-8a06-d40b7d278db6/sndl-%28sndl%29-q1-2026-earnings.html",
+          "providerPublishTime": 1777479968,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AgPxjmk.l0_x4qaFILkqiQ--~B/aD00Mjc7dz00MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/e48e86dda35543079ee2080fd9208b73",
+                "width": 400,
+                "height": 427,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/oVP_Q9NIziRyCtD.nB7xKw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e48e86dda35543079ee2080fd9208b73",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDL"
+          ]
+        },
+        {
+          "uuid": "1d4e8c6e-fa10-33d8-8afa-21e5b0ba5382",
+          "title": "SNDL Reports First Quarter 2026 Financial and Operational Results",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/sndl-reports-first-quarter-2026-105500330.html",
+          "providerPublishTime": 1777460100,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/iKw44PdeQ7tlcD.5JVt_ng--~B/aD0yMDY7dz0zOTc7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/globenewswire.com/8837a0033d90096de38c13b7eafa1e4a",
+                "width": 397,
+                "height": 206,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Y0K1cDdhrllYypHrMAI1Rg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/8837a0033d90096de38c13b7eafa1e4a",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SNDL"
+          ]
+        },
+        {
+          "uuid": "c9ea6f02-fcae-3c66-9128-f26d7d53286b",
+          "title": "Tilray Brands Says Cannabis Rescheduling Furthers Research, Access; Shares Rise Pre-Bell",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/tilray-brands-says-cannabis-rescheduling-133123105.html",
+          "providerPublishTime": 1776951083,
+          "type": "STORY",
+          "relatedTickers": [
+            "TLRY",
+            "CRON",
+            "CGC",
+            "HITI",
+            "SNDL",
+            "ACB"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 207,
+      "timeTakenForQuotes": 496,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

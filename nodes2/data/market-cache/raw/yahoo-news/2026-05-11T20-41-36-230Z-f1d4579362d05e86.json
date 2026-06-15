@@ -1,0 +1,250 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T20-41-36-230Z-f1d4579362d05e86",
+  "storedAt": "2026-05-11T20:41:36.230Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=AFL&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T20:41:36.230Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "d0fa0b4a-d2f1-3379-9841-92f955b811c3",
+          "title": "GL Stock Near 52-Week High: A Signal for Investors to Hold Tight?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/gl-stock-near-52-week-153500101.html",
+          "providerPublishTime": 1778513700,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EEUv5JQFTAI4U5iqIocwgw--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/9d8e6ae4a2f2f78756262fb38b308001",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/A0LeHbKFb4xIApb1PmoyLA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/9d8e6ae4a2f2f78756262fb38b308001",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GL",
+            "AFL",
+            "UNM"
+          ]
+        },
+        {
+          "uuid": "f23ffc3b-5e20-3bf6-8772-6e37cf2d0bae",
+          "title": "How a Breast Cancer Diagnosis Inspired Check for Cancer Champion Adamari López",
+          "publisher": "ACCESS Newswire",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/breast-cancer-diagnosis-inspired-check-133000207.html",
+          "providerPublishTime": 1778506200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/QOGLm_fzl5tneu5tZ26fOQ--~B/aD04NTM7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/accesswire.ca/8c6aeb287cf0f9660219f78e8d42c1cd",
+                "width": 1280,
+                "height": 853,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/EXvbCrULt8jWDbgT17zB4w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/accesswire.ca/8c6aeb287cf0f9660219f78e8d42c1cd",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AFL"
+          ]
+        },
+        {
+          "uuid": "ae54eef6-aeb7-3045-8384-b3935431a801",
+          "title": "Aflac Insider Sold Shares Worth $737,308, According to a Recent SEC Filing",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aflac-insider-sold-shares-worth-203518180.html",
+          "providerPublishTime": 1778186118,
+          "type": "STORY",
+          "relatedTickers": [
+            "AFL"
+          ]
+        },
+        {
+          "uuid": "e44514bc-3f41-3587-b40f-b06b03dcc09f",
+          "title": "Check for Cancer Champion Ernie Johnson Jr.'s Legacy Beyond Survival",
+          "publisher": "ACCESS Newswire",
+          "link": "https://finance.yahoo.com/sectors/healthcare/articles/check-cancer-champion-ernie-johnson-160500304.html",
+          "providerPublishTime": 1778083500,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/iTOen.Av.gPy9Uq3MDaSiQ--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/accesswire.ca/c792c387ceec7653fcfb3ba35a48e122",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/CCIdpPkHREx491EG.A995w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/accesswire.ca/c792c387ceec7653fcfb3ba35a48e122",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AFL"
+          ]
+        },
+        {
+          "uuid": "4a5a35ef-8f7f-3d75-8d4a-af9da23949dc",
+          "title": "Wells Fargo Adjusts Price Target on Aflac to $111 From $116, Maintains Equalweight Rating",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-adjusts-price-target-103308506.html",
+          "providerPublishTime": 1777977188,
+          "type": "STORY",
+          "relatedTickers": [
+            "AFL"
+          ]
+        },
+        {
+          "uuid": "5bd3b884-7fe7-35ce-8174-01d6f95c4a64",
+          "title": "JPMorgan Trims Aflac Price Target to $108 From $109, Maintains Neutral Rating",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-trims-aflac-price-target-144009348.html",
+          "providerPublishTime": 1777905609,
+          "type": "STORY",
+          "relatedTickers": [
+            "AFL"
+          ]
+        },
+        {
+          "uuid": "8926722e-48ae-3762-8a85-2df6c39a4814",
+          "title": "Jefferies Adjusts Price Target on Aflac to $100 From $97, Maintains Hold Rating",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jefferies-adjusts-price-target-aflac-133808702.html",
+          "providerPublishTime": 1777901888,
+          "type": "STORY",
+          "relatedTickers": [
+            "AFL"
+          ]
+        },
+        {
+          "uuid": "06e9addf-753a-3751-9543-88b3457f79e2",
+          "title": "Why Aflac (AFL) Narrative Is Shifting As Analysts Reset Price Targets And Earnings Paths",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/why-aflac-afl-narrative-shifting-021432413.html",
+          "providerPublishTime": 1777774472,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/E1.fsljvw4h3e5COFaMg.w--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/fe062f6d1ff7be447a535297e99f6161",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9Fiugs8rZOEZ2Mvv5ASUWw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/fe062f6d1ff7be447a535297e99f6161",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AFL",
+            "WFC"
+          ]
+        },
+        {
+          "uuid": "6096535b-4870-321c-b508-b6eadf9c2294",
+          "title": "AFL Q1 Deep Dive: Missed Expectations as Japan Sales Offset by Premium Pressure",
+          "publisher": "StockStory",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/afl-q1-deep-dive-missed-043655143.html",
+          "providerPublishTime": 1777696615,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/S9hSxRXd7Gu95s9tDu0Slw--~B/aD03MDA7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/0de4e54be239739bfaa52f338c14dc35",
+                "width": 1400,
+                "height": 700,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/LjbM0Tmtp7_VrwJtbrvmAQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/stockstory_922/0de4e54be239739bfaa52f338c14dc35",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AFL"
+          ]
+        },
+        {
+          "uuid": "9c22ae7e-ed80-31dc-8360-a3831d82fcd7",
+          "title": "Aflac Q1 Earnings Miss Estimates on Lower Investment Income",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/aflac-q1-earnings-miss-estimates-135000613.html",
+          "providerPublishTime": 1777643400,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/VtYTFfWT4YT_UTgBwAREiQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/aac9cf811d947ca04e386fc3eb384f65",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/5ebmNBtJKELqHhj6fT4L1w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/aac9cf811d947ca04e386fc3eb384f65",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AFL",
+            "HIG",
+            "RNR",
+            "RNR-PG"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 171,
+      "timeTakenForQuotes": 441,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

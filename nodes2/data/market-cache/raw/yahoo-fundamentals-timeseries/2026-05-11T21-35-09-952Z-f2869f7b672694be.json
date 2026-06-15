@@ -1,0 +1,33 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-05-11T21-35-09-952Z-f2869f7b672694be",
+  "storedAt": "2026-05-11T21:35:09.952Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/DBC?symbol=DBC&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1778535309",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:35:09.952Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "DBC"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

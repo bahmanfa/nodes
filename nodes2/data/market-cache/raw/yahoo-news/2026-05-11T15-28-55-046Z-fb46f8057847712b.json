@@ -1,0 +1,273 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T15-28-55-046Z-fb46f8057847712b",
+  "storedAt": "2026-05-11T15:28:55.046Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=GOOGL&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T15:28:55.046Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "700643a9-443e-341d-b5c3-800634d550fe",
+          "title": "Airbnb CEO Brian Chesky says AI writes 60% of code",
+          "publisher": "Quartz",
+          "link": "https://finance.yahoo.com/m/700643a9-443e-341d-b5c3-800634d550fe/airbnb-ceo-brian-chesky-says.html",
+          "providerPublishTime": 1778512119,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/x9x7biGV2Z7r53oflkOoiw--~B/aD03MjA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/quartz_855/79eaeed9ef6db45f8742457e9a67e148",
+                "width": 1280,
+                "height": 720,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/wQC6s1gceY5lR15lxaIqRQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/quartz_855/79eaeed9ef6db45f8742457e9a67e148",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ABNB",
+            "GOOG",
+            "MSFT"
+          ]
+        },
+        {
+          "uuid": "1e31db43-5d3a-31fa-9236-b3aab7153ca0",
+          "title": "Google deepens focus on India's AI infrastructure boom",
+          "publisher": "GuruFocus.com",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/google-deepens-focus-indias-ai-144040338.html",
+          "providerPublishTime": 1778510440,
+          "type": "STORY",
+          "relatedTickers": [
+            "GOOG"
+          ]
+        },
+        {
+          "uuid": "fe79a608-20dd-3391-862c-86518818efb1",
+          "title": "Amazon Prepares to Sell First Swiss Franc Bond in AI Push",
+          "publisher": "Bloomberg",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/amazon-prepares-issue-first-swiss-090439437.html",
+          "providerPublishTime": 1778509061,
+          "type": "STORY",
+          "relatedTickers": [
+            "AMZN",
+            "DB",
+            "JPM",
+            "GOOG",
+            "META",
+            "BNP.PA",
+            "MSFT"
+          ]
+        },
+        {
+          "uuid": "37963aad-fe8a-336f-9936-32f5574eb1fe",
+          "title": "Alphabet Taps Yen Bond Market To Support Expanding AI Infrastructure Spending",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-taps-yen-bond-market-141521567.html",
+          "providerPublishTime": 1778508921,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/VTfDtc_pApg1_vVDy_b8eQ--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/1fc7d8c4b041b0aaed5c1d373b17b5b4",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Kv5RbP0mE9EpcenlZ1w2hg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/1fc7d8c4b041b0aaed5c1d373b17b5b4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GOOG",
+            "CAD=X",
+            "JPY=X"
+          ]
+        },
+        {
+          "uuid": "5b30ef63-e258-3df5-be11-743aecf55160",
+          "title": "Was Cathie Wood Right About Alphabet (GOOGL)?",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-alphabet-googl-135438266.html",
+          "providerPublishTime": 1778507678,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/PblMlSwtkhETwCay0St0sg--~B/aD01MDA7dz03NTA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/722fa6e1a067b1274b73f466479e4aad",
+                "width": 750,
+                "height": 500,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/OxfzNY7gD_JV2DSkDNQ0Mw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/722fa6e1a067b1274b73f466479e4aad",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "GOOG"
+          ]
+        },
+        {
+          "uuid": "fc3db00a-85a1-3d99-91df-a0a18ad775ef",
+          "title": "AI Wins Have Alphabet Poised to Become World’s Biggest Company",
+          "publisher": "Bloomberg",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ai-wins-alphabet-poised-become-130007285.html",
+          "providerPublishTime": 1778506563,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/HSmpke29bwXU3glgJCLFsw--~B/aD0xMzkyO3c9MjAxMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/bloomberg_holding_pen_162/c06f30c3635c34b8f7fecaaaaba0af0c",
+                "width": 2010,
+                "height": 1392,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/2Sqj1q2KOoNLtj_dRRcwYA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/bloomberg_holding_pen_162/c06f30c3635c34b8f7fecaaaaba0af0c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AAPL",
+            "NVDA",
+            "GOOG",
+            "MSFT",
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "6ebfd4f1-ed5c-3f31-ad9c-667f57cd1db1",
+          "title": "Alphabet Could Pass Nvidia As World’s Most Valuable Company",
+          "publisher": "24/7 Wall St.",
+          "link": "https://finance.yahoo.com/m/6ebfd4f1-ed5c-3f31-ad9c-667f57cd1db1/alphabet-could-pass-nvidia-as.html",
+          "providerPublishTime": 1778506404,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w6RyXOKwTTXYUBzyQx2Tgw--~B/aD03Njg7dz0xMzY2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/5dc416cc067073fdf8e3b19ec896c1bb",
+                "width": 1366,
+                "height": 768,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/f2q2M0F4L1_XZrgrWgpBiQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/24_7_wall_st__718/5dc416cc067073fdf8e3b19ec896c1bb",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "GOOG",
+            "MSFT",
+            "META",
+            "AMZN"
+          ]
+        },
+        {
+          "uuid": "2f165550-ab78-39dc-a954-d85511271058",
+          "title": "Stock market concentration - a feature, not a bug: McGeever",
+          "publisher": "Reuters",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-concentration-feature-not-130909535.html",
+          "providerPublishTime": 1778504949,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/jiqxMj3zO6rXLZwOFF.sbg--~B/aD01NDY7dz04MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/reuters.com/58d01a8896ce47d0315ee65f2c908c29",
+                "width": 800,
+                "height": 546,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1rDY.nx7SQLKN0VJ3KDo.w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/reuters.com/58d01a8896ce47d0315ee65f2c908c29",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "GOOG",
+            "005930.KS",
+            "TSM"
+          ]
+        },
+        {
+          "uuid": "66197a30-e2fb-3683-b7a0-55a0a46f931e",
+          "title": "Alphabet Eyes Multi-Tranche Yen Note Offering",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/alphabet-eyes-multi-tranche-yen-130845977.html",
+          "providerPublishTime": 1778504925,
+          "type": "STORY",
+          "relatedTickers": [
+            "GOOG",
+            "GOOGL",
+            "JPY=X"
+          ]
+        },
+        {
+          "uuid": "c9611b95-765e-3f76-af21-60b6def6e301",
+          "title": "Bill Gates-Backed Fervo Energy Boosts IPO Target to $1.8 Billion",
+          "publisher": "Bloomberg",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/bill-gates-backed-fervo-energy-130502043.html",
+          "providerPublishTime": 1778504702,
+          "type": "STORY",
+          "relatedTickers": [
+            "GOOG",
+            "JPM",
+            "DVN",
+            "BCS",
+            "BAC",
+            "SHEL",
+            "RY"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 139,
+      "timeTakenForQuotes": 488,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

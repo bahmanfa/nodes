@@ -1,0 +1,290 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T20-41-01-420Z-821b90c5cfa51f82",
+  "storedAt": "2026-05-11T20:41:01.420Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=CMI&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T20:41:01.420Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "3c0cafaa-e64a-3b14-913d-a1bcca439b65",
+          "title": "OPAL Fuels Inc. Q1 2026 Earnings Call Summary",
+          "publisher": "Moby",
+          "link": "https://finance.yahoo.com/m/3c0cafaa-e64a-3b14-913d-a1bcca439b65/opal-fuels-inc.-q1-2026.html",
+          "providerPublishTime": 1778518602,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/M_o5Ly9OKFiMYx6lGSy9AQ--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/417d7c6420f700aea11c672ee3740ade",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DyuotuernqqgqBRDhTA4gA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/moby_896/417d7c6420f700aea11c672ee3740ade",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "OPAL",
+            "CMI"
+          ]
+        },
+        {
+          "uuid": "ed2a3f0b-6178-3af4-80a6-a89b22e081c0",
+          "title": "What Makes Cummins (CMI) a Strong Momentum Stock: Buy Now?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/makes-cummins-cmi-strong-momentum-160006493.html",
+          "providerPublishTime": 1778515206,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/UYup8AGIrn99rMsHiTllqA--~B/aD04NzY7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d0d4ab152198da2f423d92da8a7d22ee",
+                "width": 900,
+                "height": 876,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XhCCCM1n.mhdk3ZYrtuYVA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d0d4ab152198da2f423d92da8a7d22ee",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CMI"
+          ]
+        },
+        {
+          "uuid": "66abbc9e-8603-3b36-9eb2-ef17def595bf",
+          "title": "Zacks.com featured highlights include ANI, Cummins and Seadrill",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-com-featured-highlights-ani-125100702.html",
+          "providerPublishTime": 1778503860,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KEj1lCkxRqndrrMrF3m.HA--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/9c7450ec9df154559fbeb393640d6629",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/L9oXp_PBujUXs0r0RIkKrg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/9c7450ec9df154559fbeb393640d6629",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ANIP",
+            "CMI",
+            "SDRL"
+          ]
+        },
+        {
+          "uuid": "4748e120-9cb4-3b3a-8a63-f545d12c0c87",
+          "title": "Evercore ISI Adjusts Price Target on Cummins to $845 From $694",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/evercore-isi-adjusts-price-target-110043324.html",
+          "providerPublishTime": 1778497243,
+          "type": "STORY",
+          "relatedTickers": [
+            "CMI"
+          ]
+        },
+        {
+          "uuid": "234800d0-6448-39a9-b330-50e8619bc5a9",
+          "title": "Diesel Generator Market Industry Report 2026: Market Forecast to Surpass $25 Billion by 2031 with Caterpillar, Cummins, Generac Power Systems, Rolls-Royce plc, and Mitsubishi Dominating",
+          "publisher": "GlobeNewswire",
+          "link": "https://finance.yahoo.com/sectors/energy/articles/diesel-generator-market-industry-report-081300686.html",
+          "providerPublishTime": 1778487180,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/bp0sIojFi2e1J1FWpy6_qA--~B/aD00MDA7dz02MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/globenewswire.com/bafc2ad32cb137f7f8c6b5ff09947c79",
+                "width": 600,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/w6oDfYy6bR1kbGPNNO7w9Q--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/globenewswire.com/bafc2ad32cb137f7f8c6b5ff09947c79",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CAT",
+            "CMI"
+          ]
+        },
+        {
+          "uuid": "d8fdab47-8fed-308a-b931-f14776c68dd1",
+          "title": "A Look At Cummins (CMI) Valuation After Upgraded Outlook And Data Center Growth",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/look-cummins-cmi-valuation-upgraded-141720432.html",
+          "providerPublishTime": 1778336240,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/N3W5TEXreSQlvtx85UgfKQ--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/a59a44c5150f2b5166f1690905dcbc85",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/TcPCxM4VYKpaE7p6hgdtng--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/a59a44c5150f2b5166f1690905dcbc85",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CMI"
+          ]
+        },
+        {
+          "uuid": "79fc3b7f-a4b7-37b4-8a67-e0ed56893b51",
+          "title": "3 Stocks Showing Powerful Earnings Acceleration This May",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-showing-powerful-earnings-190000251.html",
+          "providerPublishTime": 1778266800,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/jXY7w_8jnuG1smlWJe7Mmg--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/f147b3e19de0096ff839a53829096dc0",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/eCPbZPCkJJ1y7Br8gb2NjQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/f147b3e19de0096ff839a53829096dc0",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ANIP",
+            "CMI",
+            "SDRL"
+          ]
+        },
+        {
+          "uuid": "2a46d676-139a-30c8-a8dc-8542d3bacb35",
+          "title": "Cummins Insider Sold Shares Worth $1,650,296, According to a Recent SEC Filing",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/cummins-insider-sold-shares-worth-183214177.html",
+          "providerPublishTime": 1778265134,
+          "type": "STORY",
+          "relatedTickers": [
+            "CMI"
+          ]
+        },
+        {
+          "uuid": "8edac640-8530-3d31-a0f0-ca910d8f4ac3",
+          "title": "Tesla Lands Record $100M Deal for 370 Semi Trucks in California",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/tesla-lands-record-100m-deal-152500983.html",
+          "providerPublishTime": 1778253900,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/PZOgcS4Bxb9C_cB5v7MZcw--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/9b126b9535b9c6e214d515babf7e76d4",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/OKK_fgG7Gjv2T8EjZD5YUQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/9b126b9535b9c6e214d515babf7e76d4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TSLA",
+            "PII",
+            "FSS",
+            "CMI"
+          ]
+        },
+        {
+          "uuid": "ff145fb3-5df4-3ad1-abe7-a4bf748b35cd",
+          "title": "Jim Cramer Highlights Caterpillar As One of the Backup Power Plays",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-highlights-caterpillar-one-150710686.html",
+          "providerPublishTime": 1778252830,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/0.Ta_hTOT8b.voq4pArSjQ--~B/aD04NTY7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/ba2a6f7e107d4ed8376bd0de7f9faa45",
+                "width": 1280,
+                "height": 856,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/QwoKZPj9CMAQPkm4vAajbA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/ba2a6f7e107d4ed8376bd0de7f9faa45",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CAT",
+            "CMI",
+            "CRWV",
+            "ORCL",
+            "BAM"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 145,
+      "timeTakenForQuotes": 462,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

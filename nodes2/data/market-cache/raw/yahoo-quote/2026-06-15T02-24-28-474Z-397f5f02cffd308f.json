@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-06-15T02-24-28-474Z-397f5f02cffd308f",
+  "storedAt": "2026-06-15T02:24:28.474Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=NWS",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-06-15T02:24:28.474Z",
+    "data": null,
+    "error": null
+  }
+}

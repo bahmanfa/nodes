@@ -1,0 +1,338 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-04-56-441Z-1d275059d1aaed37",
+  "storedAt": "2026-05-11T21:04:56.441Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=VRT&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:04:56.441Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "0994977b-17f2-37cd-920f-ab04cf3be305",
+          "title": "Dow Jones Futures: AI, Chip Stocks Thrive Despite Oil Prices, Trump Comments; CPI Inflation Due",
+          "publisher": "Investor's Business Daily",
+          "link": "https://finance.yahoo.com/m/0994977b-17f2-37cd-920f-ab04cf3be305/dow-jones-futures%3A-ai%2C-chip.html",
+          "providerPublishTime": 1778532773,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/zPST4M98f9dvbBxkms3qOQ--~B/aD01MTE7dz0xMDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/304ee85133bbb6e36683a05ed789ce00",
+                "width": 1000,
+                "height": 511,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/YKa8nSBYtRBWCdk3Lnp8.w--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/ibd.com/304ee85133bbb6e36683a05ed789ce00",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVDA",
+            "^DJI",
+            "VRT",
+            "CL=F",
+            "MU",
+            "^GSPC",
+            "^IXIC",
+            "WMT",
+            "TGT",
+            "GM",
+            "QCOM",
+            "GLW"
+          ]
+        },
+        {
+          "uuid": "da83477f-762c-326a-9e41-4b40097d12ec",
+          "title": "Vertiv Holdings Co. (VRT) is Attracting Investor Attention: Here is What You Should Know",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-holdings-co-vrt-attracting-130005592.html",
+          "providerPublishTime": 1778504405,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/d6hN0_BhikrNdWTnix6fng--~B/aD03NDE7dz05MDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/7853de8d69faeccb7d1ad6ebba40b8a2",
+                "width": 900,
+                "height": 741,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fK_ZnUjpgS53xdJHns_S2A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/7853de8d69faeccb7d1ad6ebba40b8a2",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VRT",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "4fe61020-6a7a-3060-b53c-73a2a16d1dc3",
+          "title": "Are Wall Street Analysts Bullish on Vertiv Stock?",
+          "publisher": "Barchart",
+          "link": "https://finance.yahoo.com/m/4fe61020-6a7a-3060-b53c-73a2a16d1dc3/are-wall-street-analysts.html",
+          "providerPublishTime": 1778499426,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/HB9.sTPCQ._JsDh7Adq68w--~B/aD05MDA7dz0xNjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/5209cba4fd5e0be44ab222babe2da552",
+                "width": 1600,
+                "height": 900,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Za_mrrcirLVBujkVfOw8Yw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/barchart_com_477/5209cba4fd5e0be44ab222babe2da552",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "XLI",
+            "VRT",
+            "$SPX"
+          ]
+        },
+        {
+          "uuid": "5cd1a315-4504-375d-b588-ca0d082f02a4",
+          "title": "A Look At Vertiv Holdings Co (VRT) Valuation After Its Recent Share Price Momentum",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/look-vertiv-holdings-co-vrt-190907001.html",
+          "providerPublishTime": 1778353747,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Nfz5wAhClXK3VMdDWSwWPw--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/8e5b7feff946a5236949391477b36a92",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/OCHlmx3TekrGqIBdqK7QtA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/8e5b7feff946a5236949391477b36a92",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VRT"
+          ]
+        },
+        {
+          "uuid": "ade9b792-96aa-3742-bd20-b613c876c045",
+          "title": "Jim Cramer Says “I Wish I’d Bought Dell for My Charitable Trust a Hundred Points Ago”",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-says-wish-d-184751465.html",
+          "providerPublishTime": 1778352471,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9W4D2iWoCPTnjYwy7iIgbQ--~B/aD0xMjgwO3c9MTkyMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/insidermonkey.com/896fe714ab4458a81e2b3feb719665ee",
+                "width": 1920,
+                "height": 1280,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DI5E9.Uh1IwEaf8wGGoVlw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/896fe714ab4458a81e2b3feb719665ee",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DELL",
+            "META",
+            "VRT",
+            "GLW",
+            "ANET",
+            "CIEN",
+            "CSCO"
+          ]
+        },
+        {
+          "uuid": "34f4c773-5620-3c30-9699-1eb178e3d352",
+          "title": "Jim Cramer Highlights Dell Servers and Vertiv Cooling as Major AI Components",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-highlights-dell-servers-150707456.html",
+          "providerPublishTime": 1778252827,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9W4D2iWoCPTnjYwy7iIgbQ--~B/aD0xMjgwO3c9MTkyMDthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/insidermonkey.com/896fe714ab4458a81e2b3feb719665ee",
+                "width": 1920,
+                "height": 1280,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/DI5E9.Uh1IwEaf8wGGoVlw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/896fe714ab4458a81e2b3feb719665ee",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "DELL",
+            "VRT",
+            "SMCI",
+            "GLW",
+            "ANET",
+            "CIEN",
+            "CSCO"
+          ]
+        },
+        {
+          "uuid": "52fd234b-56ee-3a62-91a5-785728cbe287",
+          "title": "SOUN Q1 Earnings Miss on Higher Costs, Revenue Beat, Stock Down",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/soun-q1-earnings-miss-higher-133600740.html",
+          "providerPublishTime": 1778247360,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/as5m4_sYhwbum22y4k2zVQ--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Z1m74p3x3wT6vxkVuT4qpQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/d43cb7b76527c97c59494165d3dffeae",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SOUN",
+            "VRT",
+            "DXC"
+          ]
+        },
+        {
+          "uuid": "f551ee9b-0e33-36a8-9a03-83e98abd43de",
+          "title": "Vertiv Holdings Co (VRT): Expansion Due to Insatiable AI Demand",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/sectors/technology/articles/vertiv-holdings-co-vrt-expansion-205607193.html",
+          "providerPublishTime": 1778187367,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/XktvZO8rSaOc0croJE3lAQ--~B/aD0zMzg3O3c9NTA4MTthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/insidermonkey.com/2e71847de667cfd15cf8ad12ad7902b6",
+                "width": 5081,
+                "height": 3387,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KFXb.R2NZ7pG60NqPE8Hig--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/2e71847de667cfd15cf8ad12ad7902b6",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VRT"
+          ]
+        },
+        {
+          "uuid": "9163fd04-abcc-330e-b36f-847f5eb27c97",
+          "title": "Vertiv Expands Portfolio on Acquisitions: What's Ahead for the Stock?",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/vertiv-expands-portfolio-acquisitions-whats-163900447.html",
+          "providerPublishTime": 1778171940,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/77Mz3V_Sm5SnfFC1aE3W.Q--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/0bd227ffcd9fb8ebfc0c67b7aa33bbb3",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/jRgdBvAMuUpg7iwPxj8RBw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/0bd227ffcd9fb8ebfc0c67b7aa33bbb3",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VRT",
+            "HPE"
+          ]
+        },
+        {
+          "uuid": "9413c7ec-c766-35c0-acfb-74f02c9e65cb",
+          "title": "Here's Why Vertiv Shares Popped Higher in April",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/9413c7ec-c766-35c0-acfb-74f02c9e65cb/here%27s-why-vertiv-shares.html",
+          "providerPublishTime": 1778160840,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/KNzlKRPouqN5YmFOOQ0qaw--~B/aD02NzU7dz0xMTk5O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c2a46d9c8819f31db76219abf59fdb34",
+                "width": 1199,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/LNR_qRoAKMQY0GpOJn7OPg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c2a46d9c8819f31db76219abf59fdb34",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "VRT",
+            "NVDA"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 108,
+      "timeTakenForQuotes": 453,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

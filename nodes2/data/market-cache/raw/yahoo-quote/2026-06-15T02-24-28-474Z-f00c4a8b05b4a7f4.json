@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-quote/2026-06-15T02-24-28-474Z-f00c4a8b05b4a7f4",
+  "storedAt": "2026-06-15T02:24:28.475Z",
+  "meta": {
+    "provider": "yahoo-quote"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v7/finance/quote?symbols=NWSA",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-06-15T02:24:28.474Z",
+    "data": null,
+    "error": null
+  }
+}

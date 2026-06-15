@@ -1,0 +1,57 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "watchlist",
+  "key": "a1d2c920462d08681d/1y/1mo",
+  "storedAt": "2026-05-11T15:43:47.155Z",
+  "meta": {
+    "symbols": [
+      "INTC"
+    ],
+    "window": "1y",
+    "interval": "1mo",
+    "sourceInterval": "1d",
+    "baseRange": "10y"
+  },
+  "data": {
+    "range": "1y",
+    "window": "1y",
+    "windowLabel": "1Y",
+    "interval": "1mo",
+    "intervalLabel": "1 Month",
+    "updatedAt": "2026-05-11T15:43:47.155Z",
+    "rows": [
+      {
+        "symbol": "INTC",
+        "name": "INTC",
+        "price": 126.29000091552734,
+        "marketCap": null,
+        "pe": null,
+        "sector": null,
+        "industry": null,
+        "technicals": {
+          "close": 126.29000091552734,
+          "interval": "1mo",
+          "return1m": 33.6684974898017,
+          "return3m": 176.89103097022277,
+          "return6m": 211.36586942694237,
+          "return1y": 545.9846846240378,
+          "ytdReturn": 171.766726055654,
+          "volatility63d": 169.70391489316518,
+          "volatility252d": 112.40060030070043,
+          "beta": null,
+          "atr14": null,
+          "atrPercent": 0,
+          "maxDrawdown": -11.607144757801205,
+          "rsi14": null,
+          "sma20Spread": null,
+          "sma50Spread": null,
+          "sma200Spread": null,
+          "averageVolume20d": 2047717520.8461537
+        },
+        "source": "Yahoo",
+        "interval": "1mo",
+        "window": "1y"
+      }
+    ]
+  }
+}

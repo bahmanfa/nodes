@@ -1,0 +1,343 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-12T00-00-05-161Z-a2704d485bcb1b66",
+  "storedAt": "2026-05-12T00:00:05.161Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=INTC&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-12T00:00:05.161Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "63ede633-74a7-3656-9e9e-3ba2bb64dad6",
+          "title": "What Happens to Taiwan Semiconductor Stock if the AI Build-Out Slows Down? Here's My Answer.",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/63ede633-74a7-3656-9e9e-3ba2bb64dad6/what-happens-to-taiwan.html",
+          "providerPublishTime": 1778539860,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/MoPSPMDBM0BM8bc7hKA.tQ--~B/aD03ODc7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/4e042fb71b0d0da53facd7a615779ac7",
+                "width": 1400,
+                "height": 787,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/6Sj8u5erq1PUrz0Ju4Bh5A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/4e042fb71b0d0da53facd7a615779ac7",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "TSM",
+            "NVDA",
+            "INTC",
+            "MSFT",
+            "GOOG"
+          ]
+        },
+        {
+          "uuid": "e9e22c7b-b47e-3d3f-afe2-dd76ce6ee730",
+          "title": "SoundHound AI Stock Falls After Earnings: Should You Buy the Dip?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/e9e22c7b-b47e-3d3f-afe2-dd76ce6ee730/soundhound-ai-stock-falls.html",
+          "providerPublishTime": 1778538019,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/1hUH18lY5vqTQYZN4e1fBA--~B/aD04MDE7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6628c82b2ecd829ad9e24066b3300ca7",
+                "width": 1200,
+                "height": 801,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9D6eDRxyUaOJcZa_xlHYpw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6628c82b2ecd829ad9e24066b3300ca7",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "SOUN",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "5f4a1471-3158-3f7c-b765-2992fa396b66",
+          "title": "Apple Intel Chip Pact Adds New Angle To Supply Chain Story",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/apple-intel-chip-pact-adds-221847247.html",
+          "providerPublishTime": 1778537927,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/fBnY8upz5XxbZDDWlufZ9w--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/69084628647944e382f8e555f97913e8",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/foN3eFZWC9tLTJfgfqJIuQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/69084628647944e382f8e555f97913e8",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AAPL",
+            "INTC",
+            "TSM"
+          ]
+        },
+        {
+          "uuid": "fb5057a9-4dfc-3cdf-863d-321a4d1f0920",
+          "title": "Stocks to Watch: Moderna, Lumentum, Intel, Fox",
+          "publisher": "The Wall Street Journal",
+          "link": "https://finance.yahoo.com/m/fb5057a9-4dfc-3cdf-863d-321a4d1f0920/stocks-to-watch%3A-moderna%2C.html",
+          "providerPublishTime": 1778536128,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Lj_HzqGoLqJzAE7yQ6QlwQ--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/e7c0bb36d5e67181b2782be7c2dadb8c",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cTPdF__ZSDYD4GRiXC8juA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/wsj.com/e7c0bb36d5e67181b2782be7c2dadb8c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "LITE",
+            "MFIC",
+            "MRNA",
+            "INTC",
+            "APO",
+            "FOX",
+            "FOXA",
+            "MU",
+            "COHR",
+            "^NDX",
+            "^GSPC",
+            "GLW"
+          ]
+        },
+        {
+          "uuid": "e4f57db7-10f4-3c8c-a3ab-527dc1dec715",
+          "title": "A Tiny Biotech Just Beat AbbVie's $17 Billion Drug. Should Investors Be Worried?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/e4f57db7-10f4-3c8c-a3ab-527dc1dec715/a-tiny-biotech-just-beat.html",
+          "providerPublishTime": 1778535300,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/U3MsMaWs6.CVR7W.YXgUng--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c373877772c61369e5b7f27cfb738870",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/FUMWC5LWNh0vWPMffA0YwA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/c373877772c61369e5b7f27cfb738870",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ABBV",
+            "ORKA",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "e28c27d7-185a-313d-9ee9-259a3a633737",
+          "title": "Stock Market Today, May 11: Markets Inch Upwards Even As Oil Prices Rise",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/e28c27d7-185a-313d-9ee9-259a3a633737/stock-market-today%2C-may-11%3A.html",
+          "providerPublishTime": 1778535138,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Ioww6HwEdI4T5kyfUchNfg--~B/aD0xODA7dz0zMDA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/motleyfool.com/6470a161c4402c855b3eb26dbc820806",
+                "width": 300,
+                "height": 180,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/9JE4N0c3LnwNebwUcBbq7g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6470a161c4402c855b3eb26dbc820806",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "MU",
+            "CL=F",
+            "^GSPC",
+            "^DJI",
+            "INTC",
+            "SPAX.PVT",
+            "^IXIC",
+            "DELL",
+            "MRNA",
+            "RKLB"
+          ]
+        },
+        {
+          "uuid": "3bcd0638-52c8-3fd7-b1ae-0d5fc64a1394",
+          "title": "US Equity Indexes Advance, Treasury Yields Rise With Crude Oil as Trump Explores Options to Tame Iran",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-treasury-210926452.html",
+          "providerPublishTime": 1778533766,
+          "type": "STORY",
+          "relatedTickers": [
+            "^GSPC",
+            "^SPX",
+            "LITE",
+            "TTD",
+            "^IXIC",
+            "CL=F",
+            "^DJI",
+            "QCOM",
+            "MU",
+            "TSLA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "a10c1b2d-596f-37eb-8b04-6b076b01e581",
+          "title": "Why Navitas Semiconductor Rallied Today",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/a10c1b2d-596f-37eb-8b04-6b076b01e581/why-navitas-semiconductor.html",
+          "providerPublishTime": 1778533075,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/50cxCz6LkZjJtv64NmZzpQ--~B/aD04OTc7dz0xNDAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e3025b26817b16a4e797c288d2ed7326",
+                "width": 1400,
+                "height": 897,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/lDfsI3AZuO02O_Yg4UJhag--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/e3025b26817b16a4e797c288d2ed7326",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NVTS",
+            "NVDA",
+            "INTC"
+          ]
+        },
+        {
+          "uuid": "a4826b08-a694-3404-8bdc-918a51495f1a",
+          "title": "Qualcomm Stock Is Rising. Why the Chip Stock Hit a Record High.",
+          "publisher": "Barrons.com",
+          "link": "https://finance.yahoo.com/m/a4826b08-a694-3404-8bdc-918a51495f1a/qualcomm-stock-is-rising.-why.html",
+          "providerPublishTime": 1778532900,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/LdfGic0MHEB_F9XAXf9sVg--~B/aD02NDA7dz0xMjgwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/de379fee280ed26f05d83eb8f012ddc3",
+                "width": 1280,
+                "height": 640,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/8AERjC9QJztlpxm_iDCjqw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/Barrons.com/de379fee280ed26f05d83eb8f012ddc3",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "AMD",
+            "ARM",
+            "NVDA",
+            "INTC",
+            "QCOM"
+          ]
+        },
+        {
+          "uuid": "29e99759-536f-3683-9117-9686a7672ff4",
+          "title": "Is Circle Internet Group Stock Due for a Big Rally After This Positive Crypto News?",
+          "publisher": "Motley Fool",
+          "link": "https://finance.yahoo.com/m/29e99759-536f-3683-9117-9686a7672ff4/is-circle-internet-group.html",
+          "providerPublishTime": 1778532600,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/l1buKlyl6PUU91KeDfQTcA--~B/aD04MDA7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6c274c54c7d26353fedf71bba3765078",
+                "width": 1200,
+                "height": 800,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/cVOh4IceF4BplS_6EJWgYw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/motleyfool.com/6c274c54c7d26353fedf71bba3765078",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "CRCL",
+            "USDC-USD",
+            "NVDA",
+            "USDT-USD",
+            "INTC"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 154,
+      "timeTakenForQuotes": 477,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

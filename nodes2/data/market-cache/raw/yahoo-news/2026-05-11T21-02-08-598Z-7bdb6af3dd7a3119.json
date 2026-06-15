@@ -1,0 +1,241 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-02-08-598Z-7bdb6af3dd7a3119",
+  "storedAt": "2026-05-11T21:02:08.598Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=ADM&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:02:08.598Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "857d47f4-050a-33e5-a3c2-3bb8ab70cc44",
+          "title": "Archer Daniels Midland Shareholders Back Board, Reject Pesticide Disclosure Push",
+          "publisher": "MarketBeat",
+          "link": "https://finance.yahoo.com/m/857d47f4-050a-33e5-a3c2-3bb8ab70cc44/archer-daniels-midland.html",
+          "providerPublishTime": 1778342709,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/rwTzOuvZTJ2QX4KO6dA3dw--~B/aD02NzU7dz0xMjAwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/76a5eaa837e542341bc2843c77a9beb2",
+                "width": 1200,
+                "height": 675,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/QGlAmxMP7F83a7VqG_oWJw--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/marketbeat_955/76a5eaa837e542341bc2843c77a9beb2",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ADM"
+          ]
+        },
+        {
+          "uuid": "db005f6c-fda4-3a14-8a74-6e25eec57def",
+          "title": "Morgan Stanley Says ADM Delivered Solid Results but Risks Remain",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-says-adm-delivered-004118752.html",
+          "providerPublishTime": 1778287278,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/ilRQ_XfVCzF1iDR.fkCRzA--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/adc61041d789979da1d171fe0cd1d40f",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/enCB62z7ipu33zgaGmBdhQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/adc61041d789979da1d171fe0cd1d40f",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ADM",
+            "^GSPC"
+          ]
+        },
+        {
+          "uuid": "5f7f5f6d-1588-3bf4-98a9-e27cf8a55e50",
+          "title": "3 AgTech & Food Innovation Stocks to Watch as Food Systems Evolve",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/3-agtech-food-innovation-stocks-143900694.html",
+          "providerPublishTime": 1778251140,
+          "type": "STORY",
+          "relatedTickers": [
+            "INGR",
+            "TSN",
+            "ADM",
+            "DE",
+            "BYND"
+          ]
+        },
+        {
+          "uuid": "d5c19d8a-8f9f-3137-83b7-34fae2076418",
+          "title": "A Look At Archer-Daniels-Midland (ADM) Valuation After Its Recent Share Price Strength",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/look-archer-daniels-midland-adm-221731706.html",
+          "providerPublishTime": 1778192251,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/luRS0yOpiqJvsmo3Xj3RNQ--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/72804bc5a1e17670ae5b36b264280468",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/4x4epZ2Uyi9nMW_bHNzkxQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/72804bc5a1e17670ae5b36b264280468",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ADM"
+          ]
+        },
+        {
+          "uuid": "46a9e5d7-98f9-3ef9-b1f4-a841917c3fb0",
+          "title": "UBS Adjusts Price Target on Archer-Daniels-Midland to $90 From $70, Maintains Buy Rating",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/ubs-adjusts-price-target-archer-131415680.html",
+          "providerPublishTime": 1778159655,
+          "type": "STORY",
+          "relatedTickers": [
+            "ADM"
+          ]
+        },
+        {
+          "uuid": "2b1d031a-1003-3f2d-8e57-187eb2462ded",
+          "title": "ADM Declares Cash Dividend",
+          "publisher": "Business Wire",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/adm-declares-cash-dividend-210000366.html",
+          "providerPublishTime": 1778101200,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/JCsVUqXZAKlHqv5KqTWTTQ--~B/aD0zNjA7dz00ODA7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/business-wire.com/f7c81e111df436cc2e0ee1853d91d6a2",
+                "width": 480,
+                "height": 360,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AiQlk_uvJbfonNvxv80tsg--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/business-wire.com/f7c81e111df436cc2e0ee1853d91d6a2",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "ADM"
+          ]
+        },
+        {
+          "uuid": "4714dba5-1632-3edb-a3a3-c9a871c65c8a",
+          "title": "Stock Market News for May 6, 2026",
+          "publisher": "Zacks",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-may-6-132800172.html",
+          "providerPublishTime": 1778074080,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IW5EhxEFuSd4V4nUFOhT_A--~B/aD00MDA7dz02MzU7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/zacks.com/1e2f63f10f05b0390ba8b63bd4ef031c",
+                "width": 635,
+                "height": 400,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/AxvgHTECT_FnPZu0GsWG_A--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/zacks.com/1e2f63f10f05b0390ba8b63bd4ef031c",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "^GSPC",
+            "^IXIC",
+            "^DJI",
+            "XLB",
+            "XLK",
+            "^VIX",
+            "PFE",
+            "ADM",
+            "CL=F"
+          ]
+        },
+        {
+          "uuid": "9527fed2-16b0-3287-9ab7-7c6bc8d27010",
+          "title": "Stephens Adjusts Price Target on Archer-Daniels-Midland to $80 From $65",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/stephens-adjusts-price-target-archer-104616792.html",
+          "providerPublishTime": 1778064376,
+          "type": "STORY",
+          "relatedTickers": [
+            "ADM"
+          ]
+        },
+        {
+          "uuid": "7031efd5-87e4-3f3f-84a1-aa68c0d97578",
+          "title": "JPMorgan Adjusts Price Target on Archer-Daniels-Midland to $74 From $65",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-adjusts-price-target-archer-095826857.html",
+          "providerPublishTime": 1778061506,
+          "type": "STORY",
+          "relatedTickers": [
+            "ADM"
+          ]
+        },
+        {
+          "uuid": "45c045b5-4cdd-3e19-94b4-31cd447e872b",
+          "title": "Barclays Adjusts Price Target on Archer-Daniels-Midland to $85 From $77",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/barclays-adjusts-price-target-archer-095811788.html",
+          "providerPublishTime": 1778061491,
+          "type": "STORY",
+          "relatedTickers": [
+            "ADM"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 89,
+      "timeTakenForQuotes": 450,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}

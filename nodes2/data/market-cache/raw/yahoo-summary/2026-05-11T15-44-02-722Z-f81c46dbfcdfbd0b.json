@@ -1,0 +1,17 @@
+{
+  "version": "auridian-market-cache-v1",
+  "kind": "raw",
+  "key": "yahoo-summary/2026-05-11T15-44-02-722Z-f81c46dbfcdfbd0b",
+  "storedAt": "2026-05-11T15:44:02.722Z",
+  "meta": {
+    "provider": "yahoo-summary"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v10/finance/quoteSummary/AVGO?modules=price,summaryDetail,financialData,defaultKeyStatistics,assetProfile,calendarEvents,earningsTrend,recommendationTrend",
+    "ok": false,
+    "status": 401,
+    "receivedAt": "2026-05-11T15:44:02.722Z",
+    "data": null,
+    "error": null
+  }
+}

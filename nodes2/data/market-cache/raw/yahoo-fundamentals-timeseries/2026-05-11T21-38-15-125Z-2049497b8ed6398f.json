@@ -1,0 +1,33 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-fundamentals-timeseries/2026-05-11T21-38-15-125Z-2049497b8ed6398f",
+  "storedAt": "2026-05-11T21:38:15.125Z",
+  "meta": {
+    "provider": "yahoo-fundamentals-timeseries"
+  },
+  "data": {
+    "url": "https://query2.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/IVV?symbol=IVV&type=trailingPeRatio%2CforwardPeRatio%2CmarketCap%2CenterpriseValue%2CpriceToBookRatio%2CtrailingAnnualDividendYield%2CtrailingEps&period1=0&period2=1778535495",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:38:15.125Z",
+    "data": {
+      "timeseries": {
+        "result": [
+          {
+            "meta": {
+              "symbol": [
+                "IVV"
+              ],
+              "type": [
+                "trailingPeRatio"
+              ]
+            }
+          }
+        ],
+        "error": null
+      }
+    },
+    "error": null
+  }
+}

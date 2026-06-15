@@ -1,0 +1,214 @@
+{
+  "version": "auridian-market-cache-v2",
+  "kind": "raw",
+  "key": "yahoo-news/2026-05-11T21-35-04-971Z-8dd6dacdc767704f",
+  "storedAt": "2026-05-11T21:35:04.971Z",
+  "meta": {
+    "provider": "yahoo-news"
+  },
+  "data": {
+    "url": "https://query1.finance.yahoo.com/v1/finance/search?q=NUE&quotesCount=0&newsCount=12&enableFuzzyQuery=false",
+    "ok": true,
+    "status": 200,
+    "receivedAt": "2026-05-11T21:35:04.971Z",
+    "data": {
+      "explains": [],
+      "count": 10,
+      "quotes": [],
+      "news": [
+        {
+          "uuid": "d70ed3c4-2f24-3290-aad6-dd6ca13ca625",
+          "title": "Jim Cramer Highlights Sterling Infrastructure’s Post-Earnings Rally",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-highlights-sterling-infrastructure-150711084.html",
+          "providerPublishTime": 1778252831,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/7gOWr8czciPHURcGtZRyuQ--~B/aD0zMjM2O3c9NDg0ODthcHBpZD15dGFjaHlvbg--/https://media.zenfs.com/en/insidermonkey.com/f6497930c7732eef3c7d79847d97e1aa",
+                "width": 4848,
+                "height": 3236,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/IeZZY2aJAw1GeZoPZWJMDQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/f6497930c7732eef3c7d79847d97e1aa",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "STRL",
+            "NUE"
+          ]
+        },
+        {
+          "uuid": "96343499-e986-31c5-b6f8-7d599ca47aa1",
+          "title": "Nucor (NUE) Gains Fresh Bullish Call as Seaport Research Lifts Target to $245",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-gains-fresh-bullish-233407161.html",
+          "providerPublishTime": 1778196847,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/wGkn54.PRxjIP9dYLqf.KA--~B/aD04MTY7dz0xNDU2O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/db8c767f0b83ac2f9e991d35e00dc860",
+                "width": 1456,
+                "height": 816,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/RId4RjC1XS8gk6BPpnWA8g--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/db8c767f0b83ac2f9e991d35e00dc860",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NUE"
+          ]
+        },
+        {
+          "uuid": "d7f00894-d984-32b2-b8e7-b2876917dcb7",
+          "title": "Is It Too Late To Reassess Nucor (NUE) After Its 106% One Year Surge?",
+          "publisher": "Simply Wall St.",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/too-reassess-nucor-nue-106-181917017.html",
+          "providerPublishTime": 1778177957,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/Efhceh_f3UZNccJz944QBA--~B/aD00MzI7dz0xMTk0O2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/e4dbf64a0b2923304b421e1bc344e0e4",
+                "width": 1194,
+                "height": 432,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/6zoU7f92N8CY9BZYEwKDKQ--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/simply_wall_st__316/e4dbf64a0b2923304b421e1bc344e0e4",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NUE"
+          ]
+        },
+        {
+          "uuid": "2ba21a20-b894-3773-a53d-6e3496391930",
+          "title": "Nucor Insider Sold Shares Worth $519,963, According to a Recent SEC Filing",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-insider-sold-shares-worth-173653770.html",
+          "providerPublishTime": 1778175413,
+          "type": "STORY",
+          "relatedTickers": [
+            "NUE"
+          ]
+        },
+        {
+          "uuid": "de1e267f-2400-3867-b764-5e38ceccfb22",
+          "title": "Nucor Insider Sold Shares Worth $1,028,566, According to a Recent SEC Filing",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-insider-sold-shares-worth-171415697.html",
+          "providerPublishTime": 1778087655,
+          "type": "STORY",
+          "relatedTickers": [
+            "NUE"
+          ]
+        },
+        {
+          "uuid": "5ca8ac08-1232-3399-b40d-82fcc66cab4d",
+          "title": "Nucor Insider Sold Shares Worth $1,465,908, According to a Recent SEC Filing",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-insider-sold-shares-worth-183943351.html",
+          "providerPublishTime": 1778006383,
+          "type": "STORY",
+          "relatedTickers": [
+            "NUE"
+          ]
+        },
+        {
+          "uuid": "2917658f-d12b-34c6-8471-0d3b7523a6e4",
+          "title": "Nucor Insider Sold Shares Worth $2,912,688, According to a Recent SEC Filing",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-insider-sold-shares-worth-183921705.html",
+          "providerPublishTime": 1778006361,
+          "type": "STORY",
+          "relatedTickers": [
+            "NUE"
+          ]
+        },
+        {
+          "uuid": "f79fd218-e60b-3bad-a36b-cf26440f6b7d",
+          "title": "Nucor Insider Sold Shares Worth $7,462,308, According to a Recent SEC Filing",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-insider-sold-shares-worth-165310631.html",
+          "providerPublishTime": 1777913590,
+          "type": "STORY",
+          "relatedTickers": [
+            "NUE"
+          ]
+        },
+        {
+          "uuid": "7fc75849-fc31-3b76-8448-78bcd6439443",
+          "title": "BNP Paribas Raises Nucor Price Target to $248 From $210, Maintains Outperform Rating",
+          "publisher": "MT Newswires",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/bnp-paribas-raises-nucor-price-144020474.html",
+          "providerPublishTime": 1777905620,
+          "type": "STORY",
+          "relatedTickers": [
+            "NUE",
+            "BNP.PA"
+          ]
+        },
+        {
+          "uuid": "0ef31b51-d16f-303f-b2e1-accd18c47cf3",
+          "title": "Nucor (NUE) is a Data Center Stock, Says Jim Cramer",
+          "publisher": "Insider Monkey",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/nucor-nue-data-center-stock-061005833.html",
+          "providerPublishTime": 1777702205,
+          "type": "STORY",
+          "thumbnail": {
+            "resolutions": [
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/VGPZGS2VWj1_4W6hg2Y34w--~B/aD01MTA7dz03Njg7YXBwaWQ9eXRhY2h5b24-/https://media.zenfs.com/en/insidermonkey.com/61505c5ef43a6198dad5dd0920e7f85e",
+                "width": 768,
+                "height": 510,
+                "tag": "original"
+              },
+              {
+                "url": "https://s.yimg.com/uu/api/res/1.2/c0UyR4gUDQpAWleKojAiNA--~B/Zmk9ZmlsbDtoPTE0MDtweW9mZj0wO3c9MTQwO2FwcGlkPXl0YWNoeW9u/https://media.zenfs.com/en/insidermonkey.com/61505c5ef43a6198dad5dd0920e7f85e",
+                "width": 140,
+                "height": 140,
+                "tag": "140x140"
+              }
+            ]
+          },
+          "relatedTickers": [
+            "NUE"
+          ]
+        }
+      ],
+      "nav": [],
+      "lists": [],
+      "researchReports": [],
+      "screenerFieldResults": [],
+      "totalTime": 129,
+      "timeTakenForQuotes": 472,
+      "timeTakenForNews": 600,
+      "timeTakenForAlgowatchlist": 400,
+      "timeTakenForPredefinedScreener": 400,
+      "timeTakenForCrunchbase": 0,
+      "timeTakenForNav": 400,
+      "timeTakenForResearchReports": 0,
+      "timeTakenForScreenerField": 0,
+      "timeTakenForCulturalAssets": 0,
+      "timeTakenForSearchLists": 0
+    },
+    "error": null
+  }
+}
